@@ -109,7 +109,7 @@
     ],
     "tier": "T1",
     "tierReason": "骁龙及Adreno GPU，移动图形驱动岗位线索",
-    "careerUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+    "careerUrl": "https://careers.qualcomm.com/careers/job/446722743680",
     "status": "发现线索待复核",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
@@ -119,6 +119,11 @@
       {
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "官方职位入口（动态页，状态待复核）",
+        "url": "https://careers.qualcomm.com/careers/job/446722743680",
         "date": "2026-12-29"
       }
     ],
@@ -516,7 +521,7 @@
     "tier": "T1",
     "tierReason": "全球游戏研发发行，多款自研游戏",
     "careerUrl": "https://jobs.lilith.com/",
-    "status": "暂未核实匹配岗位",
+    "status": "发现线索待复核",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "官网介绍员工心理支持及社团",
@@ -616,7 +621,7 @@
     "tier": "T1",
     "tierReason": "全球游戏公司上海工作室，图形程序岗位待核实",
     "careerUrl": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
-    "status": "暂未核实匹配岗位",
+    "status": "官网明确在招",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "待核实",
@@ -624,6 +629,11 @@
     "evidence": [
       {
         "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "上海办公室公开职位清单（46个全类别岗位，非全部图形）",
         "url": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
         "date": "2026-12-29"
       }
@@ -1156,5 +1166,146 @@
     ],
     "checkedAt": "2026-12-29",
     "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "tgc",
+    "name": "thatgamecompany（TGC）",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "自研跨平台游戏引擎及《Sky》产品；公开招聘板显示上海多项资深引擎/图形岗位",
+    "careerUrl": "https://jobs.ashbyhq.com/thatgamecompany",
+    "status": "官网明确在招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；查看岗位经验与专业要求",
+    "evidence": [
+      {
+        "label": "企业招聘入口",
+        "url": "https://jobs.ashbyhq.com/thatgamecompany",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "公开招聘数据/办公地址",
+        "url": "https://api.ashbyhq.com/posting-api/job-board/thatgamecompany",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+  },
+  {
+    "id": "meshy",
+    "name": "Meshy AI",
+    "category": "AI/3D",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "生成式3D资产平台，公开招聘板有GPU内核与3D模型研发",
+    "careerUrl": "https://www.meshy.ai/careers",
+    "status": "官网明确在招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；查看岗位经验与专业要求",
+    "evidence": [
+      {
+        "label": "企业招聘入口",
+        "url": "https://www.meshy.ai/careers",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "公开招聘数据/办公地址",
+        "url": "https://api.ashbyhq.com/posting-api/job-board/meshy",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+  },
+  {
+    "id": "moonton",
+    "name": "沐瞳科技",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "自研游戏与PC项目渲染方向；官方列表索引标注高级引擎渲染岗位",
+    "careerUrl": "https://moonton.jobs.feishu.cn/index/?category=6791702736615426317&current=1&functionCategory=&job_hot_flag=&keywords=&limit=10&location=&project=&type=",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；查看岗位经验与专业要求",
+    "evidence": [
+      {
+        "label": "企业招聘入口",
+        "url": "https://moonton.jobs.feishu.cn/index/?category=6791702736615426317&current=1&functionCategory=&job_hot_flag=&keywords=&limit=10&location=&project=&type=",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+  },
+  {
+    "id": "happyelements",
+    "name": "乐元素",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "游戏研发发行，有上海研发中心；UE引擎多个方向的近期线索",
+    "careerUrl": "https://app.mokahr.com/social-recruitment/leyuansu/2358",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；查看岗位经验与专业要求",
+    "evidence": [
+      {
+        "label": "企业招聘入口",
+        "url": "https://app.mokahr.com/social-recruitment/leyuansu/2358",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+  },
+  {
+    "id": "of3d",
+    "name": "原力数字（Original Force）",
+    "category": "引擎/工业软件",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "3D内容生产与技术工具链，官网列出南京、上海办公地点；渲染程序当前岗位待核验",
+    "careerUrl": "https://www.of3d.com/joinUs",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；查看岗位经验与专业要求",
+    "evidence": [
+      {
+        "label": "企业招聘入口",
+        "url": "https://www.of3d.com/joinUs",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "公开招聘数据/办公地址",
+        "url": "https://www.of3d.com/contactUs",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
   }
 ]
