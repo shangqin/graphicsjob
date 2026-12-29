@@ -23,7 +23,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2021年8月成立的国产全功能GPU设计企业；上海、南京均有研发招聘线索。",
+      "founders": "联合创始人宣以方、孔德海及牛一心等来自S3等图形芯片研发背景，创业切入自主高性能渲染GPU。",
+      "products": "自主GPU架构、图形驱动、GPU虚拟化与应用适配。",
+      "history": "从自主架构研发、流片走向图形应用与驱动生态；公司社招覆盖GPU多个层级。",
+      "business": "芯片和配套软件商业化；尚无核验后的统一营收与客户规模。",
+      "competition": "全链的图形软硬件研发与本土生态适配，是与仅做AI计算的芯片公司的区别。",
+      "outlook": "重点看量产、驱动兼容性、游戏及专业软件验证以及现金消耗。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先投递。对有GPU虚拟化、Vulkan、驱动经验的资深开发，岗位非常贴近；确认负责驱动核心、芯片代际和交付节奏。",
+      "sources": [
+        {
+          "url": "https://www.lisuantech.com/about/company",
+          "label": "公司资料 · lisuantech.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.oceanpine.com/cn/news/20220225460.html",
+          "label": "补充证据 · oceanpine.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.36kr.com/p/1949203092195970",
+          "label": "补充证据 · 36kr.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.lisuantech.com/join/social-recruitment",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "arm",
@@ -48,7 +87,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "英国处理器IP企业，纳斯达克上市；上海有软件研发职位。",
+      "founders": "1990年由Acorn、Apple、VLSI Technology联合发起，面向低功耗处理器设计。",
+      "products": "Arm CPU架构、Mali GPU、Immortalis、开发工具及系统IP。",
+      "history": "1990年起步；2016年被SoftBank收购；2023年再次上市。",
+      "business": "IP许可费及芯片出货版税，区别于自行生产芯片；财务可查20-F。",
+      "competition": "长期积累的移动端生态、架构兼容及芯片厂商合作网络。",
+      "outlook": "高性能移动GPU、终端AI、汽车和数据中心IP；关注Arm中国与当地团队分工。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利公开线索：培训及发展支持；混合办公由团队确定（官网JD）",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先投递。GPU架构、编译器和驱动非常有深度；核实核心研发权限、英文协作及团队具体职责。",
+      "sources": [
+        {
+          "url": "https://investors.arm.com/node/8281/html",
+          "label": "公司资料 · investors.arm.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "nvidia",
@@ -73,7 +141,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "美国上市GPU及AI计算平台企业，上海设研发相关岗位线索。",
+      "founders": "1993年黄仁勋、Chris Malachowsky、Curtis Priem创立，以图形计算切入。",
+      "products": "GeForce、RTX、CUDA、DLSS、Nsight、数据中心GPU及网络。",
+      "history": "从PC图形走向可编程GPU、CUDA、深度学习和AI系统。",
+      "business": "计算硬件、系统及软件生态；FY2027 Q3营收1158亿美元，同比增长103%（公司披露）。",
+      "competition": "CUDA软件生态、驱动/编译器、开发工具以及跨行业GPU平台。",
+      "outlook": "AI推理与训练、实时神经渲染；出口政策和内控整改是风险，不能推断当地岗位增长。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注。技术含金量高，面试重C++、API、GPU体系及问题定位；当前上海岗位须确认仍开放。",
+      "sources": [
+        {
+          "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/corporate-nvidia-in-brief.pdf#page=1",
+          "label": "公司资料 · nvidia.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+          "label": "补充证据 · investor.nvidia.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "label": "补充证据 · sec.gov",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "amd",
@@ -98,7 +205,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "美国上市CPU、GPU及计算芯片企业。",
+      "founders": "1969年Jerry Sanders与多位半导体行业同仁创立。",
+      "products": "Ryzen、EPYC、Radeon/RDNA、Instinct、ROCm。",
+      "history": "2006年收购ATI；形成CPU、GPU及数据中心计算组合。",
+      "business": "向PC、数据中心、游戏与嵌入式客户销售芯片；各分部见季度财报。",
+      "competition": "CPU/GPU组合、开源计算软件生态、GPU图形与计算硬件经验。",
+      "outlook": "数据中心GPU、ROCm生态和端侧AI；看具体中国团队是否承担图形核心软件。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注。适合底层驱动、编译与并行计算；核实上海团队是图形、AI kernel还是客户适配。",
+      "sources": [
+        {
+          "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+          "label": "公司资料 · ir.amd.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "qualcomm",
@@ -128,7 +264,51 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "美国上市移动和边缘计算企业。",
+      "founders": "1985年Irwin Jacobs、Andrew Viterbi等人创立，起源于无线通信研发。",
+      "products": "Snapdragon、Adreno GPU、无线通信及汽车平台。",
+      "history": "CDMA通信专利与芯片业务发展至智能手机、汽车、边缘AI。",
+      "business": "QCT芯片业务与QTL专利许可；公开财年10-K区分两者。",
+      "competition": "移动SoC功耗/性能协同及覆盖广泛的设备生态。",
+      "outlook": "端侧AI、车载座舱、图形能效和移动GPU。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注Adreno图形软件、性能或驱动岗位；核实芯片级调优、客户支持占比和英语要求。",
+      "sources": [
+        {
+          "url": "https://www.qualcomm.com/company",
+          "label": "公司资料 · qualcomm.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "label": "补充证据 · sec.gov",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://investor.qualcomm.com/about/faq/default.aspx",
+          "label": "补充证据 · investor.qualcomm.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://careers.qualcomm.com/careers/job/446722743680",
+          "label": "官方职位入口（动态页，状态待复核）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "mthreads",
@@ -154,7 +334,51 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2020年成立的全功能GPU厂商，科创板688795。",
+      "founders": "创始人张建中（公司投资者活动披露），以国产全功能GPU为目标。",
+      "products": "MUSA架构与全功能GPU、智算产品及软件生态。",
+      "history": "从全功能GPU研发拓展至大规模AI算力；2026年12月发布新产品方案。",
+      "business": "2026年前三季营收32.89亿元，同比增长319.15%；经营现金净流出33.09亿元，均为季度报告口径。",
+      "competition": "图形与AI计算并行的软件体系；国产硬件适配机会。",
+      "outlook": "关注新产品交付、图形生态和回款；发布规格并不等于量产或实际销售。",
+      "compensation": [
+        "第三方旧线索：GPU图形驱动工程师20–26K元/月（2026年3月，当前招聘状态待核实）；不能作为正式当前薪资。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先跟踪。适配专家可能承担核心难题；现金消耗较高，问清GPU图形业务预算及团队稳定性。",
+      "sources": [
+        {
+          "url": "https://www.mthreads.com/aboutus",
+          "label": "公司资料 · mthreads.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636387.PDF#page=1",
+          "label": "补充证据 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://data.eastmoney.com/notices/detail/688795/AN202611041831403162.html",
+          "label": "补充证据 · data.eastmoney.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://datahub.ac.cn/ai-jobs/jobs/job_40c45812b8b5.html",
+          "label": "补充证据 · datahub.ac.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.mthreads.com/jobs",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "metax",
@@ -180,7 +404,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2020年9月成立，上海总部、南京研发布局；科创板688802。",
+      "founders": "创始人陈维良拥有20年以上GPU设计与量产经验，联合创始人杨建深耕三维图形和计算生态；招股说明书披露。",
+      "products": "曦思、曦云、曦彩、曦索系列及MXMACA软件栈。",
+      "history": "经历自主GPU研发与商业化，2025年12月上市。",
+      "business": "GPU芯片、算力产品及解决方案；上海政府上市信息可核验，不将募资当成经营收入。",
+      "competition": "软硬件一体、国产生态与计算和图形产品线；岗位方向需逐项区分。",
+      "outlook": "AI计算与国产化适配，关注曦彩图形产品进度、客户和回款。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先跟踪南京图形专家岗位；确认实际负责显示/图形驱动还是通用计算，以及是否在招。",
+      "sources": [
+        {
+          "url": "https://www.metax-tech.com/about/about",
+          "label": "公司资料 · metax-tech.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.shanghai.gov.cn/nw15343/20251223/51fa0a2f2bf2437b809f1fd705257ca4.html",
+          "label": "补充证据 · shanghai.gov.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202510181764072256_1.pdf#page=181",
+          "label": "补充证据 · pdf.dfcfw.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/metax-tech/58147",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "unisoc",
@@ -206,7 +469,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "国产移动通信及泛连接芯片设计企业。",
+      "founders": "源于展讯与锐迪科业务整合；两家前身独立创立，不能把后来负责人当作共同创始人。",
+      "products": "智能手机、物联网、2G至5G通信和SoC。",
+      "history": "由移动通信芯片积累，扩展至高集成移动及连接设备。",
+      "business": "向终端设备厂商出售平台芯片与配套方案；最新统一市场份额、收入未核实。",
+      "competition": "通信SoC、低功耗配套平台和终端厂商适配经验。",
+      "outlook": "端侧AI、移动图形能效、车载与物联网；关注实际团队GPU IP自研与第三方授权边界。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注南京GPU/图形软件团队；通过调试栈、接口和代码所有权判断成长空间。",
+      "sources": [
+        {
+          "url": "https://www.unisoc.com/cn/about/company-info",
+          "label": "公司资料 · unisoc.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.unisoc.com/cn/about/join-us",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "biren",
@@ -231,7 +523,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2019年成立的高性能计算芯片企业，2026年1月港交所上市。",
+      "founders": "2019年9月张文创办，此前担任商汤总裁，2025年年报披露其经历；目标为高性能通用GPU。",
+      "products": "壁砺系列GPGPU、数据中心计算和软件平台。",
+      "history": "从初代通用GPU走向高性能计算平台及上市。",
+      "business": "GPGPU硬件和算力方案；财务披露见港交所。",
+      "competition": "高算力芯片设计和计算软件优化；非传统消费图形渲染厂商。",
+      "outlook": "重点跟踪训练推理、软件生态、供应链与客户交付。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "适合GPU计算、编译器、性能优化；若目标是Vulkan/D3D驱动，须先确认团队实际有相关业务。",
+      "sources": [
+        {
+          "url": "https://www.birentech.com/about/",
+          "label": "公司资料 · birentech.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033002097_c.pdf#page=16",
+          "label": "补充证据 · hkexnews.hk",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225143148.PDF#page=16",
+          "label": "补充证据 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/biren/44726",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "iluvatar",
@@ -256,7 +587,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "上海天数智芯，HK9903，2026年1月8日上市。",
+      "founders": "成立背景为国产通用GPU和算力；创始人具体名单待招股书核验。",
+      "products": "通用GPU芯片、加速卡、GPU服务器、专有计算软件栈。",
+      "history": "2015年起步；2025年股份制改造，2026年港交所上市。",
+      "business": "硬件及AI算力解决方案；IPO协调方披露截至2025年6月超过290个客户、900次部署（历史口径）。",
+      "competition": "训练/推理产品量产与硬件软件联合优化。",
+      "outlook": "推理效率、编译与计算生态，关注实际订单变收入和现金流。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "适合GPU计算软件和性能岗位；传统图形API未必是主线，面试问清工具链及工作负载。",
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225587030.PDF#page=44",
+          "label": "公司资料 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.cmbi.com.hk/article/12528.html",
+          "label": "补充证据 · cmbi.com.hk",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/iluvatar/98705?locale=zh-CN",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "innosilicon",
@@ -282,7 +647,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "国产高速接口IP和芯片设计公司，同时发展图形GPU。",
+      "founders": "公开采访介绍创办者敖海，起于国产芯片IP与设计服务。",
+      "products": "高速接口IP、芯片定制、风华GPU及配套图形软件。",
+      "history": "从芯片IP设计积累至2021年风华1号等GPU产品。",
+      "business": "IP授权、定制设计与芯片产品；独立审计营收和GPU占比未核验。",
+      "competition": "芯片接口IP经验与GPU系统集成能力。",
+      "outlook": "图形GPU商业化和驱动兼容；确认产品代际、API支持范围及项目收入。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得跟踪。适合图形驱动和芯片底层，但不要把IP业务团队一概当作GPU研发。",
+      "sources": [
+        {
+          "url": "https://www.innosilicon.cn/gpu",
+          "label": "公司资料 · innosilicon.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://ycpai.ycwb.com/ycppad/content/2021-12/20/content_40464267.html",
+          "label": "补充证据 · ycpai.ycwb.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://innosilicon.zhiye.com/jobs",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "verisilicon",
@@ -307,7 +706,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "芯原股份，科创板688521，半导体IP及芯片定制。",
+      "founders": "创业背景是提供芯片设计平台与IP复用；创办者具体履历待官方历史核验。",
+      "products": "图形GPU、视频、AI、显示等IP，一站式芯片定制及生产服务。",
+      "history": "形成IP与设计服务双业务，科创板上市。",
+      "business": "2026年1月1日至10月30日新签订单171.74亿元，AI算力占比超83%（订单并非收入；公司披露）。",
+      "competition": "可复用IP和跨客户芯片设计经验，图形IP与视频生态协同。",
+      "outlook": "AI定制芯片、图形/显示IP、异构计算；关注客户集中与交付。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注GPU架构和驱动岗位；确认自研IP深度、项目制交付压力、客户现场占比。",
+      "sources": [
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688521",
+          "label": "公司资料 · sse.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://paper.cnstock.com/html/2026-10/31/content_2285819.htm",
+          "label": "补充证据 · paper.cnstock.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://wlbhire.com/jobs/39718-engineer-of-gpu-vision-architecture",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "img",
@@ -332,7 +765,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "英国GPU及计算IP公司，PowerVR品牌。",
+      "founders": "1985年起源于VideoLogic；创办人个人背景暂无可靠核验。",
+      "products": "PowerVR GPU、图形/计算架构及软件工具。",
+      "history": "1980年代多媒体技术起步；1999年前后转向IP授权业务。",
+      "business": "向SoC厂商授权GPU IP；未核验当前独立财务与上海团队规模。",
+      "competition": "基于分块渲染的多年移动GPU架构积累及软硬件接口经验。",
+      "outlook": "嵌入式渲染、车载、GPU能效；跟踪IP客户及中国团队研发范围。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注图形核心岗位，尤其Vulkan、编译器和架构。确认中国岗位是否有核心IP代码权限。",
+      "sources": [
+        {
+          "url": "https://docs.imgtec.com/starter-guides/powervr-architecture/html/topics/from-the-80s-to-present-day.html",
+          "label": "公司资料 · docs.imgtec.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.imaginationtech.com/news/imagination-powervr-architecture-marks-30-anniversary/",
+          "label": "补充证据 · imaginationtech.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.imaginationtech.com/careers/vacancies/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "huawei",
@@ -358,7 +825,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "全球ICT与终端企业；海思、鸿蒙等相关团队分属不同业务。",
+      "founders": "1987年任正非创立，早期面向通信设备市场。",
+      "products": "通信网络、智能终端、HarmonyOS、云、海思芯片及昇腾。",
+      "history": "从交换设备发展到网络、终端、云和计算生态。",
+      "business": "2025年收入8809亿元、净利润680亿元；研发人员约11.4万人（集团年报，不代表单团队）。",
+      "competition": "底层硬件、操作系统、终端及ICT场景的协同。",
+      "outlook": "终端操作系统与图形栈、端侧AI、算力软硬件生态。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注底层渲染和GPU方向；具体问清海思/终端/云团队、项目周期、绩效和加班。",
+      "sources": [
+        {
+          "url": "https://www.huawei.com/cn/corporate-information",
+          "label": "公司资料 · huawei.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.huawei.com/cn/annual-report/2025",
+          "label": "补充证据 · huawei.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://career.huawei.com/cn/social-recruitment-job-list",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "xiaomi",
@@ -384,7 +885,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2010年成立的智能硬件和汽车企业，港交所上市。",
+      "founders": "雷军与创业团队从互联网模式智能手机切入。",
+      "products": "手机、AIoT、HyperOS、智能汽车和座舱。",
+      "history": "由手机扩展到智能家居和汽车，2018年上市。",
+      "business": "硬件销售、互联网服务及车辆业务；2026Q3披露引用Omdia，手机出货连续25个季度全球前三。",
+      "competition": "大规模消费终端、软硬件和座舱场景形成性能优化需求。",
+      "outlook": "系统图形框架、车载3D、终端AI；关注汽车投入及部门差异。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注系统GPU/显示/座舱渲染；避免将普通应用开发误认为底层图形岗位。",
+      "sources": [
+        {
+          "url": "https://ir.mi.com/zh-hans",
+          "label": "公司资料 · ir.mi.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9#page=2",
+          "label": "补充证据 · ir.mi.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://hr.xiaomi.com/website/opportunities.html",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "xhs",
@@ -409,7 +944,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2013年成立的生活方式内容与电商平台，上海。",
+      "founders": "毛文超、瞿芳从跨境购物攻略与经验分享切入。",
+      "products": "小红书图文/视频社区、直播和商业化产品。",
+      "history": "从购物经验社区扩展到内容搜索、推荐和交易。",
+      "business": "品牌广告、营销和电商交易服务；非上市公司，统一营收及利润未核验。",
+      "competition": "内容与用户意图结合，高活跃图文视频场景，终端和媒体优化价值。",
+      "outlook": "视频理解、AI创作、端侧性能；核心GPU/图形团队规模需确认。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利公开线索：JD提及可追加AI工具和模型额度",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性投递基础设施、渲染和视觉性能岗；问清卷入业务迭代还是核心图形框架。",
+      "sources": [
+        {
+          "url": "https://cbgl.rtbchina.com/brands/xiaohongshu",
+          "label": "公司资料 · cbgl.rtbchina.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://job.xiaohongshu.com/social/position/14458",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "byte",
@@ -434,7 +998,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2012年成立的全球互联网与AI公司。",
+      "founders": "张一鸣、梁汝波等创立，以信息分发、推荐技术起步。",
+      "products": "抖音、TikTok、剪映、火山引擎、豆包。",
+      "history": "从信息分发走向短视频、电商、企业服务和大模型。",
+      "business": "广告、电商、云与AI服务；未核验私营集团完整审计业绩。",
+      "competition": "高并发媒体生产与分发、流量、推荐和AI基础设施。",
+      "outlook": "端侧与视频渲染、AI创作、GPU性能与云基础设施。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注剪映、平台图形、GPU与视频引擎团队；节奏和考核差异大，核实团队。",
+      "sources": [
+        {
+          "url": "https://www.bytedance.com/about?locale=zh",
+          "label": "公司资料 · bytedance.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.bytedance.com/products-services?locale=zh",
+          "label": "补充证据 · bytedance.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://agreennest.com/dachang/job/f30adb8e/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "alibaba",
@@ -459,7 +1057,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "1999年杭州成立的上市科技集团，电商、AI与云。",
+      "founders": "马云等18名创办成员，希望为中小企业提供在线商业机会。",
+      "products": "淘宝、天猫、阿里云、通义、夸克、高德等。",
+      "history": "B2B起步，扩展消费电商、云和AI基础设施。",
+      "business": "截至2026年9月季度AI云与算力服务收入609.73亿元，同比+53%；AI相关产品收入179.18亿元（公司披露）。",
+      "competition": "云算力规模、自研芯片/模型、平台客户和商业场景。",
+      "outlook": "云AI、终端图形和数字内容；关注研发方向是否核心且有独立预算。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利公开线索：官网介绍学习资源、年终奖励及交通/餐补等，实际以offer为准",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得投递GPU运行时、图形框架和渲染岗位；需按阿里云、平头哥、具体消费业务分别评估。",
+      "sources": [
+        {
+          "url": "https://ali-home.alibaba.com/faqs-corporate-information",
+          "label": "公司资料 · ali-home.alibaba.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.alibabagroup.com/zh-CN/document-2060147792046718976",
+          "label": "补充证据 · alibabagroup.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://jobs.alibaba.com/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "tencent",
@@ -484,7 +1116,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "1998年深圳成立，2004年港交所上市；游戏与互联网平台。",
+      "founders": "马化腾等创业成员由即时通信服务切入。",
+      "products": "微信/QQ、游戏、广告、支付、腾讯云及AI产品。",
+      "history": "通信起步，扩张游戏、社交、金融科技与产业互联网。",
+      "business": "游戏与增值服务、广告、金融科技和企业服务；2026Q3财报为集团口径。",
+      "competition": "用户生态、游戏研运和云/基础设施的多场景技术能力。",
+      "outlook": "实时渲染、游戏引擎、云GPU、AI工具链；组织和项目预算变化需持续核验。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注具体引擎、GPU虚拟化、图形技术团队；同公司不同事业群的技术空间、绩效和强度不能混为一谈。",
+      "sources": [
+        {
+          "url": "https://www.tencent.net.cn/zh-cn/who-we-are/our-story/",
+          "label": "公司资料 · tencent.net.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=1",
+          "label": "补充证据 · tencent.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://careers.tencent.com/zh-cn/search.html?pcid=40002",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "mihoyo",
@@ -509,7 +1175,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2011年起步的上海原创游戏研发企业。",
+      "founders": "大学生创业团队，以ACG原创内容与技术研发起步；核心创办者为蔡浩宇、刘伟、罗宇皓。",
+      "products": "崩坏系列、原神、崩坏：星穹铁道、绝区零。",
+      "history": "由崩坏移动端作品发展至全球跨平台大型3D游戏。",
+      "business": "主要依靠原创游戏长期运营和内容付费；非上市集团，最新审计财务和单品流水不自行估算。",
+      "competition": "风格化渲染、大规模内容生产、全球多平台性能优化。",
+      "outlook": "下一代游戏技术、工业化内容管线和AI工具。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注自研引擎/图形专家岗位。作品技术难度高；问清负责底层组件还是项目美术效果，以及项目节点强度。",
+      "sources": [
+        {
+          "url": "https://www.mihoyo.com/?introtab=honor&page=about",
+          "label": "公司资料 · mihoyo.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://jobs.mihoyo.com/?channelToken=xz67784330-aa0e4cd49f67-49d1b2364b0e",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "lilith",
@@ -534,7 +1229,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2013年上海成立的游戏研发发行商。",
+      "founders": "王信文等游戏研发人员创业，由移动游戏研发切入。",
+      "products": "小冰冰传奇、剑与远征、万国觉醒等。",
+      "history": "国内移动产品起步，拓展全球化SLG、卡牌及原创产品。",
+      "business": "自研与发行、长线运营内购；官网称全球员工约2300，人数不等于财务规模（公开页面口径）。",
+      "competition": "全球发行与多类型移动游戏研运，移动渲染性能有实际业务场景。",
+      "outlook": "跨平台内容、移动3D技术及工具链。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利公开线索：官网介绍员工心理支持及社团",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注引擎与渲染团队；SLG玩法开发与底层引擎岗位价值不同，确认项目与代码所有权。",
+      "sources": [
+        {
+          "url": "https://jobs.lilith.com/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://ancient.lilith.com/cn/us.html?nlr=1",
+          "label": "补充证据 · ancient.lilith.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "paper",
@@ -559,7 +1283,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "上海/苏州系原创游戏公司，聚焦女性向与高品质3D内容。",
+      "founders": "创办背景为女性向游戏需求；创办人姚润昊，具体法人变更与履历需区分品牌历史。",
+      "products": "暖暖系列、恋与制作人、恋与深空、无限暖暖。",
+      "history": "从换装与剧情互动扩展到实时3D角色、开放场景和多平台。",
+      "business": "游戏内容运营及付费；私营公司无可核验统一审计收入。",
+      "competition": "角色材质、服装、动画和实时美术表现形成复杂渲染需求。",
+      "outlook": "高品质角色与场景、跨平台引擎、内容制作效率。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注角色渲染、毛发/布料、引擎和性能岗；问清自研栈、引擎版本及版本节点加班。",
+      "sources": [
+        {
+          "url": "https://career.papegames.com/social/position",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.feishu.cn/customers/papergames",
+          "label": "补充证据 · feishu.cn",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "hyper",
@@ -584,7 +1337,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2017年上海成立的原创游戏研发企业。",
+      "founders": "2017年原创游戏创业团队，联合创始人钟祺翔（海猫络合物）也是《明日方舟》制作人；其2023年演讲介绍创业历程。",
+      "products": "明日方舟、明日方舟：终末地等原创IP产品。",
+      "history": "从2D策略塔防向更复杂的3D项目和原创IP扩展。",
+      "business": "游戏运营及内容付费；最新收入、利润与新项目预算未公开核实。",
+      "competition": "鲜明美术体系、原创IP和从2D走向大型3D的技术需求。",
+      "outlook": "3D渲染与工具链、跨平台性能，关注项目实际上线后迭代。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注3D渲染引擎及GPU优化；团队具体项目阶段、技术选型及返工压力需要面试验证。",
+      "sources": [
+        {
+          "url": "https://www.hypergryph.com/?mt=271",
+          "label": "公司资料 · hypergryph.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://ak.hypergryph.com/special/recruitment/",
+          "label": "补充证据 · ak.hypergryph.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.cgames.com/contents/2/2514.html",
+          "label": "补充证据 · cgames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://career.hypergryph.com/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "netease",
@@ -609,7 +1401,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "网易集团游戏业务，上市集团（NTES/9999）。",
+      "founders": "丁磊1997年创立网易，由互联网服务扩展到自主游戏业务。",
+      "products": "梦幻西游、逆水寒、永劫无间、燕云十六声等及全球发行。",
+      "history": "由早期网络游戏发展为移动、PC、主机多端研运。",
+      "business": "2026Q3游戏及相关增值服务净收入229亿元，2025同期233亿元（公司财报）。",
+      "competition": "长期游戏研运、自研技术团队、多产品和跨平台开发经验。",
+      "outlook": "大型3D、跨平台性能及AI辅助制作；不同工作室预算独立。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先看引擎核心团队与具体产品；面试核实底层职责、上海团队项目前景及工作节奏。",
+      "sources": [
+        {
+          "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results",
+          "label": "公司资料 · ir.netease.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://jobs.ultraai.site/jobs/netease/80415",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "riot",
@@ -639,7 +1460,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2006年创建的美国游戏研发商，上海有办公与研发团队。",
+      "founders": "Brandon Beck、Marc Merrill创立，希望以长期玩家体验运营游戏。",
+      "products": "League of Legends、VALORANT、TFT及相关电竞/IP。",
+      "history": "2009年英雄联盟上线，后拓展电竞、射击和其他品类。",
+      "business": "免费游戏内购、内容及电竞生态；集团独立最新收入未核验。",
+      "competition": "竞技游戏长周期版本迭代、低延迟及多硬件适配。",
+      "outlook": "全球游戏运营与新内容，关注上海团队自主研发权限。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得优先关注引擎、性能和工具岗位；英文协作、竞技帧率和跨硬件场景是关键。",
+      "sources": [
+        {
+          "url": "https://www.riotgames.com/en/who-we-are",
+          "label": "公司资料 · riotgames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.riotgames.com/en/who-we-are/riot-games-leadership/brandon-beck",
+          "label": "补充证据 · riotgames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.riotgames.com/en/who-we-are/riot-games-leadership/marc-merrill",
+          "label": "补充证据 · riotgames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "ubisoft",
@@ -664,7 +1524,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "法国全球游戏集团，上海工作室。",
+      "founders": "1986年Guillemot家族五兄弟创业，最初经营游戏发行。",
+      "products": "Assassin’s Creed、Far Cry、Just Dance等；Anvil等生产技术。",
+      "history": "从发行转向全球工作室及大型跨平台3A项目。",
+      "business": "游戏销售、追加内容、订阅与授权；集团业绩及实际上海工作室项目应分开。",
+      "competition": "开放世界制作流程、跨平台工具链和全球协作经验。",
+      "outlook": "项目组合调整与制作效率；需核实工作室具体项目是否续期。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性推荐。大型3A技术经验可迁移，但岗位如果偏外协或内容制作，与引擎核心有区别；问项目存续和职级。",
+      "sources": [
+        {
+          "url": "https://www.ubisoft.com/en-us/company/about-us/our-story",
+          "label": "公司资料 · ubisoft.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-us/company/careers/locations/shanghai",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "unity",
@@ -689,7 +1578,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "Unity中国合资业务，团结引擎。",
+      "founders": "2022年Unity与本土合作伙伴建立合资公司，满足中国开发者与产业应用；不是美国Unity集团同一雇主。",
+      "products": "团结引擎、实时3D工具、面向国产平台和行业应用的技术。",
+      "history": "2022年合资成立，后推出本地化团结引擎与版本手册。",
+      "business": "引擎授权、企业软件和技术服务；中国独立营收未核验。",
+      "competition": "通用实时3D产品、编辑器与平台适配，技术可服务多个行业。",
+      "outlook": "国产平台、移动端、车载和引擎能力迭代。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注核心渲染/引擎团队；确认本地源码分支、国际版同步、商业支持与核心开发比例。",
+      "sources": [
+        {
+          "url": "https://unity.com/cn/blog/news/unity-forms-new-venture-to-manage-china-operations",
+          "label": "公司资料 · unity.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://unity.cn/tuanjie/tuanjieyinqing",
+          "label": "补充证据 · unity.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://docs.unity.cn/cn/tuanjiemanual/Manual/",
+          "label": "补充证据 · docs.unity.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://recruiting.unity.cn/index/position/list",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "yotta",
@@ -714,7 +1642,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "上海友塔网络科技，移动游戏研发与全球发行。",
+      "founders": "创业背景为移动游戏与海外市场；创始人姓名及历史融资未可靠核验。",
+      "products": "海外策略、经营类手机游戏，包括Mafia City等。",
+      "history": "从移动游戏研发扩展至多语言地区长线运营。",
+      "business": "主要是游戏内购与海外发行；公司统一审计收入未取得。",
+      "competition": "海外版本运营、本地化、移动适配经验。",
+      "outlook": "3D移动游戏内容和性能、全球产品增长；重点核验新项目。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注3D客户端与引擎岗位；确认是否长期维护老产品，或承担新引擎模块，有无清晰技术晋升路径。",
+      "sources": [
+        {
+          "url": "https://yottagames.com.cn/zh/about",
+          "label": "公司资料 · yottagames.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.yottagames.com.cn/zh/social-detail?jobTypes=%5B4%5D",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "giant",
@@ -739,7 +1696,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "中国上市游戏集团，上海，A股002558。",
+      "founders": "史玉柱以巨人品牌创业，游戏业务在网络游戏兴起时期发展。",
+      "products": "征途、球球大作战、超自然行动组等。",
+      "history": "由大型网络游戏拓展移动、休闲竞技与新内容。",
+      "business": "2026年前三季度营收66.85亿元，同比+98.45%（公司公告）；增长不能直接推断所有项目招聘。",
+      "competition": "自有游戏IP、长线运营与新产品迭代能力。",
+      "outlook": "关注新产品保留率、3D项目与引擎投入。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性投递。优先真正有渲染或引擎独立职责的团队；老端游维护和新3D项目需分开评估。",
+      "sources": [
+        {
+          "url": "https://www.hngiant.com/about.html",
+          "label": "公司资料 · hngiant.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645387.PDF#page=2",
+          "label": "补充证据 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.ztgame.cn/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "d5",
@@ -764,7 +1755,56 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "南京实时3D可视化软件企业，D5渲染器。",
+      "founders": "2015年由新加坡A*STAR研究背景团队回国创业，黄首志为联合创始人、负责实时渲染研发（中国计算机学会2021年论坛）。",
+      "products": "D5 Render、实时光追、AI辅助场景、建筑可视化工作流。",
+      "history": "2015年回国创业；2020年6月发布D5 Render；早期深度改造UE4，研发实时GI等模块，后扩展AI和可视化工作流。",
+      "business": "软件订阅及专业/企业工作流；最新审计营收、利润未核验。",
+      "competition": "实时渲染就是产品核心，建筑大场景、光照、光追、资产管理有具体性能难题。",
+      "outlook": "AI辅助材质/场景及实时神经渲染、全球建筑软件生态。",
+      "compensation": [
+        "公开历史招聘：神经渲染20–50K/月×14，UE开发15–22K/月×14，两个职位均已下架，不代表当前待遇。",
+        "福利公开线索：官网列出补充医疗、年终奖、带薪假、课程报销等",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先推荐南京渲染专家关注；核实自研渲染模块与第三方引擎比例、跨平台计划、研发与客户交付边界。",
+      "sources": [
+        {
+          "url": "https://www.d5render.cn/about-us/",
+          "label": "公司资料 · d5render.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.d5render.cn/join-us/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.yocsef.org.cn/YOCSEF/Branches/Nanjing/Upcoming_Events/lt/2021-06-27/731152.shtml",
+          "label": "补充证据 · yocsef.org.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.d5render.cn/terms-of-use/",
+          "label": "补充证据 · d5render.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.nowcoder.com/jobs/detail/399762",
+          "label": "补充证据 · nowcoder.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.nowcoder.com/jobs/detail/331820?channel=newCompanyPage&pageSource=5012",
+          "label": "补充证据 · nowcoder.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "puxu",
@@ -789,7 +1829,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "南京普旭科技，2009年起步的仿真与可视化企业。",
+      "founders": "面向工程仿真全流程服务的创业背景，创始人身份暂未核验。",
+      "products": "仿真软件、可视化与工程技术服务。",
+      "history": "由仿真服务发展到自有软件和全流程方案。",
+      "business": "企业软件及项目服务；2026半年报可查，具体图形业务占比未知。",
+      "competition": "工程仿真场景及专业可视化、可交付客户应用。",
+      "outlook": "行业3D、数字孪生与可视化平台；区分产品研发和现场交付。",
+      "compensation": [
+        "官网公开3D渲染引擎工程师18–36K元/月（本次核验在招，未披露薪数）；仅该职位。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注南京工程图形岗位；问清是否研发可复用图形底座、客户项目出差以及技术自主权。",
+      "sources": [
+        {
+          "url": "https://www.puxutek.com/about/",
+          "label": "公司资料 · puxutek.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.puxutek.com/recruit/research/2842.html",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202608271828535656",
+          "label": "补充证据 · xinsanban.eastmoney.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "microfeel",
@@ -814,7 +1888,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "面向AI与3D空间创作的创业团队。",
+      "founders": "官网介绍具有芬兰科研背景的团队；创始人及成立年份未核实。",
+      "products": "面向3D世界创作、智能体、空间内容的产品与技术。",
+      "history": "从研究和创业走向3D生成/创作方向；未验证完整商业里程碑。",
+      "business": "可能以创作工具和企业服务变现；目前付费模式、收入和客户未核实，不能视为已实现。",
+      "competition": "AI与3D交叉研发、小团队探索空间；是否形成独立技术壁垒仍需验证。",
+      "outlook": "AI生成3D场景、实时可视化；关注产品用户、融资跑道及落地。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "观察型机会。适合愿承担早期产品风险的图形/AI专家；要求明确正式雇主、业务收入、现金跑道、岗位职责。",
+      "sources": [
+        {
+          "url": "https://www.3dmicrofeel.com/about/",
+          "label": "公司资料 · 3dmicrofeel.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.3dmicrofeel.com/intro_joinus/",
+          "label": "补充证据 · 3dmicrofeel.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.3dmicrofeel.com/open_position/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "sensetime",
@@ -839,7 +1947,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2014年成立、港交所上市的AI企业。",
+      "founders": "源于计算机视觉研究与产业转化；汤晓鸥是公司创立核心人物。",
+      "products": "计算机视觉软件、生成式AI、算力和行业解决方案。",
+      "history": "从视觉识别扩展到生成式AI、大模型及算力基础设施。",
+      "business": "软件/平台及项目服务，分部收入和利润查上市披露。",
+      "competition": "计算机视觉与AI工程能力，三维重建和图形与视觉结合的技术空间。",
+      "outlook": "生成式AI、视觉模型、3D内容；关注持续商业化及现金流。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性投递3D算法、神经渲染与GPU加速团队；核实研究到产品的路径及模型工程是否替代传统图形职责。",
+      "sources": [
+        {
+          "url": "https://www.sensetime.com/cn/about",
+          "label": "公司资料 · sensetime.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.sensetime.com/cn/investor",
+          "label": "补充证据 · sensetime.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://cn.linkedin.com/jobs/view/%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88-at-sensetime-%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80-4493858706",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "nio",
@@ -864,7 +2006,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2014年成立的智能电动车公司，NYSE/HKEX/SGX上市。",
+      "founders": "李斌创办，围绕智能电动车和用户服务。",
+      "products": "NIO、乐道、萤火虫车型，换电、智能座舱等。",
+      "history": "从高端智能车发展至多品牌、服务和能源网络。",
+      "business": "整车与服务销售；2026Q3调整后归属普通股东净利润8.287亿元（非GAAP，非经营现金流）。",
+      "competition": "座舱、车云协同、用户服务和整车软硬件体验。",
+      "outlook": "座舱3D、端侧AI和车载性能；整车竞争与成本控制是风险。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注座舱渲染及系统图形；明确车辆平台版本周期、车载安全标准及团队工作内容，不把普通UI当引擎。",
+      "sources": [
+        {
+          "url": "https://ir.nio.com/zh-hans",
+          "label": "公司资料 · ir.nio.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-third-quarter-2026-financial-results/",
+          "label": "补充证据 · ir.nio.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://nio.jobs.feishu.cn/index/position/7719090863075707199/detail",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "51world",
@@ -889,7 +2065,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "2015年成立的数字孪生与空间计算公司，港股6651。",
+      "founders": "创始人李熠为董事长兼CEO（2026年10月港交所公告）；创业目标是将真实世界数字化。",
+      "products": "51Aes、51Sim、51Earth等数字孪生与仿真相关平台。",
+      "history": "从大场景三维可视化拓展空间数字化与行业应用。",
+      "business": "企业软件和行业解决方案；官网客户数为公司自述，不代表持续付费客户。",
+      "competition": "大场景空间数据和实时3D融合，与纯娱乐渲染场景不同。",
+      "outlook": "数字孪生、地理空间、实时渲染；跟踪项目毛利、回款及标准软件占比。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注大世界渲染和3D引擎；避免长期纯定制项目，确认实际有底层架构研发。",
+      "sources": [
+        {
+          "url": "https://www.51world.com.cn/about",
+          "label": "公司资料 · 51world.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.51aes.com/about/company",
+          "label": "补充证据 · 51aes.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102800020_c.pdf#page=2",
+          "label": "补充证据 · www1.hkexnews.hk",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://51world.zhiye.com/social/jobs",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "zwsoft",
@@ -915,7 +2130,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
+    "profile": {
+      "basic": "中望软件，科创板688083，国产工业软件公司。",
+      "founders": "1998年起步，杜玉林长期领导中望国产CAD业务；招股书披露前身成立时间和管理层。",
+      "products": "中望CAD、中望3D及CAD/CAM/CAE软件。",
+      "history": "从CAD扩展到三维设计与仿真一体化。",
+      "business": "工业软件许可、订阅和服务；营收及利润查季度披露。",
+      "competition": "几何内核、CAD大模型显示、精确计算与工业工作流积累。",
+      "outlook": "国产工业软件、复杂装配性能、3D几何和AI辅助设计。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注CAD图形引擎/几何求解与大数据渲染；行业技术稳定但与游戏渲染不同，确认工作地点及底层研发比例。",
+      "sources": [
+        {
+          "url": "https://www.zwsoft.cn/about",
+          "label": "公司资料 · zwsoft.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://star.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688083",
+          "label": "补充证据 · star.sse.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6934882&stockid=688083",
+          "label": "补充证据 · money.finance.sina.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.zwsoft.cn/job",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "bilibili",
@@ -940,7 +2194,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "2009年起步的视频与内容社区，NASDAQ/HKEX上市。",
+      "founders": "早期由徐逸创办，后来陈睿参与发展并担任管理职务；两者角色不应混同。",
+      "products": "B站视频、直播、游戏、社区及内容创作工具。",
+      "history": "从二次元社区拓展长短视频、直播、商业化和游戏。",
+      "business": "2026Q3净营业额同比+8%、广告+20%、毛利率37.3%（公司财报）。",
+      "competition": "社区内容生态、多媒体和分发技术、游戏用户场景。",
+      "outlook": "AI视频理解及内容创作、端侧性能、游戏平台。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注媒体GPU、图形算法和游戏引擎；明确是通用视频还是3D管线，项目预算与职级。",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/blackboard/aboutUs.html",
+          "label": "公司资料 · bilibili.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400716_c.pdf#page=4",
+          "label": "补充证据 · www1.hkexnews.hk",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://bilibili.github.io/join-us/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "xd",
@@ -965,7 +2253,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "心动公司，2019年港交所上市，游戏研发及TapTap平台。",
+      "founders": "游戏创业与社区平台结合，创办者黄一孟；具体各品牌成立时间不同。",
+      "products": "TapTap、游戏自研和发行，如香肠派对等。",
+      "history": "从游戏研发发行扩展到玩家发现、评价及开发者生态。",
+      "business": "游戏收入、平台信息服务与广告；官网历史规模数据不当作当前MAU。",
+      "competition": "游戏研发与分发社区协同、独立开发者生态。",
+      "outlook": "平台工具、全球游戏发行、自研游戏；需分清平台与游戏团队。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注自研游戏图形岗位；TapTap平台多数岗位不等于引擎研发，先筛具体项目。",
+      "sources": [
+        {
+          "url": "https://www.xd.com/about-us/",
+          "label": "公司资料 · xd.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://api.xd.com/hr/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "yoozoo",
@@ -990,7 +2307,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "上海游族网络，A股上市游戏企业。",
+      "founders": "林奇于2009年创业，早期深耕网页及在线游戏。",
+      "products": "自研及发行移动/网页游戏，三国、SLG等产品。",
+      "history": "从页游拓展移动和海外发行。",
+      "business": "游戏产品运营及发行，集团财务见2026第三季度报告。",
+      "competition": "海外本地化、游戏运营与存量IP经验。",
+      "outlook": "新产品结构与海外经营；需跟踪核心技术投入和项目供给。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注新3D项目或图形框架岗；验证产品开发阶段、引擎所有权与长期岗位稳定性。",
+      "sources": [
+        {
+          "url": "https://www.yoozoo.com/about/",
+          "label": "公司资料 · yoozoo.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636518.PDF#page=2",
+          "label": "补充证据 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.yoozoo.com/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "shengqu",
@@ -1015,7 +2366,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "盛趣游戏，历史品牌为盛大游戏。",
+      "founders": "1999年网络游戏创业背景；盛大集团创办史与盛趣现有法人应区分。",
+      "products": "传奇、龙之谷等网络游戏与移动游戏。",
+      "history": "从早期网络游戏运营、研发到2019年更名盛趣游戏。",
+      "business": "在线游戏运营、增值内容和IP；独立财务不以控股集团全部业务替代。",
+      "competition": "长周期网络游戏研运和成熟IP、存量客户端技术经验。",
+      "outlook": "老产品升级、新游戏技术与引擎现代化。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注明确的新引擎/渲染重构岗位；问清是否长期维护老项目、技术栈与转岗机制。",
+      "sources": [
+        {
+          "url": "https://www.shengqugames.com/cn/about",
+          "label": "公司资料 · shengqugames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.shengqugames.com/cn/detail?id=304748&type=18",
+          "label": "补充证据 · shengqugames.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.shengqugames.com/m/cn/index.html",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "manjuu",
@@ -1040,7 +2425,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "上海蛮啾网络，原创游戏研发团队。",
+      "founders": "从二次元游戏创作切入；创办人及融资情况没有可靠核验。",
+      "products": "碧蓝航线及原创游戏项目。",
+      "history": "2017年碧蓝航线上线后走向多地区运营，并继续研发新内容。",
+      "business": "游戏内购、内容运营；最新收入、人员数量未公开核实。",
+      "competition": "二次元美术、长线运营和角色内容经验。",
+      "outlook": "若新项目采用3D技术，会产生角色和渲染需求；具体团队配置待确认。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注图形、引擎或TA技术岗；没有岗位证据时不将整个公司视为正在招聘图形专家。",
+      "sources": [
+        {
+          "url": "https://www.manjuu.com/",
+          "label": "公司资料 · manjuu.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://career.manjuu.com/",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "moye",
@@ -1065,7 +2479,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "2014年成立的游戏研发及发行公司；南京团队具体地址待核验。",
+      "founders": "创业背景及创始人个人履历尚缺可靠披露。",
+      "products": "神魔战纪等游戏产品及开发运营。",
+      "history": "官网显示以移动游戏研发运营起步；近期产品与法人变化待补证。",
+      "business": "游戏内购和相关发行服务；集团用户宣传不等于单公司营收或活跃用户。",
+      "competition": "移动游戏制作经验；尚难验证独立引擎技术壁垒。",
+      "outlook": "关注新项目技术路线及南京实际研发布局。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "观察型机会。仅对明确3D渲染或引擎JD投入精力；先核实工作地点、雇主、项目职责与规模。",
+      "sources": [
+        {
+          "url": "https://www.moyegame.com/view/client/show_company.htm",
+          "label": "公司资料 · moyegame.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.moyegame.com/client/showGames",
+          "label": "补充证据 · moyegame.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.moyegame.com/client/posts",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "dsee",
@@ -1090,7 +2538,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "南京达斯琪数字科技，创新显示与数字内容企业。",
+      "founders": "东南大学公开介绍：2016年周全与团队创业，源于显示技术研发。",
+      "products": "DSee.Lab全息视觉显示、LED显示设备及内容展示。",
+      "history": "2016年创办、2017年创新赛事，扩展到商业数字展示项目。",
+      "business": "硬件设备、数字内容和项目服务；无核验的独立现期收入。",
+      "competition": "软硬件显示一体、特殊显示设备的视觉内容处理。",
+      "outlook": "3D显示、空间展示和内容制作；关注设备销量与持续软件收入。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "适合对显示/视觉算法和软硬件结合感兴趣者；若专攻游戏引擎，确认职责是否具有足够图形研发深度。",
+      "sources": [
+        {
+          "url": "https://sp.seu.edu.cn/2019/0815/c22797a282338/page.htm",
+          "label": "公司资料 · sp.seu.edu.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.dseelab.com/contact/home",
+          "label": "补充证据 · dseelab.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.njicg.com/article/324",
+          "label": "补充证据 · njicg.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.dseelab.com/join-us",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "enflame",
@@ -1115,7 +2602,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "2018年3月成立的上海AI计算芯片与算力系统企业，2026年科创板上市（688801）。",
+      "founders": "赵立东、张亚林联合创办，曾在AMD等芯片行业任职；上市公告书介绍张亚林参与上海研发中心及多媒体IP等工作。",
+      "products": "邃思芯片、云燧计算产品、AI计算软件栈。",
+      "history": "从云端计算芯片研发扩展到硬件系统和软件平台。",
+      "business": "向AI计算客户提供加速卡和算力方案；财务以交易所披露为准，未取得具体数字。",
+      "competition": "芯片架构、编译与性能建模、训练推理软件适配。",
+      "outlook": "计算效率、模型适配、大规模系统；优先核实软件团队真实任务。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "GPU计算优化可重点关注；不是传统实时图形主业，勿将AI芯片建模误作图形驱动。",
+      "sources": [
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688801",
+          "label": "公司资料 · sse.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-09-10/1225556294.PDF#page=21",
+          "label": "补充证据 · static.cninfo.com.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://cn.linkedin.com/jobs/view/ai%E8%8A%AF%E7%89%87%E5%BB%BA%E6%A8%A1%E4%B8%8E%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88-at-enflame-4478962187",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "intel",
@@ -1140,7 +2661,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "美国上市半导体企业，覆盖CPU、GPU与晶圆代工。",
+      "founders": "1968年Robert Noyce与Gordon Moore创办，源自半导体产业早期创新。",
+      "products": "Core、Xeon、Arc/Xe图形、软件工具及Foundry。",
+      "history": "存储芯片起步，扩展x86、集成与独显及代工业务。",
+      "business": "芯片销售与代工；2026Q3官方财报披露各业务经营表现。",
+      "competition": "x86生态、集成图形与底层软件体系、芯片制造经验。",
+      "outlook": "PC/AI、GPU图形、先进制程；代工及战略调整可能影响团队，具体岗位核实。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注上海图形驱动和GPU性能；先确认当地正式招聘、编译/驱动职责及团队路线。",
+      "sources": [
+        {
+          "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+          "label": "公司资料 · intc.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.shanghaircw.cn/job1097864609.shtml",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "jixian",
@@ -1165,7 +2715,36 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。",
+    "profile": {
+      "basic": "南京击弦网络，公开招聘平台有公司主体记录。",
+      "founders": "招聘平台显示2020年成立；创始人、创立背景未经公司官方证实。",
+      "products": "公开线索涉及软件/游戏业务；具体已上线产品未核实。",
+      "history": "除注册和招聘平台信息外，缺乏可信里程碑。",
+      "business": "实际变现模式、客户、收入及经营稳定性均未核验。",
+      "competition": "目前不足以判断技术壁垒或团队规模。",
+      "outlook": "需先核实真实游戏产品、研发项目和持续招聘需求。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "暂列观察，不作积极推荐。先确认法人与实际雇主、官网/作品、招聘原文及团队稳定性。",
+      "sources": [
+        {
+          "url": "https://m.zhipin.com/companys/cb6ff45557dd67561H1_2Nu8GVU~.html",
+          "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://innohere.com/ir/160262/general.html",
+          "label": "补充证据 · innohere.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "tgc",
@@ -1195,7 +2774,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。",
+    "profile": {
+      "basic": "2006年成立的独立创意游戏公司，美国总部，上海招聘。",
+      "founders": "陈星汉（Jenova Chen）、Kellee Santiago在美国南加州大学学生创作项目后创业。",
+      "products": "Flower、Journey、Sky: Children of the Light（光·遇）。",
+      "history": "从实验性作品到主机游戏及全球移动跨平台社交游戏。",
+      "business": "游戏发行及长线游戏内容付费；公司未公开统一审计收入。",
+      "competition": "独特的视觉表达、光照/大气与跨平台体验，画面性能为产品核心。",
+      "outlook": "实时渲染质量、跨平台画面和规模化内容更新。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先推荐。官网岗位含Vulkan/Metal等方向，适合深度实时图形；确认上海职责、技术管理路径与英文协作。",
+      "sources": [
+        {
+          "url": "https://americanart.si.edu/blog/eye-level/2011/12/810/people-behind-video-games-thatgamecompany",
+          "label": "公司资料 · americanart.si.edu",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://api.ashbyhq.com/posting-api/job-board/thatgamecompany",
+          "label": "公开招聘数据/办公地址",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://jobs.ashbyhq.com/thatgamecompany",
+          "label": "企业招聘入口",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "meshy",
@@ -1225,7 +2838,51 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。",
+    "profile": {
+      "basic": "2023年起步的AI 3D创作工具企业，上海有研发招聘。",
+      "founders": "Ethan Hu（胡渊鸣）创办，从降低3D内容生产门槛切入。",
+      "products": "文本/图像生成3D模型、纹理及资产创作工具。",
+      "history": "从生成工具走向3D商业平台；2026年公司宣布完成近4亿美元融资、估值15亿美元。",
+      "business": "订阅/API等商业服务；2026年公司公告ARR超1亿美元，非审计收入或利润。",
+      "competition": "AI模型与3D资产工作流结合，模型质量、拓扑及推理效率影响产品。",
+      "outlook": "可控3D生成、网格处理、GPU推理效率与生产工具集成；融资和ARR并不保证盈利。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "优先关注AI×图形交叉岗位；查清是模型训练、几何算法、GPU kernel还是传统渲染，及期权兑现条件。",
+      "sources": [
+        {
+          "url": "https://www.meshy.ai/careers",
+          "label": "企业招聘入口",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.graniteasia.com/news/what-it-took-to-build-a-1-5b-company-with-ceo-of-meshy-ethan-hu",
+          "label": "补充证据 · graniteasia.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
+          "label": "补充证据 · prnewswire.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/meshy-raises-nearly-400-million-at-a-1-5-billion-valuation-the-largest-round-to-date-in-ai-3d-302828384.html",
+          "label": "补充证据 · prnewswire.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://api.ashbyhq.com/posting-api/job-board/meshy",
+          "label": "公开招聘数据/办公地址",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "moonton",
@@ -1250,7 +2907,46 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。",
+    "profile": {
+      "basic": "2014年成立、上海起步的全球游戏开发和发行公司。",
+      "founders": "创业背景为移动游戏全球化，创始人个人履历待可靠来源核验。",
+      "products": "Mobile Legends: Bang Bang、Watcher of Realms等。",
+      "history": "由移动游戏面向海外MOBA与电竞；2026年媒体报道沙特Savvy收购获监管批准，是否交割仍需正式确认。",
+      "business": "海外游戏内购、电竞与运营；交易估值不是当前收入或职工待遇。",
+      "competition": "长周期MOBA、多地区低端设备适配及实时竞技性能。",
+      "outlook": "全球研发与跨平台扩张；并购时期关注项目和激励政策调整。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "值得关注图形和PC/移动引擎职位；尽调具体团队及交易后的汇报关系和权益。",
+      "sources": [
+        {
+          "url": "https://cn.moonton.com/about/index.html",
+          "label": "公司资料 · cn.moonton.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://cn.moonton.com/news/69.html",
+          "label": "补充证据 · cn.moonton.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34443014",
+          "label": "补充证据 · thepaper.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://moonton.jobs.feishu.cn/index/?category=6791702736615426317&current=1&functionCategory=&job_hot_flag=&keywords=&limit=10&location=&project=&type=",
+          "label": "企业招聘入口",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "happyelements",
@@ -1275,7 +2971,41 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。",
+    "profile": {
+      "basic": "2009年起步的游戏研发与运营公司，上海团队。",
+      "founders": "创业背景在社交/休闲游戏；创办人姓名及背景未可靠核实。",
+      "products": "开心消消乐、休闲游戏、偶像与3D游戏产品。",
+      "history": "从休闲社交游戏扩展到多类型内容与原创IP。",
+      "business": "游戏内购及发行；最新集团收入未核实。",
+      "competition": "长线移动运营和内容制作、端侧性能需求。",
+      "outlook": "关注新3D项目、AI推理和内容生产技术。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注UE/引擎和图形团队；核验是否有上线项目、底层技术职责及资源投入。",
+      "sources": [
+        {
+          "url": "https://career.nankai.edu.cn/correcruit/content/id/117607.html",
+          "label": "公司资料 · career.nankai.edu.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.intel.cn/content/www/cn/zh/artificial-intelligence/s8-accelerates-happy-elements-game-ai-inference.html",
+          "label": "补充证据 · intel.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://app.mokahr.com/social-recruitment/leyuansu/2358",
+          "label": "企业招聘入口",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   },
   {
     "id": "of3d",
@@ -1306,6 +3036,50 @@
       }
     ],
     "checkedAt": "2026-12-29",
-    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。"
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态独立核验。",
+    "profile": {
+      "basic": "原力数字，2010年成立的3D数字内容制作企业，南京/上海布局。",
+      "founders": "创始人赵锐任董事长兼总经理，创业方向为数字内容及3D生产服务（北交所2026年招股书）。",
+      "products": "3D动画、游戏美术、数字内容生产及技术流程。",
+      "history": "从3D制作服务发展至国际客户、动画和游戏项目。",
+      "business": "项目制作及服务收入，2026半年度报告可查；客户名单为公司介绍，不代表在执行合同。",
+      "competition": "大型3D资产与动画生产流程、DCC工具集成、客户项目经验。",
+      "outlook": "AI辅助生产、实时引擎与自动化工具；关注交付质量和复用技术。",
+      "compensation": [
+        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
+        "福利与实际加班强度尚无足够可核验的团队级数据。",
+        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+      ],
+      "recommendation": "选择性关注引擎工具/几何/渲染管线；区分面向客户项目的制作岗与长期工程平台研发。",
+      "sources": [
+        {
+          "url": "https://www.of3d.com/aboutUs",
+          "label": "公司资料 · of3d.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.of3d.com/contactUs",
+          "label": "公开招聘数据/办公地址",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202608111827859242",
+          "label": "补充证据 · xinsanban.eastmoney.com",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.bse.cn/disclosure/2026/2026-06-11/1781172855_768972.pdf#page=15",
+          "label": "补充证据 · bse.cn",
+          "date": "2026-12-29"
+        },
+        {
+          "url": "https://www.of3d.com/joinUs",
+          "label": "企业招聘入口",
+          "date": "2026-12-29"
+        }
+      ],
+      "updatedAt": "2026-12-29",
+      "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
   }
 ]
