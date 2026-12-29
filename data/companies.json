@@ -989,13 +989,28 @@
     ],
     "tier": "T1",
     "tierReason": "移动OS图形、GPU性能及内容创作方向",
-    "careerUrl": "https://agreennest.com/dachang/job/f30adb8e/",
-    "status": "发现线索待复核",
+    "careerUrl": "https://jobs.bytedance.com/experienced/position",
+    "status": "官网核实27个相关及邻近正式社招岗位（上海27；南京3为车载端侧异构计算方向，多城可选）",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "待核实",
     "difficulty": "无录取率；以各JD经验与技能门槛为准",
     "evidence": [
+      {
+        "label": "官方社会招聘入口",
+        "url": "https://jobs.bytedance.com/experienced/position",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "官方GPU性能优化工程师详细JD",
+        "url": "https://jobs.bytedance.com/experienced/position/7613984199447939381/detail",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "官方游戏引擎开发专家详细JD",
+        "url": "https://jobs.bytedance.com/experienced/position/7416338799603288330/detail",
+        "date": "2026-12-29"
+      },
       {
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://agreennest.com/dachang/job/f30adb8e/",
@@ -1017,7 +1032,7 @@
         "福利与实际加班强度尚无足够可核验的团队级数据。",
         "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
       ],
-      "recommendation": "优先关注剪映、平台图形、GPU与视频引擎团队；节奏和考核差异大，核实团队。",
+      "recommendation": "优先关注移动OS GPU驱动性能（A144277）、抖音游戏/客户端引擎专家（A56539A/A121300）、剪映特效SDK（A142270A）、UE合成数据及Seed深度学习异构计算。南京已核实三个车载端侧推理/架构方向，属于邻近技术而非纯图形引擎。以上仍应按具体岗位核实技术权责、团队工作节奏与待遇。",
       "sources": [
         {
           "url": "https://www.bytedance.com/about?locale=zh",
@@ -1032,6 +1047,11 @@
         {
           "url": "https://agreennest.com/dachang/job/f30adb8e/",
           "label": "公开招聘/企业资料（首轮检索）",
+          "date": "2026-12-29"
+        },
+        {
+          "label": "字节官方社招：上海及南京岗位检索",
+          "url": "https://jobs.bytedance.com/experienced/position",
           "date": "2026-12-29"
         }
       ],

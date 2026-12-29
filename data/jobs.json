@@ -1008,48 +1008,6 @@
     }
   },
   {
-    "id": "byte-mobileos-perf",
-    "companyId": "byte",
-    "title": "GPU性能优化工程师-移动OS",
-    "city": "上海",
-    "direction": "GPU性能优化",
-    "seniority": "经验型",
-    "requirements": "移动GPU、UMD/KMD经验；系统图形组件性能和软硬件协作",
-    "status": "待核实",
-    "sourceType": "第三方",
-    "sourceUrl": "https://agreennest.com/dachang/job/f30adb8e/",
-    "sourceLabel": "公开招聘平台或索引",
-    "checkedAt": "2026-12-29",
-    "firstSeenAt": "2026-12-29",
-    "salary": "未披露",
-    "salaryType": "未披露",
-    "notes": "较早的招聘镜像；当前官网状态未核验",
-    "jd": {
-      "responsibilities": [
-        "主导移动端图形系统设计评审",
-        "增强图形组件并解决系统层性能问题",
-        "参与定义新一代显示软硬件架构"
-      ],
-      "qualifications": [
-        "熟悉移动GPU与UMD或KMD，能实际完成性能优化",
-        "经验年限未披露"
-      ],
-      "preferred": [
-        "SR/VRS/FDM、ARM SoC及QCOM/MTK",
-        "Shader占用/利用率、GPU频率带宽策略"
-      ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
-      "sourceUrl": "https://agreennest.com/dachang/job/f30adb8e/",
-      "linkLabel": "第三方职位原文/线索",
-      "checkedAt": "2026-12-29"
-    },
-    "workplace": {
-      "location": "上海；招聘信息未明确办公楼或门牌",
-      "precision": "仅核实城市（更详细地址未披露或未核实）",
-      "sourceUrl": "https://agreennest.com/dachang/job/f30adb8e/"
-    }
-  },
-  {
     "id": "alibaba-qwen-display",
     "companyId": "alibaba",
     "title": "千问事业部-显示渲染专家",
@@ -2263,6 +2221,1143 @@
       "location": "上海；招聘信息未明确办公楼或门牌",
       "precision": "仅核实城市（更详细地址未披露或未核实）",
       "sourceUrl": "https://www.mianshima.com/job/63/7670465533503179017"
+    }
+  },
+  {
+    "id": "byte-mobileos-perf",
+    "companyId": "byte",
+    "title": "GPU性能优化工程师-移动OS（北京/上海）",
+    "city": "上海",
+    "direction": "GPU驱动/虚拟化",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7613984199447939381/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A144277）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "熟悉移动GPU；具有UMD或KMD驱动实战及性能优化落地经验。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A144277；官网列出的全部城市：上海。原第三方记录已升级为官网确认。",
+    "jd": {
+      "responsibilities": [
+        "设计移动图形系统方案，处理图形组件的系统级性能瓶颈",
+        "参与下一代显示软硬件架构定义。"
+      ],
+      "qualifications": [
+        "熟悉移动GPU",
+        "具有UMD或KMD驱动实战及性能优化落地经验。"
+      ],
+      "preferred": [
+        "SR/VRS/FDM",
+        "ARM SoC、QCOM/MTK",
+        "Shader Occupancy/Utilization、GPU频率带宽Governor。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7613984199447939381/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7613984199447939381/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7613984199447939381/detail"
+    },
+    "evidence": [
+      {
+        "label": "历史第三方岗位镜像",
+        "url": "https://agreennest.com/dachang/job/f30adb8e/",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "byte-7416338799603288330",
+    "companyId": "byte",
+    "title": "游戏引擎开发专家（云原生方向）-抖音直播",
+    "city": "上海",
+    "direction": "渲染引擎/游戏开发",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7416338799603288330/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A56539A）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "熟练C++、Unity或Unreal；丰富游戏开发经验，掌握3D图形学、数学、数据结构和操作系统。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A56539A；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "开发云原生游戏技术，探索云端渲染部署、故障定位及云端和客户端逻辑协同。"
+      ],
+      "qualifications": [
+        "熟练C++、Unity或Unreal",
+        "丰富游戏开发经验，掌握3D图形学、数学、数据结构和操作系统。"
+      ],
+      "preferred": [
+        "官网未单列优先项。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7416338799603288330/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7416338799603288330/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7416338799603288330/detail"
+    }
+  },
+  {
+    "id": "byte-7673495040782289157",
+    "companyId": "byte",
+    "title": "客户端渲染引擎研发工程师 - 抖音研发",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "3年以上",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7673495040782289157/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A188439）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，3年以上iOS/Mac；Swift/C++，熟悉SwiftUI或Compose渲染机制，能使用Instruments与System Trace。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A188439；官网列出的全部城市：深圳、上海、北京。",
+    "jd": {
+      "responsibilities": [
+        "迭代跨端渲染基础框架，完善iOS声明式UI核心能力",
+        "定位掉帧、启动和内存问题，搭建性能监控。"
+      ],
+      "qualifications": [
+        "本科及以上，3年以上iOS/Mac",
+        "Swift/C++，熟悉SwiftUI或Compose渲染机制，能使用Instruments与System Trace。"
+      ],
+      "preferred": [
+        "Skia、OpenGL、Vulkan、Metal",
+        "Compose Multiplatform",
+        "iOS底层或性能工具、开源经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7673495040782289157/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7673495040782289157/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：深圳、上海、北京）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7673495040782289157/detail"
+    }
+  },
+  {
+    "id": "byte-7632222840893098293",
+    "companyId": "byte",
+    "title": "特效研发工程师 - 剪映CapCut",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7632222840893098293/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A142270A）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，C/C++扎实；熟悉OpenGL、Metal或Vulkan及GPU渲染管线；了解FFmpeg及视频框架，具备Agent工具链兴趣或经验。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A142270A；官网列出的全部城市：深圳、广州、杭州、北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "研发多端特效SDK、渲染引擎，优化调色、人像及转场效果",
+        "搭建面向AI Agent的渲染Skill/CLI和Code2Video能力。"
+      ],
+      "qualifications": [
+        "本科及以上，C/C++扎实",
+        "熟悉OpenGL、Metal或Vulkan及GPU渲染管线",
+        "了解FFmpeg及视频框架，具备Agent工具链兴趣或经验。"
+      ],
+      "preferred": [
+        "图形引擎、多媒体SDK、CLI、AIGC视频或Agent架构经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7632222840893098293/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7632222840893098293/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：深圳、广州、杭州、北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7632222840893098293/detail"
+    }
+  },
+  {
+    "id": "byte-7478955370721364231",
+    "companyId": "byte",
+    "title": "客户端引擎技术专家-抖音",
+    "city": "上海",
+    "direction": "渲染引擎/游戏开发",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7478955370721364231/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A121300）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "实际游戏引擎或跨端研发经历，精通至少一款商业引擎、图形算法及Metal/OpenGLES/Vulkan；有架构设计、技术规划和领导能力。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A121300；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "负责端内2D/3D游戏引擎架构及核心模块，带队优化性能和稳定性、建设运行生态、衔接应用层。"
+      ],
+      "qualifications": [
+        "实际游戏引擎或跨端研发经历，精通至少一款商业引擎、图形算法及Metal/OpenGLES/Vulkan",
+        "有架构设计、技术规划和领导能力。"
+      ],
+      "preferred": [
+        "小游戏、小程序引擎经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7478955370721364231/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7478955370721364231/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7478955370721364231/detail"
+    }
+  },
+  {
+    "id": "byte-7584760205116983605",
+    "companyId": "byte",
+    "title": "嵌入式软件工程师（北京/上海/GUI方向） - 移动OS",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7584760205116983605/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A226643）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上；扎实C/C++、操作系统、多线程；GUI/图形引擎/系统软件开发和源码分析经验。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A226643；官网列出的全部城市：北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "研发穿戴设备的图形和应用框架、UI、动画及系统协同模块",
+        "改善内存、功耗和性能，参与架构与接口设计。"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "扎实C/C++、操作系统、多线程",
+        "GUI/图形引擎/系统软件开发和源码分析经验。"
+      ],
+      "preferred": [
+        "Skia、LVGL、Qt/QML、ArkUI、Android View、Flutter、浏览器/游戏引擎、GPU加速或嵌入式平台深入开发经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7584760205116983605/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7584760205116983605/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7584760205116983605/detail"
+    }
+  },
+  {
+    "id": "byte-7306011864718608650",
+    "companyId": "byte",
+    "title": "交互工程师（上海/AI创作方向） - 抖音研发",
+    "city": "上海",
+    "direction": "图形算法/渲染",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7306011864718608650/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A154038）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "熟悉渲染管线及Lua/JS/Python至少一种；有复杂AI Agent或生产级Skill工程落地及效果优化经验。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A154038；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "结合AI与图形图像技术开发AI特效、视频创作及人脸/后处理效果，基于自研渲染引擎完成材质效果。"
+      ],
+      "qualifications": [
+        "熟悉渲染管线及Lua/JS/Python至少一种",
+        "有复杂AI Agent或生产级Skill工程落地及效果优化经验。"
+      ],
+      "preferred": [
+        "Shader开发、光影材质审美、服务端开发。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7306011864718608650/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7306011864718608650/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7306011864718608650/detail"
+    }
+  },
+  {
+    "id": "byte-7597738110742432053",
+    "companyId": "byte",
+    "title": "交互工程师-抖音智能创作（上海）",
+    "city": "上海",
+    "direction": "图形算法/渲染",
+    "seniority": "3年以上材质开发",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7597738110742432053/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A242421）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "熟悉渲染管线；3年以上材质开发，熟悉Lua/JS脚本和DCC软件。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A242421；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "开发视频编辑工具的画面、人脸及后处理特效，结合自研引擎完成材质并用DCC与脚本驱动动态效果。"
+      ],
+      "qualifications": [
+        "熟悉渲染管线",
+        "3年以上材质开发，熟悉Lua/JS脚本和DCC软件。"
+      ],
+      "preferred": [
+        "官网未单列优先项",
+        "偏材质/特效开发，不是驱动岗位。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7597738110742432053/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7597738110742432053/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7597738110742432053/detail"
+    }
+  },
+  {
+    "id": "byte-7672979959595813125",
+    "companyId": "byte",
+    "title": "UE技术工程师（合成数据方向） - 数据平台",
+    "city": "上海",
+    "direction": "渲染引擎/游戏开发",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7672979959595813125/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A190011A）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "UE工具开发或场景构建实战；至少具备Isaac Sim/Cosmos、渲染TA或图形学/3D视觉背景之一；Python/C++工程实现。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A190011A；官网列出的全部城市：北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "以仿真引擎建立合成数据管线，为AI训练生成可规模化数据，持续改善数据质量、多样性与效率。"
+      ],
+      "qualifications": [
+        "UE工具开发或场景构建实战",
+        "至少具备Isaac Sim/Cosmos、渲染TA或图形学/3D视觉背景之一",
+        "Python/C++工程实现。"
+      ],
+      "preferred": [
+        "Agent、多智能体、合成数据产品、Domain Randomization、Sim2Real、USD/OpenUSD。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7672979959595813125/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7672979959595813125/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7672979959595813125/detail"
+    }
+  },
+  {
+    "id": "byte-7703854020794321157",
+    "companyId": "byte",
+    "title": "Web引擎研发工程师（C++/Chromium） - 移动OS",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "3年以上",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7703854020794321157/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A221715）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，3年相关经验；C++，Chromium/WebKit等引擎开发，HTML/CSS/JS与Web API原理，系统级调试。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A221715；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "为PICO研发空间布局及3D渲染的Web引擎，扩展浏览器内核和Web API，完成设备适配及性能稳定性优化。"
+      ],
+      "qualifications": [
+        "本科及以上，3年相关经验",
+        "C++，Chromium/WebKit等引擎开发，HTML/CSS/JS与Web API原理，系统级调试。"
+      ],
+      "preferred": [
+        "Blink/V8、IPC、JS Binding、Android WebView、三维坐标及XR、英语交流。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7703854020794321157/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7703854020794321157/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7703854020794321157/detail"
+    }
+  },
+  {
+    "id": "byte-7616710323220072757",
+    "companyId": "byte",
+    "title": "Web Spatial SDK工程师-移动OS",
+    "city": "上海",
+    "direction": "图形算法/渲染",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7616710323220072757/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A135734）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "React、TypeScript、DOM/CSS、SDK/API设计、Web运行时性能分析；移动端或VisionOS经验与3D坐标变换基础，良好英文沟通。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A135734；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "设计空间计算Web SDK的API、组件和类型系统，实现空间呈现、交互与PICO OS/VisionOS适配，完善性能和测试。"
+      ],
+      "qualifications": [
+        "React、TypeScript、DOM/CSS、SDK/API设计、Web运行时性能分析",
+        "移动端或VisionOS经验与3D坐标变换基础，良好英文沟通。"
+      ],
+      "preferred": [
+        "官网未单列优先项",
+        "偏3D Web SDK而非驱动。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7616710323220072757/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7616710323220072757/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7616710323220072757/detail"
+    }
+  },
+  {
+    "id": "byte-7709080252513618229",
+    "companyId": "byte",
+    "title": "3D内容生成算法专家 - 抖音",
+    "city": "上海",
+    "direction": "图形算法/渲染",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7709080252513618229/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A183218）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "硕士及以上，深入研究3D生成、重建或视觉方向；熟悉深度学习与常用框架，具备论文阅读和技术实现能力。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A183218；官网列出的全部城市：杭州、北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "攻关文生3D、图生3D以及几何、纹理和材质生成算法，跟踪3D技术并落地抖音相关业务。"
+      ],
+      "qualifications": [
+        "硕士及以上，深入研究3D生成、重建或视觉方向",
+        "熟悉深度学习与常用框架，具备论文阅读和技术实现能力。"
+      ],
+      "preferred": [
+        "顶会/期刊论文、CV竞赛、算法竞赛、高质量开源项目经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7709080252513618229/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7709080252513618229/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：杭州、北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7709080252513618229/detail"
+    }
+  },
+  {
+    "id": "byte-7262325028573202725",
+    "companyId": "byte",
+    "title": "高级PC客户端开发工程师（基础剪辑方向） - 剪映CapCut",
+    "city": "上海",
+    "direction": "图形相关客户端（邻近）",
+    "seniority": "高级",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7262325028573202725/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A05625）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，精通C++、Windows/macOS及数据结构，具备工程质量和协作能力。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A05625；官网列出的全部城市：上海、深圳、广州。",
+    "jd": {
+      "responsibilities": [
+        "开发PC剪辑核心模块、时间线及多轨编辑，引入端侧Agent能力，进行架构演进、模块解耦及性能优化。"
+      ],
+      "qualifications": [
+        "本科及以上，精通C++、Windows/macOS及数据结构，具备工程质量和协作能力。"
+      ],
+      "preferred": [
+        "Qt/CEF、音视频编辑、多媒体处理、图形渲染、性能调优及AI编程经验。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7262325028573202725/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7262325028573202725/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海、深圳、广州）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7262325028573202725/detail"
+    }
+  },
+  {
+    "id": "byte-7246390715705264439",
+    "companyId": "byte",
+    "title": "播放器开发工程师 - 视频架构",
+    "city": "上海",
+    "direction": "音视频渲染/性能优化",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7246390715705264439/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A36326）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上；C/C++或Java/OC，熟悉网络协议与编程，了解编解码、渲染及传输底层技术。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A36326；官网列出的全部城市：北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "研发播放器SDK、内核及传输组件，设计网络与播放性能优化方案，改善播放体验、稳定性和成本。"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "C/C++或Java/OC，熟悉网络协议与编程，了解编解码、渲染及传输底层技术。"
+      ],
+      "preferred": [
+        "播放器SDK/内核、ExoPlayer/IJKplayer维护、Android/iOS开发及架构性能优化。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7246390715705264439/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7246390715705264439/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7246390715705264439/detail"
+    }
+  },
+  {
+    "id": "byte-7687932368788162869",
+    "companyId": "byte",
+    "title": "系统虚拟化研发工程师 - 基础技术",
+    "city": "上海",
+    "direction": "系统虚拟化（邻近）",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7687932368788162869/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A230823A）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上；C/C++/Rust至少一种，Linux内核、perf/ftrace/eBPF、硬件虚拟化和virtio/vhost/vDPA实际开发。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A230823A；官网列出的全部城市：北京、杭州、上海。",
+    "jd": {
+      "responsibilities": [
+        "开发KVM/QEMU和virtio组件、容器虚拟化与高性能I/O",
+        "优化实例密度及CPU/内存/中断，研究快照、迁移和热升级。"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "C/C++/Rust至少一种，Linux内核、perf/ftrace/eBPF、硬件虚拟化和virtio/vhost/vDPA实际开发。"
+      ],
+      "preferred": [
+        "Kata、Firecracker、SPDK/DPDK、ARM虚拟化、TDX/SEV/CCA",
+        "此岗位非专属GPU虚拟化。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7687932368788162869/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7687932368788162869/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、杭州、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7687932368788162869/detail"
+    }
+  },
+  {
+    "id": "byte-7509084294531680520",
+    "companyId": "byte",
+    "title": "性能优化工程师（AI计算方向）-基础库与工具链",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7509084294531680520/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A157582B）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "了解计算机体系结构、OS、编译和网络；具备至少一个AI场景训推部署优化实践，熟悉PyTorch或TensorFlow。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A157582B；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "分析AI训练和推理软件热点及硬件瓶颈，结合CPU/GPU及底层库、编译和操作系统优化业务性能与异构卡适配。"
+      ],
+      "qualifications": [
+        "了解计算机体系结构、OS、编译和网络",
+        "具备至少一个AI场景训推部署优化实践，熟悉PyTorch或TensorFlow。"
+      ],
+      "preferred": [
+        "XLA/Torch.compile/Triton，性能建模、算子优化及软硬件协同。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7509084294531680520/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7509084294531680520/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7509084294531680520/detail"
+    }
+  },
+  {
+    "id": "byte-7418052174699841819",
+    "companyId": "byte",
+    "title": "端侧多模态推理引擎高性能优化工程师-AML（上海/杭州/广州/深圳）",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7418052174699841819/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A185334）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上；C/C++、Python与数据结构；CUDA/OpenCL/Metal至少一种优化经验，了解CPU/GPU架构、并行与访存。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A185334；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "研发端侧CPU/GPU/DSP/NPU异构推理框架，优化LLM、多模态和AIGC模型，建设推理工具链。"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "C/C++、Python与数据结构",
+        "CUDA/OpenCL/Metal至少一种优化经验，了解CPU/GPU架构、并行与访存。"
+      ],
+      "preferred": [
+        "TensorRT/Triton/CUTLASS、ARM NEON、NPU部署、CoreML/MNN/Llama.cpp、FlashAttention与GEMM。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7418052174699841819/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7418052174699841819/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7418052174699841819/detail"
+    }
+  },
+  {
+    "id": "byte-7566920836234905909",
+    "companyId": "byte",
+    "title": "AI异构计算优化专家 - Data AML",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7566920836234905909/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A50251）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "Linux下C/C++及Python；主流ML框架内部机制，至少一种深度学习模型及并行计算架构。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A50251；官网列出的全部城市：北京、杭州、上海、深圳。",
+    "jd": {
+      "responsibilities": [
+        "评估异构芯片和业务负载，调优训练推理吞吐、时延、内存及带宽",
+        "研发高性能算子与编译适配。"
+      ],
+      "qualifications": [
+        "Linux下C/C++及Python",
+        "主流ML框架内部机制，至少一种深度学习模型及并行计算架构。"
+      ],
+      "preferred": [
+        "CUDA、cuBLAS、CUTLASS、Triton、XLA、TVM、MLIR及模型压缩、算子/通算优化。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7566920836234905909/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7566920836234905909/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、杭州、上海、深圳）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7566920836234905909/detail"
+    }
+  },
+  {
+    "id": "byte-7366506598536071461",
+    "companyId": "byte",
+    "title": "AI异构计算优化专家 - Seed Model",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7366506598536071461/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A54366）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "Linux C/C++、Python；PyTorch/TensorFlow内部实现与实际模型、并行编程体系经验。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A54366；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "面向Seed训练与推理进行异构芯片评估、算子研发、显存与吞吐优化",
+        "通过编译技术适配硬件。"
+      ],
+      "qualifications": [
+        "Linux C/C++、Python",
+        "PyTorch/TensorFlow内部实现与实际模型、并行编程体系经验。"
+      ],
+      "preferred": [
+        "GPU架构及CUDA/cuBLAS/CUTLASS、Triton、MLIR、量化、剪枝、通算融合及国产卡优化。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7366506598536071461/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7366506598536071461/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7366506598536071461/detail"
+    }
+  },
+  {
+    "id": "byte-7714244811326966069",
+    "companyId": "byte",
+    "title": "多模态大模型推理框架研发工程师（视频生成/世界模型） - Seed Model",
+    "city": "上海",
+    "direction": "AI渲染优化",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7714244811326966069/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A195585）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，Python/C++；PyTorch推理、注意力与KV Cache、多卡部署、并行和Profiling性能分析。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A195585；官网列出的全部城市：北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "开发Seedance、Seed-World、Seed3D推理框架，优化GPU显存、跨卡数据通信、模型执行、延迟吞吐及生产稳定性。"
+      ],
+      "qualifications": [
+        "本科及以上，Python/C++",
+        "PyTorch推理、注意力与KV Cache、多卡部署、并行和Profiling性能分析。"
+      ],
+      "preferred": [
+        "视频/世界模型推理、CUDA/Triton、NCCL/RDMA、精度优化与GPU集群部署。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7714244811326966069/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7714244811326966069/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7714244811326966069/detail"
+    }
+  },
+  {
+    "id": "byte-7485700880936175879",
+    "companyId": "byte",
+    "title": "电商场景LLM/VLM/AIGC推理工程师-TikTok Shop",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7485700880936175879/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A60359）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，Linux C/C++、Python，熟悉ML框架、主流深度模型与vLLM/SGLang/TRT-LLM；至少具备GPU编程、编译器、高性能网络、存储或调度一种背景。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A60359；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "开发电商实时和批量推理引擎，针对AIGC等模型优化性能与可靠性",
+        "改善GPU集群弹性调度和利用率。"
+      ],
+      "qualifications": [
+        "本科及以上，Linux C/C++、Python，熟悉ML框架、主流深度模型与vLLM/SGLang/TRT-LLM",
+        "至少具备GPU编程、编译器、高性能网络、存储或调度一种背景。"
+      ],
+      "preferred": [
+        "CUDA/cuDNN性能分析、软硬协同和ML框架底层研究。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7485700880936175879/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7485700880936175879/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7485700880936175879/detail"
+    }
+  },
+  {
+    "id": "byte-7716566089178548533",
+    "companyId": "byte",
+    "title": "LLM/VLM大模型推理算子/框架优化专家 - Seed Model",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7716566089178548533/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A114119A）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，Linux C/C++与Python、计算机体系结构及并行计算、GPU/NPU硬件架构；掌握CUDA/CUTLASS/AscendC/BangC/HIP/FlyDSL之一。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A114119A；官网列出的全部城市：上海、杭州、北京。",
+    "jd": {
+      "responsibilities": [
+        "适配多种异构芯片，进行LLM/VLM推理算子优化、性能评估与新硬件引入，建设跨芯片模型适配技术体系。"
+      ],
+      "qualifications": [
+        "本科及以上，Linux C/C++与Python、计算机体系结构及并行计算、GPU/NPU硬件架构",
+        "掌握CUDA/CUTLASS/AscendC/BangC/HIP/FlyDSL之一。"
+      ],
+      "preferred": [
+        "vLLM/SGLang、大模型并行和量化/算子优化原理。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7716566089178548533/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7716566089178548533/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海、杭州、北京）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7716566089178548533/detail"
+    }
+  },
+  {
+    "id": "byte-7618973543171098885",
+    "companyId": "byte",
+    "title": "LLM/VLM大模型推理算子/框架优化专家 - Data AML",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "技术专家",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7618973543171098885/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A148248）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "本科及以上，Linux C/C++、Python；计算机体系结构、并行计算、GPU/NPU架构和至少一种异构推理优化软件栈。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A148248；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "优化不同异构加速器上的大模型推理与算子，建设推理适配技术体系，评估芯片性能与成本。"
+      ],
+      "qualifications": [
+        "本科及以上，Linux C/C++、Python",
+        "计算机体系结构、并行计算、GPU/NPU架构和至少一种异构推理优化软件栈。"
+      ],
+      "preferred": [
+        "vLLM/SGLang、并行策略、量化算法及算子优化",
+        "与Seed同类但官网ID和部门不同。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7618973543171098885/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7618973543171098885/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7618973543171098885/detail"
+    }
+  },
+  {
+    "id": "byte-7503749028354771207",
+    "companyId": "byte",
+    "title": "机器学习编译优化工程师 - Seed Model",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7503749028354771207/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A42609）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "开源ML编译器XLA/MLIR/TVM实际开发，CPU/GPU kernel开发与性能优化，扎实C/C++及数据结构。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A42609；官网列出的全部城市：上海。",
+    "jd": {
+      "responsibilities": [
+        "参与AI编译器及计算图优化链路研发，在搜索、推荐、广告的训练和推理中优化执行效率，推进算法系统联合优化。"
+      ],
+      "qualifications": [
+        "开源ML编译器XLA/MLIR/TVM实际开发，CPU/GPU kernel开发与性能优化，扎实C/C++及数据结构。"
+      ],
+      "preferred": [
+        "软硬件协同、了解ML框架底层机制。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7503749028354771207/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7503749028354771207/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘官网未披露办公楼或门牌（全部可选城市：上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7503749028354771207/detail"
+    }
+  },
+  {
+    "id": "byte-7706895038052124981",
+    "companyId": "byte",
+    "title": "AI汽车座舱客户端研发工程师 - 创造力服务平台",
+    "city": "上海、南京",
+    "direction": "车载端侧异构计算（邻近）",
+    "seniority": "3年以上Android",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7706895038052124981/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A196793）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "Java/Kotlin/C++，3年以上Android；车载或语音交互项目，内存、性能、稳定性分析；了解NPU/DSP推理部署。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A196793；官网列出的全部城市：南京、北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "开发车机Android AI客户端架构，适配端侧大模型、量化、推理及车机SoC，优化资源与稳定性并完成OEM量产适配。"
+      ],
+      "qualifications": [
+        "Java/Kotlin/C++，3年以上Android",
+        "车载或语音交互项目，内存、性能、稳定性分析",
+        "了解NPU/DSP推理部署。"
+      ],
+      "preferred": [
+        "语音助手、智能座舱量产、端侧Agent和执行引擎",
+        "非纯图形渲染岗。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7706895038052124981/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7706895038052124981/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘官网未披露办公楼或门牌（全部可选城市：南京、北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7706895038052124981/detail"
+    }
+  },
+  {
+    "id": "byte-7707117369202444597",
+    "companyId": "byte",
+    "title": "AI汽车座舱系统架构师 - 创造力服务平台",
+    "city": "上海、南京",
+    "direction": "车载端侧异构计算（邻近）",
+    "seniority": "架构师",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117369202444597/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A40866B）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "系统性能优化实战，曾主导车载、机器人或嵌入式整机架构；具备异构AI芯片工程化与量产经历。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A40866B；官网列出的全部城市：南京、北京、上海、深圳。",
+    "jd": {
+      "responsibilities": [
+        "设计跨平台座舱中间件、异构算力端侧运行时和端云协同架构",
+        "解决调度时延、内存与并发问题，统一模型部署并推进量产。"
+      ],
+      "qualifications": [
+        "系统性能优化实战，曾主导车载、机器人或嵌入式整机架构",
+        "具备异构AI芯片工程化与量产经历。"
+      ],
+      "preferred": [
+        "官网未单列加分项",
+        "非纯图形渲染岗。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117369202444597/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7707117369202444597/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘官网未披露办公楼或门牌（全部可选城市：南京、北京、上海、深圳）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117369202444597/detail"
+    }
+  },
+  {
+    "id": "byte-7707117037692242229",
+    "companyId": "byte",
+    "title": "AI汽车座舱算法研发工程师 - 创造力服务平台",
+    "city": "上海、南京",
+    "direction": "车载端侧异构计算（邻近）",
+    "seniority": "经验型（未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117037692242229/detail",
+    "sourceLabel": "字节跳动社招官网（职位ID：A209070）",
+    "checkedAt": "2026-12-29",
+    "firstSeenAt": "2026-12-29",
+    "requirements": "掌握Transformer、Attention、KV Cache及模型训推；PyTorch、独立实验与问题定位、量产协作。",
+    "notes": "官网社招详情已核验：正式、可见投递按钮，职位编号A209070；官网列出的全部城市：南京、北京、上海。",
+    "jd": {
+      "responsibilities": [
+        "优化座舱Agent后训练与交互策略，同时负责端侧LLM/VLM量化部署及推理加速，降低车机时延与资源占用。"
+      ],
+      "qualifications": [
+        "掌握Transformer、Attention、KV Cache及模型训推",
+        "PyTorch、独立实验与问题定位、量产协作。"
+      ],
+      "preferred": [
+        "官网未单列加分项",
+        "主要为AI座舱算法与端侧推理，非图形引擎。"
+      ],
+      "completeness": "官网具体岗位详情完整可见；按职责与要求摘要整理，非全文复制",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117037692242229/detail",
+      "linkLabel": "官网直接查看完整JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7707117037692242229/detail",
+      "officialLabel": "字节跳动官网投递",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘官网未披露办公楼或门牌（全部可选城市：南京、北京、上海）",
+      "precision": "官网确认城市；具体办公地址未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117037692242229/detail"
     }
   }
 ]
