@@ -83,6 +83,23 @@ function priority(j) {
   const p=/gpu.*驱动|gpu.*driver|图形驱动|底层|vulkan|graphics driver|gpu.*性能|gpu.*optimization|虚拟化/.test(direction)?0:/渲染引擎|图形渲染|rendering|renderer|graphics|引擎|shader/.test(direction)?1:2;
   return (j.status==='在招'?0:j.status==='待核实'?10:20)+p;
 }
+function jdSection(j){
+  const block=el('details','jd-details'), summary=el('summary','', '展开岗位 JD（职责、要求、加分项）');
+  block.append(summary);
+  const jd=j.jd;
+  if(!jd){block.append(el('p','footnote','具体JD尚待整理，请查看下方原始招聘链接。'));return block;}
+  block.append(el('p','footnote',jd.completeness || '根据公开JD整理，完整原文见链接。'));
+  for(const [title,list] of [['岗位职责',jd.responsibilities],['任职要求',jd.qualifications],['加分项 / 优先条件',jd.preferred]]){
+    block.append(el('h4','',title));
+    const ul=el('ul','');
+    for(const entry of values(list).length?values(list):['未披露或尚待核实']) ul.append(el('li','',entry));
+    block.append(ul);
+  }
+  const links=el('div','jd-links');
+  appendLinks(links,[{url:jd.sourceUrl || j.sourceUrl,label:jd.linkLabel || '查看原始JD ↗'},{url:jd.officialUrl,label:jd.officialLabel||'官方岗位入口 ↗'}]);
+  block.append(links);
+  return block;
+}
 function makeJob(j) {
   const c=companyMap.get(j.companyId), item=el('article','card');
   const head=el('div','toprow'), name=el('div');
@@ -91,7 +108,13 @@ function makeJob(j) {
   const tags=el('div','badges');
   [...cities(j.city),...values(j.direction),...values(j.seniority),...values(j.sourceType)].filter(Boolean).forEach(t=>tags.append(badge(t)));
   item.append(tags,el('div','salary',j.salary ? str(j.salary)+(j.salaryType?' · '+str(j.salaryType):'') : unknown));
-  item.append(pairs([['岗位要求',j.requirements],['岗位福利',j.benefits],['公司梯队',c?.tier],['公司待遇参考',c?.salary],['加班强度',c?.overtime],['公司福利参考',c?.benefits],['社招难度',c?.difficulty]]));
+  item.append(pairs([['工作地点',j.workplace?.location || cities(j.city).join('、')+'；办公门牌待核实'],['岗位要求',j.requirements],['岗位福利',j.benefits],['公司梯队',c?.tier],['公司待遇参考',c?.salary],['加班强度',c?.overtime],['公司福利参考',c?.benefits],['社招难度',c?.difficulty]]));
+  if(j.workplace){
+    const loc=el('p','footnote','地点核验：'+(j.workplace.precision||'待核实'));
+    const src=link(j.workplace.sourceUrl,' 查看地址证据 ↗');if(src)loc.append(src);
+    item.append(loc);
+  }
+  item.append(jdSection(j));
   if(j.notes)item.append(el('p','footnote',j.notes));
   item.append(el('p','footnote','核验日期：'+(j.checkedAt||'待核实')+' · 发布日期：'+(j.postedAt||'未披露')+(j.firstSeenAt?' · 首次收录：'+j.firstSeenAt:'')+(j.closedAt?' · 下架日期：'+j.closedAt:'')));
   const links=el('div','links');

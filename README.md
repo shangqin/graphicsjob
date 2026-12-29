@@ -9,6 +9,9 @@
   - 可选：`englishName, website, careerUrl, salary, overtime, benefits, difficulty, status, notes`。状态描述为已核实/待核实/暂无符合岗位等明确文字。未知公司待遇不推断。
 - `data/jobs.json` 是岗位数组：
   - 必填：`id, companyId, title, city, direction, seniority, salary, status, sourceType, sourceUrl, checkedAt`。city 为上海或南京（可以数组），`status` 为在招/待核实/已下架；`sourceType` 为官方/第三方；`salary` 为原始薪资描述或未披露。
-  - 可选：`salaryType, requirements, benefits, sourceLabel, postedAt, notes, evidence`。不要无依据估算年包或招募状态。
+  - 可选：`salaryType, requirements, benefits, sourceLabel, postedAt, notes, evidence, jd, workplace`。不要无依据估算年包或招募状态。
 - 更新规则：岗位以官方链接或明确第三方发布链接为证据，保留稳定 ID 和首次出现历史。短时无法访问不等于下架，只有明确证据才能标记已下架。重复招聘页面按公司职位 ID、城市去重。未经核实的入口仅进公司名录或标为待核实岗位，不计在招。
 - 本地查看：运行 `python3 -m http.server 8000` 后访问 http://localhost:8000/；校验数据运行 `node scripts/validate.mjs`。
+
+- `jd`：`responsibilities, qualifications, preferred` 字符串数组；`completeness`、`sourceUrl`、`linkLabel`、`checkedAt`；已知官方直达链接可另填 `officialUrl, officialLabel`。按公开原文提炼职责、门槛和优先项，勿臆造或整段复制；动态页/摘要不完整应明确标注。多岗位共用官方列表时标注列表并按岗位名检索。
+- `workplace`：`location, precision, sourceUrl`。工作城市必须可核验，只有JD明确的区域/楼栋才作岗位地址；公司联系地址、历史职位地址须区分并声明不能视为当前工位。其他注明未披露门牌。

@@ -18,7 +18,7 @@ const dom=Object.fromEntries(ids.map(k=>[k,new Element()]));
 const tabs=['jobs','companies','method'].map(v=>{const e=new Element('button');e.dataset.view=v;return e;});
 const companies=[{id:'a',name:'测试甲',category:'硬件',city:['上海','南京'],tier:'T1',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]},{id:'b',name:'测试乙',category:'游戏',city:['上海'],tier:'T2',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]}];
 const jobs=[
-{id:'j1',companyId:'a',title:'GPU驱动开发',city:'上海、南京',direction:'GPU驱动',seniority:'资深',salary:'40-60K',status:'在招',sourceType:'官方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'},
+{id:'j1',companyId:'a',title:'GPU驱动开发',city:'上海、南京',direction:'GPU驱动',seniority:'资深',salary:'40-60K',jd:{responsibilities:['驱动研发'],qualifications:['C++'],preferred:['Vulkan'],completeness:'原文摘要',sourceUrl:'https://example.com/jd',linkLabel:'原文'},workplace:{location:'上海某区',precision:'职位明确',sourceUrl:'https://example.com/jd'},status:'在招',sourceType:'官方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'},
 {id:'j2',companyId:'b',title:'渲染引擎',city:'上海',direction:'游戏引擎',seniority:'高级',salary:'未披露',status:'待核实',sourceType:'第三方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'},
 {id:'j3',companyId:'a',title:'GPU性能优化',city:'南京',direction:'优化',seniority:'专家',salary:'未披露',status:'已下架',sourceType:'官方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'}
 ];
@@ -36,6 +36,11 @@ const context=vm.createContext({document:{getElementById:k=>dom[k],querySelector
 const result=vm.runInContext(readFileSync(new URL('../app.js',import.meta.url),'utf8'),context);await result;
 const count=()=>dom.results.children.filter(x=>x.className==='card').length;
 assert.equal(dom.backBtn.hidden,true);assert.equal(hist.scrollRestoration,'manual');assert.equal(count(),3);assert.equal(dom.companyCount.textContent,'2');assert.equal(dom.activeCount.textContent,'1');assert.equal(dom.shCount.textContent,'1');assert.equal(dom.njCount.textContent,'1');
+const findAll=(e,fn)=>[...(fn(e)?[e]:[]),...e.children.flatMap(k=>findAll(k,fn))];
+assert.equal(findAll(dom.results,e=>e.tagName==='details').length,3);
+assert(findAll(dom.results,e=>e.tagName==='li'&&e.textContent==='驱动研发').length===1);
+assert(findAll(dom.results,e=>e.tagName==='dd'&&e.textContent==='上海某区').length===1);
+assert(findAll(dom.results,e=>e.tagName==='a'&&e.href==='https://example.com/jd').length>=1);
 dom.city.value='南京';dom.city.events.change();assert.equal(count(),2);
 dom.status.value='在招';dom.status.events.change();assert.equal(count(),1);
 dom.salary.value='unknown';dom.salary.events.change();assert.equal(count(),0);

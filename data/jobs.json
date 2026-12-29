@@ -15,7 +15,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "开发、维护GPU虚拟化驱动并处理性能瓶颈",
+        "支持云端GPU部署",
+        "与硬件团队协同完善未来虚拟化方案"
+      ],
+      "qualifications": [
+        "计算机或电子信息相关硕士",
+        "Windows或Linux GPU驱动实践",
+        "熟悉VFIO、IOMMU及至少一种GPU虚拟化技术",
+        "了解Docker和云桌面/云游戏部署"
+      ],
+      "preferred": [
+        "JD未单列加分项"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-graphics-senior",
@@ -33,7 +58,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "研发图形API捕获与调试及GPU分析工具",
+        "建设回归测试工具",
+        "与芯片架构和驱动团队合作改进工具"
+      ],
+      "qualifications": [
+        "计算机、电子或数学硕士",
+        "熟练C/C++调试，有大型游戏或GPU驱动开发经历",
+        "英文技术资料读写"
+      ],
+      "preferred": [
+        "图形API实践、Python、Qt或Linux C++"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-perf",
@@ -51,7 +100,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "分析游戏、基准测试和CAD等3D场景性能",
+        "定位系统显示及渲染瓶颈",
+        "与硬件/架构团队优化GPU",
+        "研发分析工具"
+      ],
+      "qualifications": [
+        "相关本科及以上",
+        "C/C++、较强故障分析及沟通能力"
+      ],
+      "preferred": [
+        "熟悉主流GPU架构及图形API",
+        "游戏引擎和游戏性能优化经验"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-cpp",
@@ -69,7 +143,33 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "开发Windows/Linux GPU或AI驱动",
+        "维护图形API和SDK",
+        "调试游戏/VR/CAD兼容性及性能",
+        "与芯片团队解决软硬件问题"
+      ],
+      "qualifications": [
+        "相关本科及以上",
+        "扎实C/C++、分析和协作能力"
+      ],
+      "preferred": [
+        "Vulkan、DX、OpenGL/OpenCL",
+        "嵌入式或Windows/Linux驱动",
+        "游戏引擎"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；官方列表仅到城市。南京历史同名岗位：浦口区江北新区研创园华创路73号高新总部大厦A幢8楼（历史、非现岗位地址承诺）",
+      "precision": "官网城市；第三方已结束的同名岗位",
+      "sourceUrl": "https://www.nowcoder.com/jobs/detail/162068"
+    }
   },
   {
     "id": "lisu-gpuarch",
@@ -87,7 +187,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "参与图形核心架构设计与预研",
+        "研究GPU功能算法",
+        "竞品对标、原型及量化分析"
+      ],
+      "qualifications": [
+        "相关领域5年以上",
+        "熟悉shader、纹理、固定功能、存储或显示中的至少一个GPU子系统"
+      ],
+      "preferred": [
+        "图形算法、DX12/Vulkan、游戏引擎、体系结构、硬件设计、光追或Tensor Core"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-gputools",
@@ -105,7 +228,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "开发GPU工具软件和三维特性演示",
+        "分析商业游戏及基准场景",
+        "用UE/Unity构建代表性案例"
+      ],
+      "qualifications": [
+        "CS/EE本科及以上",
+        "C/C++",
+        "理解3D渲染管线"
+      ],
+      "preferred": [
+        "现代图形API、商业游戏引擎或引擎模块经验"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-gpusoft",
@@ -123,7 +270,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "研发GPU调试/测试软件及功能演示"
+      ],
+      "qualifications": [
+        "相关本科及以上",
+        "C/C++",
+        "计算机体系结构、编译原理基础"
+      ],
+      "preferred": [
+        "图形API、Shader、通用计算API、AI框架、物理引擎或游戏引擎"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-arch3d",
@@ -141,7 +310,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口"
+    "notes": "官网社招列表含投递入口",
+    "jd": {
+      "responsibilities": [
+        "开发D3D或OpenGL/Vulkan/OpenCL应用",
+        "用三维应用和分析工具支持芯片设计验证",
+        "研究图形算法及特性演示"
+      ],
+      "qualifications": [
+        "工科硕士",
+        "3年以上",
+        "C/C++、数据结构、计算机系统、至少一种图形API实践"
+      ],
+      "preferred": [
+        "渲染/图像算法、UE或Unity开发、Nsight/PIX/RenderDoc"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "arm-2026-19575",
@@ -160,7 +353,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读"
+    "notes": "官网列表和Apply按钮可读",
+    "jd": {
+      "responsibilities": [
+        "为移动游戏实现实时渲染优化",
+        "对游戏整体帧耗、显存和功耗分析",
+        "协助引擎合作伙伴把原型部署到实际产品"
+      ],
+      "qualifications": [
+        "相关本科/硕士或同等经历",
+        "C/C++和Python",
+        "实时图形、Shader及UE/Unity经验",
+        "GPU分析调试及中英文沟通"
+      ],
+      "preferred": [
+        "商业移动游戏优化经历、受限平台经验、协作研发"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-machine-learning-gaming-and-graphics/33099/101871525712",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-machine-learning-gaming-and-graphics/33099/101871525712"
+    }
   },
   {
     "id": "arm-2026-20007",
@@ -179,7 +397,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读，独立JD编号"
+    "notes": "官网列表和Apply按钮可读，独立JD编号",
+    "jd": {
+      "responsibilities": [
+        "在Arm设备开发神经图形功能与集成工具",
+        "研究移动光追、画质与延迟/内存权衡",
+        "针对合作方场景定位性能问题并集成"
+      ],
+      "qualifications": [
+        "相关本科/硕士或同等经历",
+        "C/C++、Android，现代图形API，UE或Unity，Mali或其他GPU架构，双语沟通"
+      ],
+      "preferred": [
+        "商业游戏集成、ML软件栈及移动端游戏开发"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-gaming-and-graphics/33099/103106497920",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-gaming-and-graphics/33099/103106497920"
+    }
   },
   {
     "id": "arm-2026-20340",
@@ -198,7 +439,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读"
+    "notes": "官网列表和Apply按钮可读",
+    "jd": {
+      "responsibilities": [
+        "验证新GPU特性在商业游戏引擎中的落地方式",
+        "搭建原型并分析CPU/GPU瓶颈",
+        "与合作伙伴及内部团队讨论架构和技术方案"
+      ],
+      "qualifications": [
+        "有大型游戏引擎或类似系统软件代码经验",
+        "C++及Vulkan等API、图形调试、同步与内存行为知识",
+        "具备技术协作能力"
+      ],
+      "preferred": [
+        "移动图形/Android/Mali、UE、ML渲染、超分/插帧，小规模团队管理"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480"
+    }
   },
   {
     "id": "arm-2026-20338",
@@ -217,7 +482,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply可读，独立JD编号"
+    "notes": "官网列表和Apply可读，独立JD编号",
+    "jd": {
+      "responsibilities": [
+        "主导引擎对新图形及计算特性的集成试验",
+        "分析性能、制定复用方案",
+        "进行技术指导，并负责小团队目标和人才培养"
+      ],
+      "qualifications": [
+        "大型游戏引擎/实时图形或系统软件经验",
+        "C++、现代API与GPU调试",
+        "理解同步、内存行为和性能",
+        "有技术带队及跨团队影响力"
+      ],
+      "preferred": [
+        "UE、移动图形、Mali、AI渲染/帧生成、早期硬件软件验证"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-principal-software-engineer-game-and-graphics-technology-integration/33099/103853579776",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-principal-software-engineer-game-and-graphics-technology-integration/33099/103853579776"
+    }
   },
   {
     "id": "arm-2026-19790",
@@ -236,7 +526,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "偏客户技术架构；官网列表和Apply可读"
+    "notes": "偏客户技术架构；官网列表和Apply可读",
+    "jd": {
+      "responsibilities": [
+        "牵头面向游戏工作室的技术架构方案",
+        "分析引擎、功耗、帧率、带宽及画质限制",
+        "把客户需求转化为GPU工具和产品需求"
+      ],
+      "qualifications": [
+        "图形/GPU/游戏技术或解决方案架构实践",
+        "熟悉Mali生态、引擎管线、UE/Unity与GPU性能分析",
+        "跨团队技术领导"
+      ],
+      "preferred": [
+        "Vulkan/OpenGL/DX/Metal，移动游戏优化、光追/神经渲染、SDK及架构推广"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/principal-solutions-architect-gaming/33099/103414668848",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/principal-solutions-architect-gaming/33099/103414668848"
+    }
   },
   {
     "id": "arm-2026-19393",
@@ -254,7 +568,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "检索索引可见；详情未读通，当前列表未见该岗位；未确认下架"
+    "notes": "检索索引可见；详情未读通，当前列表未见该岗位；未确认下架",
+    "jd": {
+      "responsibilities": [
+        "支持Android/Linux内核态图形驱动的设计优化",
+        "协调用户态驱动、芯片合作方和平台集成，解决GPU系统适配问题"
+      ],
+      "qualifications": [
+        "经验型系统软件工程师，深入了解图形栈和驱动",
+        "完整任职条件公开索引未全部显示"
+      ],
+      "preferred": [
+        "多地域大型研发协作经历（索引可见）"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-gpu-customer-engineering/33099/101070670048",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-gpu-customer-engineering/33099/101070670048"
+    }
   },
   {
     "id": "nvidia-JR2017973",
@@ -272,7 +608,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方索引有JD；动态页本次无法确认投递状态"
+    "notes": "官方索引有JD；动态页本次无法确认投递状态",
+    "jd": {
+      "responsibilities": [
+        "在Nsight团队开发GPU图形工具",
+        "与GPU架构和应用伙伴协作定位性能与调试问题",
+        "参与验证新工具功能"
+      ],
+      "qualifications": [
+        "索引显示系统和图形开发、异构多线程、GPU profiling和底层优化",
+        "具体年限/学历未核实"
+      ],
+      "preferred": [
+        "完整加分项待核实"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973"
+    }
   },
   {
     "id": "nvidia-JR2016747",
@@ -290,7 +649,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方索引有JD；动态页本次无法确认投递状态"
+    "notes": "官方索引有JD；动态页本次无法确认投递状态",
+    "jd": {
+      "responsibilities": [
+        "为数据中心与加速计算开发GPU profiling能力",
+        "与硬件架构团队协同建设软件基础库和性能排查流程"
+      ],
+      "qualifications": [
+        "公开索引显示系统软件/设备驱动经验及CUDA、OpenCL、OpenGL、Vulkan或D3D知识",
+        "完整条款待核实"
+      ],
+      "preferred": [
+        "未能复核完整JD"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Profiling-Software-Engineer_JR2016747",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Profiling-Software-Engineer_JR2016747"
+    }
   },
   {
     "id": "nvidia-JR2016503",
@@ -308,7 +689,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方索引有JD；投递状态待核实"
+    "notes": "官方索引有JD；投递状态待核实",
+    "jd": {
+      "responsibilities": [
+        "开发芯片高级模型、测试API及Trace生成分析工具",
+        "支持GPU研发验证与调试"
+      ],
+      "qualifications": [
+        "公开索引显示系统层问题排查、驱动或内核经验",
+        "熟悉GPU API，具体年限/学历待核实"
+      ],
+      "preferred": [
+        "未能复核完整JD"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer--GPU-Development-Tools_JR2016503-1",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer--GPU-Development-Tools_JR2016503-1"
+    }
   },
   {
     "id": "amd-96117",
@@ -326,7 +729,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方索引可见；详情访问失败"
+    "notes": "官方索引可见；详情访问失败",
+    "jd": {
+      "responsibilities": [
+        "针对GPU计算内核及大模型工作负载优化性能",
+        "验证GPU架构优化及算子改进效果（偏AI计算）"
+      ],
+      "qualifications": [
+        "索引显示C++/Python、性能调试和工程实现能力",
+        "具体条款待核实"
+      ],
+      "preferred": [
+        "HIP/CUDA/ASM、CK/CUTLASS/Triton和GCN/RDNA相关经验"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us"
+    }
   },
   {
     "id": "amd-96116",
@@ -344,7 +769,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方索引可见；详情访问失败"
+    "notes": "官方索引可见；详情访问失败",
+    "jd": {
+      "responsibilities": [
+        "开发高效GPU计算内核",
+        "优化模型工作负载并与软件栈协作（偏AI计算）"
+      ],
+      "qualifications": [
+        "公开索引显示C++/Python、性能优化、调试及代码维护能力",
+        "年限待核实"
+      ],
+      "preferred": [
+        "GPU kernel、HIP/CUDA、AMD架构经验"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/96116?lang=en-us",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/96116?lang=en-us"
+    }
   },
   {
     "id": "qualcomm-graphics",
@@ -363,7 +810,33 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像称12/29确认；尚未直接核验官网；官方直达：https://careers.qualcomm.com/careers/job/446722743680（页面标题可核对，JD与有效状态未读通）"
+    "notes": "镜像称12/29确认；尚未直接核验官网；官方直达：https://careers.qualcomm.com/careers/job/446722743680（页面标题可核对，JD与有效状态未读通）",
+    "jd": {
+      "responsibilities": [
+        "实现图形驱动和GPU计算相关功能",
+        "改进Android平台稳定性、性能及功耗",
+        "排查驱动/Shader编译问题并支持OEM"
+      ],
+      "qualifications": [
+        "C/C++",
+        "图形相关学历与经验组合（本科2年/硕士1年/博士等以官网为准）",
+        "图形API和软件开发实践"
+      ],
+      "preferred": [
+        "GPU驱动/3D游戏、OpenCL、Mali、LLVM/SPIR-V、Android崩溃分析"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29",
+      "officialUrl": "https://careers.qualcomm.com/careers/job/446722743680",
+      "officialLabel": "官方职位链接（状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level"
+    }
   },
   {
     "id": "metax-graphics-expert",
@@ -381,7 +854,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "面议",
     "salaryType": "未明确",
-    "notes": "平台12/12更新，官方跳转仅通用招聘入口未读通"
+    "notes": "平台12/12更新，官方跳转仅通用招聘入口未读通",
+    "jd": {
+      "responsibilities": [
+        "为下一代GPU研发系统软件",
+        "支持Linux/Windows/Android的硬件功能",
+        "验证软硬件特性、性能、功耗及可用性"
+      ],
+      "qualifications": [
+        "相关本科/硕士",
+        "3–5年驱动开发、C/C++、内存和多线程、独立排障与英语读写"
+      ],
+      "preferred": [
+        "GPU管线、真实感渲染、Vulkan/OpenGL/DX/CUDA/OpenCL"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.ruyuejian.com/job/f3985ea3-e9d1-4d85-b69b-9c12943a0c31",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京市雨花台区（第三方镜像标注）；门牌未公开",
+      "precision": "岗位镜像；待官方核验",
+      "sourceUrl": "https://agreennest.com/dachang/job/bb2e09ce/"
+    }
   },
   {
     "id": "unisoc-5108",
@@ -399,7 +895,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "领英来自猎聘的公开职位，待官网确认"
+    "notes": "领英来自猎聘的公开职位，待官网确认",
+    "jd": {
+      "responsibilities": [
+        "开发Android图形框架/HAL及GPU Driver",
+        "定位性能、功耗、稳定性和兼容性问题",
+        "支持客户需求"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "至少5年相关工作经验，图形系统与底层开发能力",
+        "完整细项需复核"
+      ],
+      "preferred": [
+        "SurfaceFlinger、Weston/Wayland，Vulkan/OpenGL及游戏优化"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://cn.linkedin.com/jobs/view/%E9%AB%98%E7%BA%A7-%E8%B5%84%E6%B7%B1graphics-gpu%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%885108-at-unisoc-4495775224",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://cn.linkedin.com/jobs/view/%E9%AB%98%E7%BA%A7-%E8%B5%84%E6%B7%B1graphics-gpu%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%885108-at-unisoc-4495775224"
+    }
   },
   {
     "id": "xiaomi-android-graphics",
@@ -417,7 +937,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像较早，待官网复查"
+    "notes": "镜像较早，待官网复查",
+    "jd": {
+      "responsibilities": [
+        "维护Android GPU及图形模块",
+        "定位图形渲染链路的帧率/延迟问题",
+        "实施电视系统交互动效、特效和底层性能优化"
+      ],
+      "qualifications": [
+        "相关本科及以上",
+        "3年以上Android系统开发，能使用系统分析调试工具并解决复杂画面问题"
+      ],
+      "preferred": [
+        "电视、机顶盒或车机经验",
+        "Perfetto/Systrace/ADB/RenderDoc"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.opennash.com/companies/xiaomi/jobs/ba119e0614e8807e3f53/",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.opennash.com/companies/xiaomi/jobs/ba119e0614e8807e3f53/"
+    }
   },
   {
     "id": "xhs-14458",
@@ -435,7 +979,33 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网索引有JD和上海，但动态页未显示职名及当前状态"
+    "notes": "官网索引有JD和上海，但动态页未显示职名及当前状态",
+    "jd": {
+      "responsibilities": [
+        "研发高性能客户端渲染架构和素材引擎",
+        "实现2D/3D效果",
+        "优化GPU兼容、加载、帧率及内存",
+        "将AI创作素材引入端侧管线"
+      ],
+      "qualifications": [
+        "本科及以上",
+        "3年以上客户端经验并参与落地渲染/图形项目",
+        "C++和图形管线实践"
+      ],
+      "preferred": [
+        "复杂编辑器、视频合成/素材工具、AI创作流程等",
+        "具体条款待官网确认"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://job.xiaohongshu.com/social/position/14458",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海市黄浦区凯德晶萃广场办公楼（LuOne）",
+      "precision": "岗位索引明确地点",
+      "sourceUrl": "https://job.xiaohongshu.com/social/position/14458"
+    }
   },
   {
     "id": "byte-mobileos-perf",
@@ -453,7 +1023,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "较早的招聘镜像；当前官网状态未核验"
+    "notes": "较早的招聘镜像；当前官网状态未核验",
+    "jd": {
+      "responsibilities": [
+        "主导移动端图形系统设计评审",
+        "增强图形组件并解决系统层性能问题",
+        "参与定义新一代显示软硬件架构"
+      ],
+      "qualifications": [
+        "熟悉移动GPU与UMD或KMD，能实际完成性能优化",
+        "经验年限未披露"
+      ],
+      "preferred": [
+        "SR/VRS/FDM、ARM SoC及QCOM/MTK",
+        "Shader占用/利用率、GPU频率带宽策略"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://agreennest.com/dachang/job/f30adb8e/",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://agreennest.com/dachang/job/f30adb8e/"
+    }
   },
   {
     "id": "alibaba-qwen-display",
@@ -472,16 +1066,39 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "城市标题含上海；正式分配城市和官网状态待复核"
+    "notes": "城市标题含上海；正式分配城市和官网状态待复核",
+    "jd": {
+      "responsibilities": [
+        "实现3DOF双目低延迟显示、悬停和防抖",
+        "优化移动OS渲染栈与显示性能"
+      ],
+      "qualifications": [
+        "本科、3年以上",
+        "理解3DOF与显示延迟优化并有项目经验",
+        "OpenGL ES"
+      ],
+      "preferred": [
+        "AR/VR双目显示、Android/Linux图形栈、Wayland/Weston、Godot/Unity或自研引擎及系统动效"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://qzzyd.com/j/460313",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://qzzyd.com/j/460313"
+    }
   },
   {
     "id": "hyper-mobile",
     "companyId": "hyper",
-    "title": "移动端图形框架与GPU性能优化",
+    "title": "资深图形开发工程师（明日方舟：终末地）",
     "city": "上海",
     "direction": "GPU性能优化",
-    "seniority": "资深方向（经验待核实）",
-    "requirements": "岗位标题涉及移动端GPU和图形框架",
+    "seniority": "4年以上/资深",
+    "requirements": "本科以上、4年以上游戏图形开发经验、C++、Vulkan或DX12；官方状态待核实",
     "status": "待核实",
     "sourceType": "第三方",
     "sourceUrl": "https://www.nowcoder.com/feed/main/detail/515d54dd8a07496dabdc1886ce534647",
@@ -490,7 +1107,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社区帖索引，详情不可读；不计在招"
+    "notes": "第三方社区帖公开JD；旧镜像为2025年7月，当前官网状态仍待复核。",
+    "jd": {
+      "responsibilities": [
+        "参与移动端图形框架/渲染管线与图形特性研发",
+        "针对GPU执行分析和优化渲染性能"
+      ],
+      "qualifications": [
+        "计算机相关本科及以上",
+        "至少4年游戏图形程序经验",
+        "C++、算法数学、Vulkan或DX12"
+      ],
+      "preferred": [
+        "公开帖子未完整列出加分项",
+        "待官网核验"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://www.nowcoder.com/feed/main/detail/515d54dd8a07496dabdc1886ce534647",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海市徐汇区；楼栋门牌未披露",
+      "precision": "第三方公开岗位帖子及招聘镜像",
+      "sourceUrl": "https://agreennest.com/dachang/job/d06468b3/"
+    }
   },
   {
     "id": "hyper-ue",
@@ -498,8 +1139,8 @@
     "title": "高级UE引擎工具开发工程师",
     "city": "上海",
     "direction": "渲染引擎/游戏开发",
-    "seniority": "高级",
-    "requirements": "UE引擎工具开发；详细资格待核验",
+    "seniority": "3年以上/高级",
+    "requirements": "本科以上、3年以上UE项目/编辑器开发，理解渲染管线和Scene View；官方状态待核实",
     "status": "待核实",
     "sourceType": "第三方",
     "sourceUrl": "https://www.nowcoder.com/feed/main/detail/e382d0f55cf74d55babe103cca2f1554",
@@ -508,7 +1149,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社区帖索引，详情不可读；不计在招"
+    "notes": "社区帖索引，详情不可读；不计在招",
+    "jd": {
+      "responsibilities": [
+        "开发维护UE编辑器",
+        "为场景、声音、策划建设引擎内工具",
+        "与TA等团队设计资产管线及UE/DCC扩展框架"
+      ],
+      "qualifications": [
+        "本科及以上，UE项目开发3年以上，有编辑器开发经历",
+        "理解UE交互和渲染流程，能阅读英语技术文档"
+      ],
+      "preferred": [
+        "大型项目全流程、源代码定制、图形学、Git/P4、多软件DCC工具开发"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.nowcoder.com/feed/main/detail/e382d0f55cf74d55babe103cca2f1554",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海市徐汇区；楼栋门牌未披露",
+      "precision": "两个公开职位来源一致",
+      "sourceUrl": "https://agreennest.com/dachang/job/073e81d6/"
+    }
   },
   {
     "id": "puxu-2842",
@@ -526,7 +1190,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "18–36K/月",
     "salaryType": "月薪",
-    "notes": "官网显示申请岗位入口；未标发布日期，实际HC以招聘方为准"
+    "notes": "官网显示申请岗位入口；未标发布日期，实际HC以招聘方为准",
+    "jd": {
+      "responsibilities": [
+        "维护桌面OpenGL渲染模块",
+        "通过分析和调试降低CPU、GPU及内存消耗",
+        "实现阴影、水面及天气渲染效果"
+      ],
+      "qualifications": [
+        "相关本科及以上，3年以上工作经历、至少1年OpenGL",
+        "C/C++、Windows/Linux桌面、GLSL、独立调试和多线程"
+      ],
+      "preferred": [
+        "OptiX或RTX光追经验"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.puxutek.com/recruit/research/2842.html",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京市秦淮区（岗位明确）；官网公司联系地址：正学路1号，实际工位待确认",
+      "precision": "官方JD及同页公司地址",
+      "sourceUrl": "https://www.puxutek.com/recruit/research/2842.html"
+    }
   },
   {
     "id": "d5-399762",
@@ -544,7 +1231,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "20–50K/月 ×14薪",
     "salaryType": "月薪×已标月数",
-    "notes": "PC端明确已结束；历史薪资不代表当前offer"
+    "notes": "PC端明确已结束；历史薪资不代表当前offer",
+    "jd": {
+      "responsibilities": [
+        "探索逆渲染与3D资产重建",
+        "改善3DGS画质、场景数据管理和压缩"
+      ],
+      "qualifications": [
+        "硕士",
+        "NeRF/3DGS/SfM实践",
+        "Python/PyTorch与CUDA/C++",
+        "可微/实时渲染或几何研究经验"
+      ],
+      "preferred": [
+        "未单列加分项",
+        "此岗位已结束"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.nowcoder.com/jobs/detail/399762",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.nowcoder.com/jobs/detail/399762"
+    }
   },
   {
     "id": "d5-331820",
@@ -562,7 +1274,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "15–22K/月 ×14薪",
     "salaryType": "月薪×已标月数",
-    "notes": "PC端明确已结束；历史薪资不代表当前offer"
+    "notes": "PC端明确已结束；历史薪资不代表当前offer",
+    "jd": {
+      "responsibilities": [
+        "开发D5程序化内容生成系统及应用",
+        "与产品和技术美术协作交付"
+      ],
+      "qualifications": [
+        "本科、3–5年",
+        "C++/Python，至少1年C++实践",
+        "完整项目、UE或其他引擎工具与API设计"
+      ],
+      "preferred": [
+        "未单列加分项",
+        "此岗位已结束"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.nowcoder.com/jobs/detail/331820?channel=newCompanyPage&pageSource=5012",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京市秦淮区中航科技大厦南侧2楼（历史岗位地址）",
+      "precision": "已结束的原招聘平台JD",
+      "sourceUrl": "https://www.nowcoder.com/jobs/detail/331820?channel=newCompanyPage&pageSource=5012"
+    }
   },
   {
     "id": "tencent-ta",
@@ -580,7 +1316,29 @@
     "firstSeenAt": "2026-12-29",
     "salary": "面议",
     "salaryType": "未明确",
-    "notes": "11/3更新，待官网核验"
+    "notes": "11/3更新，待官网核验",
+    "jd": {
+      "responsibilities": [
+        "规划技术美术规范及生产流程",
+        "实现材质/特效并配合引擎团队完成渲染和性能治理"
+      ],
+      "qualifications": [
+        "本科及以上，3年以上TA经验",
+        "UE/Unity渲染管线与图形基础"
+      ],
+      "preferred": [
+        "材质/灯光、动画/布料、PCG等领域专长"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.ruyuejian.com/job/c76057e5-b3d9-4abc-8898-699b185f7a91",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.ruyuejian.com/job/c76057e5-b3d9-4abc-8898-699b185f7a91"
+    }
   },
   {
     "id": "lisu-ai-render",
@@ -598,7 +1356,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社会招聘页南京/北京，当前可见投递入口"
+    "notes": "社会招聘页南京/北京，当前可见投递入口",
+    "jd": {
+      "responsibilities": [
+        "研究商业引擎与驱动的图形数据获取",
+        "整理帧、场景和光照等数据",
+        "实现自研GPU AI渲染技术与游戏的兼容和集成"
+      ],
+      "qualifications": [
+        "相关硕士",
+        "C/C++、Windows进程与内存",
+        "现代图形API、游戏管线与实时渲染，工程排障能力"
+      ],
+      "preferred": [
+        "UE/Unity架构、资源与管线定制经验"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-ml-render",
@@ -616,7 +1398,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社会招聘页可见投递入口"
+    "notes": "社会招聘页可见投递入口",
+    "jd": {
+      "responsibilities": [
+        "优化机器学习基础设施及GPU算子",
+        "将视觉增强模型部署到自研GPU并与3D渲染融合",
+        "研发验证工具"
+      ],
+      "qualifications": [
+        "工科硕士，3年以上",
+        "有ML训练/编译/部署经历",
+        "Python/PyTorch、软件设计及常见模型架构"
+      ],
+      "preferred": [
+        "JD未单列加分项"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "lisu-ai-compiler",
@@ -634,7 +1440,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社会招聘页可见投递入口"
+    "notes": "社会招聘页可见投递入口",
+    "jd": {
+      "responsibilities": [
+        "开发GPU AI编译器",
+        "适配模型在GPU上的加速",
+        "实现面向硬件的优化并排查编译问题"
+      ],
+      "qualifications": [
+        "硕士，3年以上AI软件经验",
+        "C++或Python",
+        "理解NPU/GPU等加速器及至少一种软件模块"
+      ],
+      "preferred": [
+        "LLVM/MLIR/TVM等编译栈、并行执行模型及编译后端"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海、南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
   },
   {
     "id": "riot-8302365",
@@ -652,7 +1482,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "上海岗位清单及官方详情明确开放"
+    "notes": "上海岗位清单及官方详情明确开放",
+    "jd": {
+      "responsibilities": [
+        "把美术方向转为跨平台实时渲染方案",
+        "制作优化UE5材质和Shader、画质等级/回退",
+        "分析GPU、显存和资源加载",
+        "建设生产规范"
+      ],
+      "qualifications": [
+        "5年以上实时图形/TA等经验，其中使用UE至少4年",
+        "有正式游戏项目、UE5材质和HLSL",
+        "会性能分析及跨团队协作"
+      ],
+      "preferred": [
+        "跨平台画质分级、风格化渲染、Lumen/Nanite/VSM、性能预算标准"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8302365/rendering-technical-artist-unpublished-r-d-product-shanghai-china",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8302365/rendering-technical-artist-unpublished-r-d-product-shanghai-china"
+    }
   },
   {
     "id": "riot-8302342",
@@ -670,7 +1525,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "上海岗位清单及官方详情明确开放"
+    "notes": "上海岗位清单及官方详情明确开放",
+    "jd": {
+      "responsibilities": [
+        "维护构建、测试及打包流程",
+        "开发UE编辑器工具、资源校验和自动化",
+        "定位Cook/依赖及环境问题，提升制作效率"
+      ],
+      "qualifications": [
+        "3年以上软件、游戏工具或CI经验",
+        "C++或Python",
+        "UE工具、UBT/UAT/BuildGraph",
+        "版本管理及排错"
+      ],
+      "preferred": [
+        "自动化测试、性能检查/资产管线、跨平台/分布式构建"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8302342/senior-software-engineer-tools-unpublished-r-d-product-shanghai-china",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8302342/senior-software-engineer-tools-unpublished-r-d-product-shanghai-china"
+    }
   },
   {
     "id": "riot-8279634",
@@ -688,7 +1568,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "上海岗位清单及官方详情明确开放"
+    "notes": "上海岗位清单及官方详情明确开放",
+    "jd": {
+      "responsibilities": [
+        "主导新项目玩法系统和部分引擎功能",
+        "负责技术设计、架构、开发标准、性能和工程指导"
+      ],
+      "qualifications": [
+        "游戏行业软件开发6年以上，专业UE开发4年以上",
+        "本科或同等经历",
+        "C++和游戏设计模式"
+      ],
+      "preferred": [
+        "技术领导、小中团队协作、持久化及敏捷开发"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8279634/staff-software-engineer-gameplay-unpublished-r-d-product-shanghai-china",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/8279634/staff-software-engineer-gameplay-unpublished-r-d-product-shanghai-china"
+    }
   },
   {
     "id": "riot-7102244",
@@ -706,7 +1609,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网注明与FESCO Adecco签劳动合同，非拳头直签"
+    "notes": "官网注明与FESCO Adecco签劳动合同，非拳头直签",
+    "jd": {
+      "responsibilities": [
+        "研发Shader/材质、光照和后处理效果",
+        "参与渲染管线定制及美术资产性能优化",
+        "协调程序、美术"
+      ],
+      "qualifications": [
+        "3年以上相关游戏经验",
+        "UE5、HLSL、Unreal材质编辑器及DCC，熟悉实时光照和分析工具",
+        "需作品集"
+      ],
+      "preferred": [
+        "Niagara、UMG/动效、LookDev及完整上线项目",
+        "第三方用工"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/7102244/unpublished-r-d-product-contract-shanghai-china",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/7102244/unpublished-r-d-product-contract-shanghai-china"
+    }
   },
   {
     "id": "riot-7271179",
@@ -724,7 +1652,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网注明与FESCO Adecco签劳动合同，非拳头直签"
+    "notes": "官网注明与FESCO Adecco签劳动合同，非拳头直签",
+    "jd": {
+      "responsibilities": [
+        "研发游戏玩法和支持内容生产的工具",
+        "推动性能、可扩展性及技术规范"
+      ],
+      "qualifications": [
+        "游戏行业4年以上",
+        "C++或C#，至少一个已发布项目，设计模式、调试能力"
+      ],
+      "preferred": [
+        "2年以上玩法开发、UE/Unity、原型设计及敏捷",
+        "第三方用工"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/7271179/software-engineer-gameplay-unpublished-r-d-product-contract-shanghai-china",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.riotgames.com/en/work-with-us/job/7271179/software-engineer-gameplay-unpublished-r-d-product-contract-shanghai-china"
+    }
   },
   {
     "id": "tgc-d46f55db",
@@ -743,7 +1694,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查"
+    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查",
+    "jd": {
+      "responsibilities": [
+        "研发自研引擎高性能C++模块及实时渲染特性",
+        "建设图形管线和工具",
+        "重点分析不同移动设备CPU/GPU性能并指导团队"
+      ],
+      "qualifications": [
+        "游戏行业6年以上",
+        "专家级C++、多线程和底层性能",
+        "已上线跨平台大型3D游戏，现代管线、Vulkan/Metal、GPU调试及口语英语"
+      ],
+      "preferred": [
+        "Android Vulkan、SIMD，ShaderToy作品"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/d46f55db-b759-478c-926a-03136d15f3a1",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/d46f55db-b759-478c-926a-03136d15f3a1"
+    }
   },
   {
     "id": "tgc-18140866",
@@ -762,7 +1737,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查"
+    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查",
+    "jd": {
+      "responsibilities": [
+        "优化Android设备游戏帧率和CPU/GPU、能耗、内存和I/O",
+        "建设性能测试体系",
+        "处理画面异常和内存泄漏"
+      ],
+      "qualifications": [
+        "C++开发5年以上",
+        "数学/计算机基础、Android游戏，多线程、性能分析",
+        "Vulkan/OpenGL/Metal至少一项及书面英语"
+      ],
+      "preferred": [
+        "iOS/Windows/主机等平台、Lua或自研引擎/渲染器项目"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/18140866-6e79-4518-9468-2c58aea7bbcf",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/18140866-6e79-4518-9468-2c58aea7bbcf"
+    }
   },
   {
     "id": "tgc-8c043790",
@@ -781,7 +1780,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查"
+    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查",
+    "jd": {
+      "responsibilities": [
+        "开发实时多人游戏玩法、活动及AR/VR交互",
+        "持续改善玩法系统与上线产品体验"
+      ],
+      "qualifications": [
+        "5–7年以上游戏编程",
+        "3D向量数学与美术工具、C/C++/C#、脚本、网络游戏实践",
+        "口语英语"
+      ],
+      "preferred": [
+        "Python、后端/数据持久化、在线多人服务、AR/VR和移动游戏"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/8c043790-fb7b-4036-b9f2-ba42d992949d",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.ashbyhq.com/thatgamecompany/8c043790-fb7b-4036-b9f2-ba42d992949d"
+    }
   },
   {
     "id": "meshy-921df195",
@@ -800,7 +1822,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查；偏3D AI计算"
+    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查；偏3D AI计算",
+    "jd": {
+      "responsibilities": [
+        "为3D生成AI训练与推理实现高性能GPU算子",
+        "建设领域专用GPU库",
+        "联合研究和基础设施团队分析瓶颈与基准测试"
+      ],
+      "qualifications": [
+        "实际CUDA/GPU编程",
+        "C++/Python",
+        "并行计算、数值计算、性能优化"
+      ],
+      "preferred": [
+        "量化/模型压缩、图形渲染或几何处理、Nsight/nvprof"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.ashbyhq.com/meshy/921df195-bd41-4dbf-952f-516682ef2b74",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.ashbyhq.com/meshy/921df195-bd41-4dbf-952f-516682ef2b74"
+    }
   },
   {
     "id": "meshy-ceedf3f8",
@@ -819,7 +1865,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查"
+    "notes": "官方Ashby公开招聘板 isListed=true，12/29实查",
+    "jd": {
+      "responsibilities": [
+        "训练迭代3D原生生成模型",
+        "研发更高质量、可控、高效的结构",
+        "将研究成果集成产品并建设分布式训练/数据流程"
+      ],
+      "qualifications": [
+        "Python、PyTorch等深度学习框架",
+        "Transformer、扩散/Flow Matching、VAE和多模态生成实践"
+      ],
+      "preferred": [
+        "SLURM/Ray/K8s等规模训练基础设施、机器学习开源或论文",
+        "偏研究"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://jobs.ashbyhq.com/meshy/ceedf3f8-be1b-42b5-b593-07bacecdd739",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://jobs.ashbyhq.com/meshy/ceedf3f8-be1b-42b5-b593-07bacecdd739"
+    }
   },
   {
     "id": "moonton-pc-render",
@@ -837,7 +1907,28 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网索引标急招但动态页无法读取；第三方12/17更新 https://gangweibao.com/techjob/143897.html"
+    "notes": "官网索引标急招但动态页无法读取；第三方12/17更新 https://gangweibao.com/techjob/143897.html",
+    "jd": {
+      "responsibilities": [
+        "实现PC项目地形/植被/大气等环境渲染，改善照明和GI、底层现代API及跨平台调优，建立技术规范"
+      ],
+      "qualifications": [
+        "5年以上游戏引擎开发，现代渲染管线、GPU Driven、GI、Streaming",
+        "Vulkan或DX12、资源管理与同步"
+      ],
+      "preferred": [
+        "自研引擎/UE/Unity SRP/HDRP定制、技术论文复现和开源分享"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://moonton.jobs.feishu.cn/index/?category=6791702736615426317&current=1&functionCategory=&job_hot_flag=&keywords=&limit=10&location=&project=&type=",
+      "linkLabel": "官网招聘列表（页内搜索岗位名）",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://moonton.jobs.feishu.cn/index/?category=6791702736615426317&current=1&functionCategory=&job_hot_flag=&keywords=&limit=10&location=&project=&type="
+    }
   },
   {
     "id": "mihoyo-8956",
@@ -856,7 +1947,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "12/14公开招聘帖，直达官网 https://jobs.mihoyo.com/#/recommendation/position/8956?hireType=0 ；未复核有效状态"
+    "notes": "12/14公开招聘帖，直达官网 https://jobs.mihoyo.com/#/recommendation/position/8956?hireType=0 ；未复核有效状态",
+    "jd": {
+      "responsibilities": [
+        "开发UE特效相关模块及工具链",
+        "优化Niagara/材质渲染",
+        "解决GPU/CPU帧耗、Overdraw、Draw Call及内存瓶颈"
+      ],
+      "qualifications": [
+        "本科及以上、C++、UE开发3年以上，Niagara/Material/Shader或渲染模块",
+        "熟悉Unreal性能分析工具"
+      ],
+      "preferred": [
+        "Niagara深度定制、HLSL、渲染底层或大型项目特效性能治理"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.codefather.cn/post/2132311941845094402",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29",
+      "officialUrl": "https://jobs.mihoyo.com/#/recommendation/position/8956?hireType=0",
+      "officialLabel": "官方岗位链接（第三方帖子提供，状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.codefather.cn/post/2132311941845094402"
+    }
   },
   {
     "id": "mihoyo-xbg",
@@ -874,7 +1990,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像称长期在招；忽略AI估算薪资与评分"
+    "notes": "镜像称长期在招；忽略AI估算薪资与评分",
+    "jd": {
+      "responsibilities": [
+        "开发并适配PC和主机引擎底层功能",
+        "定位CPU/GPU、IO、内存及线程瓶颈",
+        "开发图形API层并调优"
+      ],
+      "qualifications": [
+        "C++、至少一种现代图形API（DX12/Vulkan等）、多线程、丰富底层引擎优化实践"
+      ],
+      "preferred": [
+        "主机引擎开发经验",
+        "第三方估算薪资未采用"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://watchjobs.net/zh/explore/job/c274-5effeebbca4cc585/%E6%B8%B2%E6%9F%93%E5%BC%80%E5%8F%91-%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0-%E7%B1%B3%E5%93%88%E6%B8%B8",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://watchjobs.net/zh/explore/job/c274-5effeebbca4cc585/%E6%B8%B2%E6%9F%93%E5%BC%80%E5%8F%91-%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0-%E7%B1%B3%E5%93%88%E6%B8%B8"
+    }
   },
   {
     "id": "paper-7591742913023183146",
@@ -892,7 +2031,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "公开平台显示招聘，官网详情未核实"
+    "notes": "公开平台显示招聘，官网详情未核实",
+    "jd": {
+      "responsibilities": [
+        "已见公开摘要：UE写实项目引擎渲染开发",
+        "完整职责未公开显示，待官网核验"
+      ],
+      "qualifications": [
+        "C++、至少3年游戏程序及完整项目经验",
+        "理解底层架构和优化",
+        "有3D引擎开发经历"
+      ],
+      "preferred": [
+        "UE4/UE5、图形渲染、材质/Shader实践（可见摘要）"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://www.mianshima.com/job/64/7591742913023183146",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.mianshima.com/job/64/7591742913023183146"
+    }
   },
   {
     "id": "tencent-2033809378322317312",
@@ -910,7 +2072,31 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "公开平台显示招聘，官网详情未核验"
+    "notes": "公开平台显示招聘，官网详情未核验",
+    "jd": {
+      "responsibilities": [
+        "公开摘要确认游戏引擎渲染模块研发，独立设计与实现复杂模块",
+        "更详细职责等待官网核验"
+      ],
+      "qualifications": [
+        "计算机本科及以上，1年以上游戏引擎图形渲染开发",
+        "精通C++、图形原理与算法、独立排障"
+      ],
+      "preferred": [
+        "加分项原文未完全公开显示"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://www.mianshima.com/job/1/2033809378322317312",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29",
+      "officialUrl": "https://careers.tencent.com/jobdesc.html?postId=2033809378322317312",
+      "officialLabel": "官方详情入口（动态页面，状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.mianshima.com/job/1/2033809378322317312"
+    }
   },
   {
     "id": "happy-silvercity",
@@ -928,7 +2114,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "面议",
     "salaryType": "未明确",
-    "notes": "12/3镜像更新；另一较早领英同名职位已停止接受申请，需官网复核"
+    "notes": "12/3镜像更新；另一较早领英同名职位已停止接受申请，需官网复核",
+    "jd": {
+      "responsibilities": [
+        "维护并定制UE引擎、优化渲染及内存",
+        "配合美术/TA开发渲染能力",
+        "工具和引擎改进提升生产效率"
+      ],
+      "qualifications": [
+        "2年以上UE开发经验",
+        "C++和数据结构",
+        "理解渲染流程及至少一种图形API"
+      ],
+      "preferred": [
+        "UE性能优化经验",
+        "同名历史职位关闭，当前待验证"
+      ],
+      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "sourceUrl": "https://www.ruyuejian.com/job/78ff9f1e-b1ae-4c65-99c8-99941b04694a",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.ruyuejian.com/job/78ff9f1e-b1ae-4c65-99c8-99941b04694a"
+    }
   },
   {
     "id": "metax-compiler-expert",
@@ -946,7 +2157,30 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像12月收录；官网具体岗位状态待核实"
+    "notes": "镜像12月收录；官网具体岗位状态待核实",
+    "jd": {
+      "responsibilities": [
+        "GPU编译器和工具链研发",
+        "参与下一代芯片与编译器的软硬件协同设计",
+        "实施后端性能优化"
+      ],
+      "qualifications": [
+        "完整必备条件待官网核验",
+        "公开镜像指向异构计算编译器开发能力"
+      ],
+      "preferred": [
+        "GPU工具链、IPA/LTO/PGO、循环优化等后端经验"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://agreennest.com/dachang/job/0de48455/",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://agreennest.com/dachang/job/0de48455/"
+    }
   },
   {
     "id": "mthreads-nj-graphics",
@@ -964,7 +2198,32 @@
     "firstSeenAt": "2026-12-29",
     "salary": "20–26K/月（3月历史线索）",
     "salaryType": "月薪（历史）",
-    "notes": "2026-03-05旧线索，不视为当前在招"
+    "notes": "2026-03-05旧线索，不视为当前在招",
+    "jd": {
+      "responsibilities": [
+        "基于国产GPU实现图形驱动",
+        "研究渲染技术与算法",
+        "与合作方和内部技术团队协作优化图形能力"
+      ],
+      "qualifications": [
+        "相关硕士",
+        "计算机图形学、3D渲染管线基础",
+        "具体资历待核实"
+      ],
+      "preferred": [
+        "GPU工作原理、图形驱动或图形编译器",
+        "3月历史线索"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://datahub.ac.cn/ai-jobs/jobs/job_40c45812b8b5.html",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "南京；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://datahub.ac.cn/ai-jobs/jobs/job_40c45812b8b5.html"
+    }
   },
   {
     "id": "lilith-7670465533503179017",
@@ -982,6 +2241,28 @@
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "公开镜像显示招聘；官网状态待复核；中台同名历史职位标停招，未混入。"
+    "notes": "公开镜像显示招聘；官网状态待复核；中台同名历史职位标停招，未混入。",
+    "jd": {
+      "responsibilities": [
+        "公开摘要仅显示Unity客户端开发，涉及图形渲染、物理系统、插件和性能相关模块",
+        "完整职责待复核"
+      ],
+      "qualifications": [
+        "3–5年",
+        "Unity3D、C#/Lua、设计模式、架构及源码管理"
+      ],
+      "preferred": [
+        "公开摘要未提供完整加分项"
+      ],
+      "completeness": "部分原文可见，待进一步复核",
+      "sourceUrl": "https://www.mianshima.com/job/63/7670465533503179017",
+      "linkLabel": "第三方职位原文/线索",
+      "checkedAt": "2026-12-29"
+    },
+    "workplace": {
+      "location": "上海；招聘信息未明确办公楼或门牌",
+      "precision": "仅核实城市（更详细地址未披露或未核实）",
+      "sourceUrl": "https://www.mianshima.com/job/63/7670465533503179017"
+    }
   }
 ]

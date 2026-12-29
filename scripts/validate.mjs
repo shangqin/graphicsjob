@@ -20,6 +20,8 @@ for(const x of j){
  assert(['在招','待核实','已下架'].includes(x.status),x.id+' invalid status');
  assert(['官方','第三方'].includes(x.sourceType),x.id+' invalid sourceType');
  assert(url(x.sourceUrl),x.id+' invalid source URL');
+ if(x.jd){for(const k of ['responsibilities','qualifications','preferred'])assert(Array.isArray(x.jd[k])&&x.jd[k].length>0&&x.jd[k].every(v=>typeof v==='string'&&v.trim()),x.id+' invalid JD: '+k);assert(url(x.jd.sourceUrl)&&x.jd.completeness&&x.jd.linkLabel,x.id+' missing JD citation');if(x.jd.officialUrl)assert(url(x.jd.officialUrl),x.id+' invalid official JD URL');}
+ if(x.workplace){assert(x.workplace.location&&x.workplace.precision&&url(x.workplace.sourceUrl),x.id+' invalid workplace');}
  assert(/^\d{4}-\d{2}-\d{2}/.test(x.checkedAt),x.id+' invalid checkedAt');
 }
 console.log('Validated '+c.length+' companies and '+j.length+' jobs');
