@@ -3,14 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#16263a"><meta name="description" content="上海南京图形、GPU及渲染相关社会招聘公开信息索引。">
 <title>GraphicsJob · 图形职业地图</title>
-<link rel="stylesheet" href="style.css?v=compact-20261229">
+<link rel="stylesheet" href="style.css?v=profile-20261229">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<script src="app.js?v=compact-20261229" defer></script>
+<script src="app.js?v=profile-20261229" defer></script>
 </head><body>
 <header class="top"><div class="wrap topinner"><a class="brand" href="./"><span class="logo">G</span><span>GraphicsJob<small>图形职业地图</small></span></a><div class="topnote">公开信息 · 社会招聘 · 上海 / 南京</div></div></header>
 <main class="wrap">
-<section class="hero"><div class="eyebrow">GRAPHICS & GPU CAREERS</div><h1>找到真正做图形的岗位</h1><p>从公司看行业，从岗位看方向。专注渲染、GPU 驱动、图形算法、游戏引擎与性能优化。</p><div class="meta" id="updated">正在读取数据…</div></section>
-<section class="stats" aria-label="数据概览"><div><strong id="companyCount">—</strong><span>关注公司</span></div><div><strong id="activeCount">—</strong><span>核实在招</span></div><div><strong id="shCount">—</strong><span>上海在招</span></div><div><strong id="njCount">—</strong><span>南京在招</span></div></section>
+<section class="hero" id="siteHero"><div class="eyebrow">GRAPHICS & GPU CAREERS</div><h1>找到真正做图形的岗位</h1><p>从公司看行业，从岗位看方向。专注渲染、GPU 驱动、图形算法、游戏引擎与性能优化。</p><div class="meta" id="updated">正在读取数据…</div></section>
+<section class="stats" id="siteStats" aria-label="数据概览"><div><strong id="companyCount">—</strong><span>关注公司</span></div><div><strong id="activeCount">—</strong><span>核实在招</span></div><div><strong id="shCount">—</strong><span>上海在招</span></div><div><strong id="njCount">—</strong><span>南京在招</span></div></section>
 <nav class="tabs" aria-label="页面导航"><button type="button" id="backBtn" class="back-button" aria-label="返回上一页" hidden>← 返回</button><button data-view="jobs" aria-current="page" id="jobTab">岗位查询</button><button data-view="companies" id="companyTab">公司名录</button><button data-view="method" id="methodTab">数据口径</button></nav>
 <section class="filterbox" id="filters" aria-label="筛选条件">
 <div class="searchline"><label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="搜索公司、岗位、Vulkan、UE、GPU…" aria-label="搜索"></label><button class="subtle" id="reset">重置</button></div>
@@ -28,11 +28,13 @@
 <div id="loadStatus" role="status" class="status">正在加载公开数据…</div>
 <section id="results" class="results" aria-live="polite"></section>
 <section id="jobDetail" class="job-detail-page" hidden aria-label="岗位详情"></section>
+<section id="companyDetail" class="company-detail-page" hidden aria-label="公司介绍"></section>
 <section id="method" hidden class="panel prose">
 <h2>数据口径与使用说明</h2>
 <h3>公司名录与岗位不是同一件事</h3><p>公司名录用于建立可追踪的招聘入口，存在公司记录不代表该城市目前有在招图形岗。岗位以公开来源及可核验的城市、方向为准；历史职位不计入在招数量。</p>
 <h3>状态与来源</h3><p><b>在招</b>：核验时岗位原始页面仍有可用招聘信息；<b>待核实</b>：可找到相关线索，但招聘状态、详情或地点仍有不确定性；<b>已下架</b>：官方明确停止招聘或原岗位链接已明确下架。短时网络故障不等于下架。公开搜索索引发现但不能核实原招聘页面的记录为待核实；公司检索进展不代表实际没有岗位。公司官网优先，公开第三方信息单独标识。每条记录附链接及核验日期。职位卡的JD为基于可见招聘内容的中文整理，不替代完整原文；部分动态页面或镜像仅提供摘要。工作地点按岗位来源核实，未披露门牌不推测，历史地址单独标注。</p>
 <h3>梯队、薪酬与工作强度</h3><p>梯队是基于可见业务规模、技术影响力和岗位方向的分类参考，并不代表一定更适合某位候选人。公司待遇、福利、工作强度和招聘难度以公开证据为准，未披露就明确标注；不同团队差异很大。月薪、年薪、年总包不能直接等同，奖金、股票及发放月数缺失时不换算总包。</p>
+<h3>公司介绍资料</h3><p>公司创立、产品、里程碑与业务数据以公开资料为依据；市场表现应带指标与时间。竞争力、未来方向、求职建议以“分析判断”标识，非公司承诺或个体录取结论。未公开财务、创始人或薪资不作猜测，个别岗位薪资与公司整体待遇分开呈现。</p>
 <h3>保护个人隐私</h3><p>本站只发布公开公司与岗位信息，不收集简历、个人求职状态或投递记录。请以原招聘页面为最终依据。</p>
 </section>
 </main><footer class="wrap">GraphicsJob · 公开招聘索引 <span>·</span> <a href="https://github.com/shangqin/graphicsjob">GitHub 源码及数据</a></footer>
