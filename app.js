@@ -112,7 +112,7 @@ function makeCompany(c){
   item.append(tags,pairs([['梯队依据',c.tierReason],['薪酬参考',c.salary],['加班强度',c.overtime],['公司福利',c.benefits],['社招难度',c.difficulty],['检索进展',c.status||'待核实']]));
   if(c.notes)item.append(el('p','footnote',c.notes));
   item.append(el('p','footnote','核验日期：'+(c.checkedAt||'待核实')));
-  const links=el('div','links');appendLinks(links,[{label:'公司官网 ↗',url:c.website},{label:'官方招聘 ↗',url:c.careerUrl},...values(c.evidence)]);
+  const links=el('div','links');appendLinks(links,[{label:'公司官网 ↗',url:c.website},{label:'招聘入口 ↗',url:c.careerUrl},...values(c.evidence)]);
   const button=el('button','action','查该公司岗位');button.type='button';button.addEventListener('click',()=>{resetFilters(false);navigate('jobs');$('companyId').value=c.id;render();$('filters').scrollIntoView({block:'start'});});
   links.append(button);item.append(links);
   return item;
