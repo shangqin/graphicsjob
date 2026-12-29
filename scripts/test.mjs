@@ -13,7 +13,7 @@ class Element {
   scrollIntoView(){}
 }
 class Option extends Element{constructor(s,v){super('option');this.textContent=s;this.value=v;}}
-const ids='query city category tier companyId direction seniority status sourceType salary results filterbox filters jobTab companyTab methodTab backBtn updated companyCount activeCount shCount njCount reset method loadStatus'.split(' ');
+const ids='query city category tier companyId direction seniority status sourceType salary results filterbox filters jobTab companyTab methodTab backBtn updated companyCount activeCount shCount njCount reset method loadStatus jobDetail'.split(' ');
 const dom=Object.fromEntries(ids.map(k=>[k,new Element()]));
 const tabs=['jobs','companies','method'].map(v=>{const e=new Element('button');e.dataset.view=v;return e;});
 const companies=[{id:'a',name:'测试甲',category:'硬件',city:['上海','南京'],tier:'T1',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]},{id:'b',name:'测试乙',category:'游戏',city:['上海'],tier:'T2',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]}];
@@ -34,13 +34,22 @@ const hist={scrollRestoration:'auto',get state(){return stack[cursor].state;},
 };
 const context=vm.createContext({document:{getElementById:k=>dom[k],querySelectorAll:s=>s==='.tabs [data-view]'?tabs:[],createElement:k=>new Element(k),createDocumentFragment:()=>new Element('fragment')},location:loc,history:hist,window:win,console,URL,Option,setTimeout,clearTimeout,fetch:async u=>({ok:true,json:async()=>u.includes('companies')?companies:jobs})});
 const result=vm.runInContext(readFileSync(new URL('../app.js',import.meta.url),'utf8'),context);await result;
-const count=()=>dom.results.children.filter(x=>x.className==='card').length;
+const count=()=>dom.results.children.filter(x=>x.className?.split(' ').includes('card')).length;
 assert.equal(dom.backBtn.hidden,true);assert.equal(hist.scrollRestoration,'manual');assert.equal(count(),3);assert.equal(dom.companyCount.textContent,'2');assert.equal(dom.activeCount.textContent,'1');assert.equal(dom.shCount.textContent,'1');assert.equal(dom.njCount.textContent,'1');
 const findAll=(e,fn)=>[...(fn(e)?[e]:[]),...e.children.flatMap(k=>findAll(k,fn))];
-assert.equal(findAll(dom.results,e=>e.tagName==='details').length,3);
-assert(findAll(dom.results,e=>e.tagName==='li'&&e.textContent==='驱动研发').length===1);
-assert(findAll(dom.results,e=>e.tagName==='dd'&&e.textContent==='上海某区').length===1);
-assert(findAll(dom.results,e=>e.tagName==='a'&&e.href==='https://example.com/jd').length>=1);
+// Compact cards retain title, summary and status but no verbose company rows or address detail.
+assert.equal(findAll(dom.results,e=>e.tagName==='details').length,0);
+assert(findAll(dom.results,e=>e.className==='job-summary'&&e.textContent.includes('驱动研发')).length===1);
+assert.equal(findAll(dom.results,e=>e.tagName==='dd').length,0);
+assert.equal(findAll(dom.results,e=>e.textContent==='未披露').length,0);
+const b1=findAll(dom.results,e=>e.tagName==='button'&&e.textContent==='查看岗位详情')[0];
+win.scrollY=280;b1.events.click();assert.equal(loc.hash,'#job/j1');assert.equal(dom.jobDetail.hidden,false);assert.equal(dom.filters.hidden,true);
+assert(findAll(dom.jobDetail,e=>e.tagName==='li'&&e.textContent==='驱动研发').length===1);
+assert(findAll(dom.jobDetail,e=>e.tagName==='dd'&&e.textContent==='上海某区').length===1);
+assert(findAll(dom.jobDetail,e=>e.tagName==='a'&&e.href==='https://example.com/jd').length>=1);
+dom.backBtn.events.click();assert.equal(loc.hash,'#jobs');assert.equal(dom.jobDetail.hidden,true);assert.equal(win.scrollY,280);assert.equal(count(),3);
+hist.forward();assert.equal(loc.hash,'#job/j1');assert.equal(dom.jobDetail.hidden,false);
+hist.back();assert.equal(loc.hash,'#jobs');assert.equal(dom.jobDetail.hidden,true);
 dom.city.value='南京';dom.city.events.change();assert.equal(count(),2);
 dom.status.value='在招';dom.status.events.change();assert.equal(count(),1);
 dom.salary.value='unknown';dom.salary.events.change();assert.equal(count(),0);
@@ -62,4 +71,8 @@ win.scrollY=760;makeButton('查该公司岗位').events.click();assert.equal(cou
 dom.backBtn.events.click();assert.equal(loc.hash,'#companies');assert.equal(count(),1);assert.equal(dom.query.value,'测试');assert.equal(dom.city.value,'南京');assert.equal(dom.category.value,'硬件');assert.equal(win.scrollY,760);
 tabs[2].events.click();assert.equal(dom.method.hidden,false);assert.equal(dom.results.hidden,true);
 hist.back();assert.equal(dom.method.hidden,true);assert.equal(dom.results.hidden,false);assert.equal(dom.city.value,'南京');
-console.log('Rendering/history passed: counts, city/status/salary filters, reset, search, both card drill-down paths, explicit back, native back/forward, exact filters & scroll restoration, method tab.');
+// A direct job URL must render after refresh and offer a safe in-page return.
+hist.replaceState(null,'','#job/j1');events.popstate({state:null});
+assert.equal(dom.jobDetail.hidden,false);assert.equal(dom.backBtn.hidden,false);
+dom.backBtn.events.click();assert.equal(loc.hash,'#jobs');assert.equal(count(),3);
+console.log('Rendering/history passed: compact cards, direct job link, full JD, correct return, counts, city/status/salary filters, reset, search, both card drill-down paths, explicit back, native back/forward, exact filters & scroll restoration, method tab.');

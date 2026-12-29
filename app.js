@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const controls = ['query','city','category','tier','companyId','direction','seniority','status','sourceType','salary'];
 const unknown = '未披露';
-let companies = [], jobs = [], companyMap = new Map(), view = 'jobs', ready = false;
+let companies = [], jobs = [], companyMap = new Map(), view = 'jobs', selectedJobId=null, ready = false;
 const values = v => Array.isArray(v) ? v : v == null || v === '' ? [] : [v];
 const cities = v => values(v).flatMap(x => String(x).split(/[、,，/／;；]/).map(s=>s.trim()).filter(Boolean));
 const str = v => values(v).map(x => typeof x === 'string' ? x : JSON.stringify(x)).join('、') || unknown;
@@ -83,45 +83,82 @@ function priority(j) {
   const p=/gpu.*驱动|gpu.*driver|图形驱动|底层|vulkan|graphics driver|gpu.*性能|gpu.*optimization|虚拟化/.test(direction)?0:/渲染引擎|图形渲染|rendering|renderer|graphics|引擎|shader/.test(direction)?1:2;
   return (j.status==='在招'?0:j.status==='待核实'?10:20)+p;
 }
-function jdSection(j){
-  const block=el('details','jd-details'), summary=el('summary','', '展开岗位 JD（职责、要求、加分项）');
-  block.append(summary);
-  const jd=j.jd;
-  if(!jd){block.append(el('p','footnote','具体JD尚待整理，请查看下方原始招聘链接。'));return block;}
-  block.append(el('p','footnote',jd.completeness || '根据公开JD整理，完整原文见链接。'));
-  for(const [title,list] of [['岗位职责',jd.responsibilities],['任职要求',jd.qualifications],['加分项 / 优先条件',jd.preferred]]){
-    block.append(el('h4','',title));
-    const ul=el('ul','');
-    for(const entry of values(list).length?values(list):['未披露或尚待核实']) ul.append(el('li','',entry));
-    block.append(ul);
-  }
-  const links=el('div','jd-links');
-  appendLinks(links,[{url:jd.sourceUrl || j.sourceUrl,label:jd.linkLabel || '查看原始JD ↗'},{url:jd.officialUrl,label:jd.officialLabel||'官方岗位入口 ↗'}]);
-  block.append(links);
-  return block;
+// Compact list cards, detailed content only when a job is opened.
+const techPatterns=[
+ ['GPU 虚拟化',/GPU.?虚拟化|vGPU|GPU virtualization/i],['VFIO',/VFIO/i],['IOMMU',/IOMMU/i],['Vulkan',/Vulkan/i],['DirectX 12',/DX\s?12|DirectX\s?12|D3D\s?12/i],['Metal',/\bMetal\b/i],['OpenGL ES',/OpenGL\s?ES/i],['OpenGL',/OpenGL(?!\s?ES)/i],
+ ['UE',/Unreal|\bUE[45]?\b/i],['Unity',/Unity/i],['Niagara',/Niagara/i],['HLSL',/HLSL/i],['GLSL',/GLSL/i],['Shader',/Shader|着色器/i],['GPU 驱动',/GPU.{0,3}(驱动|Driver)|KMD|UMD/i],['GPU 性能优化',/GPU.{0,8}(性能|优化|调优|profil|performance)|GPU性能优化/i],['GPU Driven',/GPU.?Driven|GPU.?驱动渲染/i],['实时渲染',/实时渲染|real.time rendering/i],['神经渲染',/神经渲染|Neural Graphics|Neural Rendering/i],['3DGS',/3DGS/i],['NeRF',/NeRF/i],['CUDA',/CUDA/i],['OpenCL',/OpenCL/i],['HIP',/\bHIP\b/i],['LLVM',/LLVM/i],['MLIR',/MLIR/i],['PyTorch',/PyTorch/i],['Android',/Android/i],['Linux',/Linux/i],['SurfaceFlinger',/SurfaceFlinger/i],['C++',/C\+\+/i],['Python',/Python/i],['C#',/C#/i],['Lua',/\bLua\b/i],['PCG',/\bPCG\b|程序化内容生成/i],['3D重建',/三维重建|3D重建|3d asset/i]
+];
+function techTags(j){
+  if(values(j.techTags).length)return values(j.techTags).slice(0,6);
+  const core=[j.title,j.direction,j.requirements,...values(j.jd?.qualifications)].join(' ');
+  const other=[...values(j.jd?.responsibilities),...values(j.jd?.preferred)].join(' ');
+  const tags=techPatterns.filter(([,p])=>p.test(core)).map(([n])=>n);
+  for(const [n,p] of techPatterns)if(tags.length<5&&!tags.includes(n)&&p.test(other))tags.push(n);
+  return tags.length?tags.slice(0,6):values(j.direction);
 }
-function makeJob(j) {
-  const c=companyMap.get(j.companyId), item=el('article','card');
-  const head=el('div','toprow'), name=el('div');
-  name.append(el('h2','',j.title),el('h3','',companyName(j.companyId)));
-  head.append(name,stateBadge(j.status));item.append(head);
-  const tags=el('div','badges');
-  [...cities(j.city),...values(j.direction),...values(j.seniority),...values(j.sourceType)].filter(Boolean).forEach(t=>tags.append(badge(t)));
-  item.append(tags,el('div','salary',j.salary ? str(j.salary)+(j.salaryType?' · '+str(j.salaryType):'') : unknown));
-  item.append(pairs([['工作地点',j.workplace?.location || cities(j.city).join('、')+'；办公门牌待核实'],['岗位要求',j.requirements],['岗位福利',j.benefits],['公司梯队',c?.tier],['公司待遇参考',c?.salary],['加班强度',c?.overtime],['公司福利参考',c?.benefits],['社招难度',c?.difficulty]]));
-  if(j.workplace){
-    const loc=el('p','footnote','地点核验：'+(j.workplace.precision||'待核实'));
-    const src=link(j.workplace.sourceUrl,' 查看地址证据 ↗');if(src)loc.append(src);
-    item.append(loc);
-  }
-  item.append(jdSection(j));
-  if(j.notes)item.append(el('p','footnote',j.notes));
-  item.append(el('p','footnote','核验日期：'+(j.checkedAt||'待核实')+' · 发布日期：'+(j.postedAt||'未披露')+(j.firstSeenAt?' · 首次收录：'+j.firstSeenAt:'')+(j.closedAt?' · 下架日期：'+j.closedAt:'')));
-  const links=el('div','links');
-  appendLinks(links,[{url:j.sourceUrl,label:j.sourceLabel||'原招聘页面 ↗'},{url:c?.careerUrl,label:'公司招聘入口 ↗'},...values(j.evidence)]);
-  const button=el('button','action','查看公司');button.type='button';button.addEventListener('click',()=>navigate('companies',{query:companyName(j.companyId)},true));
-  links.append(button);item.append(links);
-  return item;
+function briefLocation(j){
+  const city=cities(j.city).join('、'), raw=j.workplace?.location||'';
+  if(cities(j.city).length!==1 || /历史|非现岗位/.test(raw))return city;
+  const district=raw.match(/(?:上海市?|南京市?)([^；、，。\s]{1,6}区)/);
+  return district?city+' · '+district[1]:city;
+}
+function briefJD(j){
+  if(j.jdSummary)return j.jdSummary;
+  const parts=values(j.jd?.responsibilities).filter(Boolean).slice(0,3);
+  return parts.length?parts.join('；')+'。':(j.requirements||'职责摘要待核实，点击查看现有招聘线索。');
+}
+function numericSalary(j){return j.salary&&/\d/.test(str(j.salary));}
+function disclosedExperience(j){return /\d/.test(str(j.seniority));}
+function action(label,cls,handler){
+ const b=el('button',cls,label);b.type='button';b.addEventListener('click',handler);return b;
+}
+function makeJob(j){
+ const item=el('article','card job-compact');const head=el('div','toprow'),name=el('div');
+ const h=el('h2');const title=action(j.title,'job-title',()=>navigateJob(j.id));h.append(title);
+ name.append(h,el('h3','',companyName(j.companyId)));head.append(name,stateBadge(j.status));item.append(head);
+ item.append(el('p','job-location',briefLocation(j)));
+ const tags=el('div','badges technical-tags');techTags(j).forEach(t=>tags.append(badge(t)));item.append(tags);
+ const meta=el('div','job-meta');
+ if(disclosedExperience(j))meta.append(el('span','',j.seniority));
+ if(numericSalary(j))meta.append(el('span','compact-salary',j.salary));
+ if(meta.children.length)item.append(meta);
+ item.append(el('p','job-summary',briefJD(j)));
+ const links=el('div','job-actions');links.append(action('查看岗位详情','action detail-action',()=>navigateJob(j.id)),action('查看公司','company-action',()=>navigate('companies',{query:companyName(j.companyId)},true)));
+ item.append(links);return item;
+}
+function makeJD(j){
+ const section=el('section','detail-jd'),jd=j.jd;
+ section.append(el('h2','','岗位 JD'));
+ if(!jd){section.append(el('p','footnote','具体JD尚待整理，请查看下方原始招聘链接。'));return section;}
+ section.append(el('p','footnote',jd.completeness||'根据公开JD整理，完整原文见链接。'));
+ for(const [title,list] of [['岗位职责',jd.responsibilities],['任职要求',jd.qualifications],['加分项 / 优先条件',jd.preferred]]){
+  section.append(el('h3','',title));
+  const ul=el('ul','');for(const value of values(list).length?values(list):['未披露或待核实'])ul.append(el('li','',value));section.append(ul);
+ }
+ return section;
+}
+function makeJobDetail(j){
+ const page=el('article','detail-card');const h=el('div','toprow detail-head');
+ const n=el('div');n.append(el('h1','detail-title',j.title),el('p','detail-company',companyName(j.companyId)));h.append(n,stateBadge(j.status));page.append(h);
+ const t=el('div','badges technical-tags');techTags(j).forEach(x=>t.append(badge(x)));page.append(t);
+ const meta=[['工作地点',j.workplace?.location || cities(j.city).join('、')+'；办公门牌待核实'],['资历',j.seniority],['技术方向',j.direction]];
+ if(numericSalary(j)||j.salary==='面议')meta.push(['薪资',j.salary+(j.salaryType&&!/未(披露|明确)/.test(j.salaryType)?' · '+j.salaryType:'')]);
+ if(j.benefits && !/^(未披露|待核实|未知)$/.test(j.benefits))meta.push(['岗位福利',j.benefits]);
+ page.append(pairs(meta));
+ if(j.workplace){const p=el('p','footnote','地点核验：'+(j.workplace.precision||'待核实'));const a=link(j.workplace.sourceUrl,'查看地址证据 ↗');if(a)p.append(a);page.append(p);}
+ page.append(makeJD(j));
+ const links=el('div','detail-links');
+ appendLinks(links,[{url:j.jd?.sourceUrl||j.sourceUrl,label:j.jd?.linkLabel||'原始招聘页面 ↗'},{url:j.jd?.officialUrl,label:j.jd?.officialLabel||'官方岗位入口 ↗'}]);
+ if(!j.jd?.officialUrl&&j.jd?.sourceUrl!==j.sourceUrl)appendLinks(links,[{url:j.sourceUrl,label:'原招聘来源 ↗'}]);
+ appendLinks(links,values(j.evidence));links.append(action('查看公司详情','action',()=>navigate('companies',{query:companyName(j.companyId)},true)));page.append(links);
+ if(j.notes)page.append(el('p','footnote',j.notes));
+ const dates=['核验：'+(j.checkedAt||'待核实'),'发布：'+(j.postedAt||'未披露')];if(j.firstSeenAt)dates.push('首次收录：'+j.firstSeenAt);if(j.closedAt)dates.push('结束：'+j.closedAt);page.append(el('p','footnote',dates.join(' · ')+' · 来源：'+j.sourceType));
+ return page;
+}
+function renderDetail(){
+ const root=$('jobDetail');root.replaceChildren();
+ const job=jobs.find(x=>x.id===selectedJobId);
+ if(job)root.append(makeJobDetail(job));else root.append(el('div','empty','职位链接已不存在或数据暂未加载，请返回岗位列表。'));
 }
 function makeCompany(c){
   const item=el('article','card');
@@ -142,7 +179,7 @@ function makeCompany(c){
 }
 function render(){
   $('results').replaceChildren();
-  if(!ready || view==='method')return;
+  if(!ready || view==='method' || view==='job')return;
   const shown=filtered();
   if(view==='jobs')shown.sort((a,b)=>priority(a)-priority(b)||String(b.checkedAt||'').localeCompare(String(a.checkedAt||''))||a.title.localeCompare(b.title,'zh-CN'));
   else shown.sort((a,b)=>String(a.tier||'').localeCompare(String(b.tier||''),'zh-CN') || a.name.localeCompare(b.name,'zh-CN'));
@@ -157,57 +194,62 @@ function render(){
 // a new entry. Browser Back and the in-page Back button share popstate.
 const historyKey='graphicsjob-v1';
 let screenDepth=0, scrollTimer=null;
-const validView=v=>['jobs','companies','method'].includes(v)?v:'jobs';
+const validView=v=>['jobs','companies','method','job'].includes(v)?v:'jobs';
 const readFilters=()=>Object.fromEntries(controls.map(k=>[k,$(k).value]));
 const applyFilters=f=>controls.forEach(k=>$(k).value=typeof f?.[k]==='string'?f[k]:'');
-const stateFor=(v,f,depth,scroll)=>({key:historyKey,view:v,filters:f,depth,scroll});
-const pageState=state=>state?.key===historyKey && ['jobs','companies','method'].includes(state.view);
+const stateFor=(v,f,depth,scroll,jobId=null)=>({key:historyKey,view:v,filters:f,depth,scroll,jobId});
+const pageState=state=>state?.key===historyKey && ['jobs','companies','method','job'].includes(state.view);
 const currentScroll=()=>Math.max(0,window.scrollY||0);
+const screenHash=(v,id)=>v==='job'?'#job/'+encodeURIComponent(id||''):'#'+v;
+function hashState(){
+ const h=location.hash.slice(1);
+ if(h.startsWith('job/')){let id=null;try{id=decodeURIComponent(h.slice(4))}catch{}return stateFor('job',{},0,0,id);}
+ return stateFor(h==='job'?'jobs':validView(h),{},0,0);
+}
 function clearScrollTimer(){if(scrollTimer!==null){clearTimeout(scrollTimer);scrollTimer=null;}}
 function saveCurrent(){
-  if(!ready)return;
-  history.replaceState(stateFor(view,readFilters(),screenDepth,currentScroll()),'','#'+view);
+ if(!ready)return;
+ history.replaceState(stateFor(view,readFilters(),screenDepth,currentScroll(),selectedJobId),'',screenHash(view,selectedJobId));
 }
 function drawView(to){
-  view=validView(to);
-  document.querySelectorAll('.tabs [data-view]').forEach(b=>{if(b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-  $('backBtn').hidden=screenDepth===0;
-  $('filters').hidden=view==='method';$('results').hidden=view==='method';$('loadStatus').hidden=view==='method';$('method').hidden=view!=='method';
-  document.querySelectorAll('[data-job]').forEach(x=>x.hidden=view!=='jobs');
-  render();
+ view=validView(to);
+ document.querySelectorAll('.tabs [data-view]').forEach(b=>{if(b.dataset.view===(view==='job'?'jobs':view))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ $('backBtn').hidden=screenDepth===0&&view!=='job';
+ const listing=view==='jobs'||view==='companies';
+ $('filters').hidden=!listing;$('results').hidden=!listing;$('loadStatus').hidden=!listing;$('method').hidden=view!=='method';$('jobDetail').hidden=view!=='job';
+ document.querySelectorAll('[data-job]').forEach(x=>x.hidden=view!=='jobs');
+ if(view==='job')renderDetail();else render();
 }
 function restoreScreen(state){
-  clearScrollTimer();
-  if(!pageState(state)){
-    state=stateFor(validView(location.hash.slice(1)),{},0,0);
-    history.replaceState(state,'','#'+state.view);
-  }
-  screenDepth=Math.max(0,Number(state.depth)||0);
-  applyFilters(state.filters);
-  drawView(state.view);
-  window.scrollTo(0,Math.max(0,Number(state.scroll)||0));
+ clearScrollTimer();
+ if(!pageState(state)){state=hashState();history.replaceState(state,'',screenHash(state.view,state.jobId));}
+ screenDepth=Math.max(0,Number(state.depth)||0);
+ selectedJobId=state.view==='job'?state.jobId:null;
+ applyFilters(state.filters);drawView(state.view);window.scrollTo(0,Math.max(0,Number(state.scroll)||0));
 }
 function navigate(to,filters=null,focusContent=false){
-  if(!ready)return;
-  to=validView(to);
-  if(to===view && filters===null)return;
-  clearScrollTimer();
-  // Save before applying the destination's filters (do not lose the list state).
-  saveCurrent();
-  const nextFilters=filters===null?readFilters():filters;
-  screenDepth++;
-  const next=stateFor(to,nextFilters,screenDepth,0);
-  history.pushState(next,'','#'+to);
-  applyFilters(nextFilters);
-  drawView(to);
-  if(focusContent)$(to==='method'?'method':'filters').scrollIntoView({block:'start'});
-  else window.scrollTo(0,0);
-  saveCurrent();
+ if(!ready)return;to=validView(to);if(to==='job')return;
+ if(to===view&&filters===null)return;
+ clearScrollTimer();saveCurrent();
+ const nextFilters=filters===null?readFilters():filters;screenDepth++;selectedJobId=null;
+ const next=stateFor(to,nextFilters,screenDepth,0);history.pushState(next,'',screenHash(to,null));
+ applyFilters(nextFilters);drawView(to);
+ if(focusContent)$(to==='method'?'method':'filters').scrollIntoView({block:'start'});else window.scrollTo(0,0);saveCurrent();
+}
+function navigateJob(id){
+ if(!ready||!jobs.some(j=>j.id===id))return;
+ clearScrollTimer();saveCurrent();screenDepth++;selectedJobId=id;
+ const next=stateFor('job',readFilters(),screenDepth,0,id);
+ history.pushState(next,'',screenHash('job',id));drawView('job');$('jobDetail').scrollIntoView({block:'start'});saveCurrent();
+}
+function returnScreen(){
+ if(screenDepth>0){clearScrollTimer();saveCurrent();history.back();}
+ else if(view==='job'){selectedJobId=null;applyFilters({});drawView('jobs');window.scrollTo(0,0);saveCurrent();}
 }
 function resetFilters(){applyFilters({});render();saveCurrent();}
 controls.forEach(k=>$(k).addEventListener(k==='query'?'input':'change',()=>{render();saveCurrent();}));
 $('reset').addEventListener('click',resetFilters);
-$('backBtn').addEventListener('click',()=>{if(screenDepth>0){clearScrollTimer();saveCurrent();history.back();}});
+$('backBtn').addEventListener('click',returnScreen);
 document.querySelectorAll('.tabs [data-view]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.view)));
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 window.addEventListener('popstate',e=>{if(ready)restoreScreen(e.state);});
