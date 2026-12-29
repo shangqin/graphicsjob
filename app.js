@@ -96,7 +96,7 @@ function makeJob(j) {
   item.append(el('p','footnote','核验日期：'+(j.checkedAt||'待核实')+' · 发布日期：'+(j.postedAt||'未披露')+(j.firstSeenAt?' · 首次收录：'+j.firstSeenAt:'')+(j.closedAt?' · 下架日期：'+j.closedAt:'')));
   const links=el('div','links');
   appendLinks(links,[{url:j.sourceUrl,label:j.sourceLabel||'原招聘页面 ↗'},{url:c?.careerUrl,label:'公司招聘入口 ↗'},...values(j.evidence)]);
-  const button=el('button','action','查看公司');button.type='button';button.addEventListener('click',()=>{resetFilters(false);navigate('companies');$('query').value=companyName(j.companyId);render();$('filters').scrollIntoView({block:'start'});});
+  const button=el('button','action','查看公司');button.type='button';button.addEventListener('click',()=>navigate('companies',{query:companyName(j.companyId)},true));
   links.append(button);item.append(links);
   return item;
 }
@@ -113,7 +113,7 @@ function makeCompany(c){
   if(c.notes)item.append(el('p','footnote',c.notes));
   item.append(el('p','footnote','核验日期：'+(c.checkedAt||'待核实')));
   const links=el('div','links');appendLinks(links,[{label:'公司官网 ↗',url:c.website},{label:'招聘入口 ↗',url:c.careerUrl},...values(c.evidence)]);
-  const button=el('button','action','查该公司岗位');button.type='button';button.addEventListener('click',()=>{resetFilters(false);navigate('jobs');$('companyId').value=c.id;render();$('filters').scrollIntoView({block:'start'});});
+  const button=el('button','action','查该公司岗位');button.type='button';button.addEventListener('click',()=>navigate('jobs',{companyId:c.id},true));
   links.append(button);item.append(links);
   return item;
 }
@@ -129,20 +129,70 @@ function render(){
   shown.forEach(v=>fragment.append(view==='jobs'?makeJob(v):makeCompany(v)));
   $('results').append(fragment);
 }
-function navigate(to){
-  if(!['jobs','companies','method'].includes(to))to='jobs';
-  view=to;
-  document.querySelectorAll('.tabs button').forEach(b=>{if(b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+// A history entry represents a view with its own search/filter and scroll state.
+// Leaving a view via a card or tab first saves that exact state, then pushes
+// a new entry. Browser Back and the in-page Back button share popstate.
+const historyKey='graphicsjob-v1';
+let screenDepth=0, scrollTimer=null;
+const validView=v=>['jobs','companies','method'].includes(v)?v:'jobs';
+const readFilters=()=>Object.fromEntries(controls.map(k=>[k,$(k).value]));
+const applyFilters=f=>controls.forEach(k=>$(k).value=typeof f?.[k]==='string'?f[k]:'');
+const stateFor=(v,f,depth,scroll)=>({key:historyKey,view:v,filters:f,depth,scroll});
+const pageState=state=>state?.key===historyKey && ['jobs','companies','method'].includes(state.view);
+const currentScroll=()=>Math.max(0,window.scrollY||0);
+function clearScrollTimer(){if(scrollTimer!==null){clearTimeout(scrollTimer);scrollTimer=null;}}
+function saveCurrent(){
+  if(!ready)return;
+  history.replaceState(stateFor(view,readFilters(),screenDepth,currentScroll()),'','#'+view);
+}
+function drawView(to){
+  view=validView(to);
+  document.querySelectorAll('.tabs [data-view]').forEach(b=>{if(b.dataset.view===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  $('backBtn').hidden=screenDepth===0;
   $('filters').hidden=view==='method';$('results').hidden=view==='method';$('loadStatus').hidden=view==='method';$('method').hidden=view!=='method';
   document.querySelectorAll('[data-job]').forEach(x=>x.hidden=view!=='jobs');
-  if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);
   render();
 }
-function resetFilters(refresh=true){controls.forEach(k=>$(k).value='');if(refresh)render();}
-controls.forEach(k=>$(k).addEventListener(k==='query'?'input':'change',render));
-$('reset').addEventListener('click',()=>resetFilters());
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.view)));
-window.addEventListener('hashchange',()=>navigate(location.hash.slice(1)));
+function restoreScreen(state){
+  clearScrollTimer();
+  if(!pageState(state)){
+    state=stateFor(validView(location.hash.slice(1)),{},0,0);
+    history.replaceState(state,'','#'+state.view);
+  }
+  screenDepth=Math.max(0,Number(state.depth)||0);
+  applyFilters(state.filters);
+  drawView(state.view);
+  window.scrollTo(0,Math.max(0,Number(state.scroll)||0));
+}
+function navigate(to,filters=null,focusContent=false){
+  if(!ready)return;
+  to=validView(to);
+  if(to===view && filters===null)return;
+  clearScrollTimer();
+  // Save before applying the destination's filters (do not lose the list state).
+  saveCurrent();
+  const nextFilters=filters===null?readFilters():filters;
+  screenDepth++;
+  const next=stateFor(to,nextFilters,screenDepth,0);
+  history.pushState(next,'','#'+to);
+  applyFilters(nextFilters);
+  drawView(to);
+  if(focusContent)$(to==='method'?'method':'filters').scrollIntoView({block:'start'});
+  else window.scrollTo(0,0);
+  saveCurrent();
+}
+function resetFilters(){applyFilters({});render();saveCurrent();}
+controls.forEach(k=>$(k).addEventListener(k==='query'?'input':'change',()=>{render();saveCurrent();}));
+$('reset').addEventListener('click',resetFilters);
+$('backBtn').addEventListener('click',()=>{if(screenDepth>0){clearScrollTimer();saveCurrent();history.back();}});
+document.querySelectorAll('.tabs [data-view]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.view)));
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('popstate',e=>{if(ready)restoreScreen(e.state);});
+// Debounce scroll persistence to avoid browser history-write rate limits.
+window.addEventListener('scroll',()=>{
+  clearScrollTimer();
+  scrollTimer=setTimeout(()=>{scrollTimer=null;saveCurrent();},160);
+},{passive:true});
 (async()=>{
  try {
    const res=await Promise.all(['data/companies.json','data/jobs.json'].map(url=>fetch(url,{cache:'no-cache'})));
@@ -150,6 +200,6 @@ window.addEventListener('hashchange',()=>navigate(location.hash.slice(1)));
    [companies,jobs]=await Promise.all(res.map(r=>r.json()));
    if(!Array.isArray(companies)||!Array.isArray(jobs))throw new Error('invalid data');
    companyMap=new Map(companies.map(x=>[x.id,x]));
-   options();stats();ready=true;navigate(location.hash.slice(1));
+   options();stats();ready=true;restoreScreen(history.state);
  }catch(e){console.error('Data load failed',e);$('loadStatus').textContent='数据加载失败。请联网刷新后重试。';$('results').replaceChildren(el('div','empty','数据暂时无法读取，不能据此判断是否没有招聘岗位。'));}
 })();

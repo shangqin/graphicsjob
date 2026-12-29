@@ -13,7 +13,7 @@ class Element {
   scrollIntoView(){}
 }
 class Option extends Element{constructor(s,v){super('option');this.textContent=s;this.value=v;}}
-const ids='query city category tier companyId direction seniority status sourceType salary results filterbox filters jobTab companyTab methodTab updated companyCount activeCount shCount njCount reset method loadStatus'.split(' ');
+const ids='query city category tier companyId direction seniority status sourceType salary results filterbox filters jobTab companyTab methodTab backBtn updated companyCount activeCount shCount njCount reset method loadStatus'.split(' ');
 const dom=Object.fromEntries(ids.map(k=>[k,new Element()]));
 const tabs=['jobs','companies','method'].map(v=>{const e=new Element('button');e.dataset.view=v;return e;});
 const companies=[{id:'a',name:'测试甲',category:'硬件',city:['上海','南京'],tier:'T1',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]},{id:'b',name:'测试乙',category:'游戏',city:['上海'],tier:'T2',tierReason:'测试',checkedAt:'2026-12-29',evidence:[]}];
@@ -22,19 +22,39 @@ const jobs=[
 {id:'j2',companyId:'b',title:'渲染引擎',city:'上海',direction:'游戏引擎',seniority:'高级',salary:'未披露',status:'待核实',sourceType:'第三方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'},
 {id:'j3',companyId:'a',title:'GPU性能优化',city:'南京',direction:'优化',seniority:'专家',salary:'未披露',status:'已下架',sourceType:'官方',sourceUrl:'https://example.com',checkedAt:'2026-12-29'}
 ];
-const context=vm.createContext({document:{getElementById:k=>dom[k],querySelectorAll:s=>s==='.tabs button'?tabs:[],createElement:k=>new Element(k),createDocumentFragment:()=>new Element('fragment')},location:{hash:''},history:{replaceState:()=>{}},window:{addEventListener:()=>{}},console,URL,Option,fetch:async u=>({ok:true,json:async()=>u.includes('companies')?companies:jobs})});
+const loc={hash:''};const events={};
+const win={scrollY:0,addEventListener:(name,fn)=>events[name]=fn,scrollTo:(_x,y)=>{win.scrollY=y;}};
+Element.prototype.scrollIntoView=function(){win.scrollY=350;};
+const stack=[{state:null,hash:''}];let cursor=0;
+const hist={scrollRestoration:'auto',get state(){return stack[cursor].state;},
+  replaceState(state,_title,hash){loc.hash=hash;stack[cursor]={state:structuredClone(state),hash};},
+  pushState(state,_title,hash){loc.hash=hash;stack.splice(cursor+1);stack.push({state:structuredClone(state),hash});cursor++;},
+  back(){if(cursor>0){cursor--;loc.hash=stack[cursor].hash;events.popstate?.({state:stack[cursor].state});}},
+  forward(){if(cursor+1<stack.length){cursor++;loc.hash=stack[cursor].hash;events.popstate?.({state:stack[cursor].state});}}
+};
+const context=vm.createContext({document:{getElementById:k=>dom[k],querySelectorAll:s=>s==='.tabs [data-view]'?tabs:[],createElement:k=>new Element(k),createDocumentFragment:()=>new Element('fragment')},location:loc,history:hist,window:win,console,URL,Option,setTimeout,clearTimeout,fetch:async u=>({ok:true,json:async()=>u.includes('companies')?companies:jobs})});
 const result=vm.runInContext(readFileSync(new URL('../app.js',import.meta.url),'utf8'),context);await result;
 const count=()=>dom.results.children.filter(x=>x.className==='card').length;
-assert.equal(count(),3);assert.equal(dom.companyCount.textContent,'2');assert.equal(dom.activeCount.textContent,'1');assert.equal(dom.shCount.textContent,'1');assert.equal(dom.njCount.textContent,'1');
+assert.equal(dom.backBtn.hidden,true);assert.equal(hist.scrollRestoration,'manual');assert.equal(count(),3);assert.equal(dom.companyCount.textContent,'2');assert.equal(dom.activeCount.textContent,'1');assert.equal(dom.shCount.textContent,'1');assert.equal(dom.njCount.textContent,'1');
 dom.city.value='南京';dom.city.events.change();assert.equal(count(),2);
 dom.status.value='在招';dom.status.events.change();assert.equal(count(),1);
 dom.salary.value='unknown';dom.salary.events.change();assert.equal(count(),0);
 dom.reset.events.click();assert.equal(count(),3);
 dom.query.value='第三方';dom.query.events.input();assert.equal(count(),1);
-const jobButton=dom.results.children[0].children.flatMap(x=>x.children).find(x=>x.tagName==='button'&&x.textContent==='查看公司');
-jobButton.events.click();assert.equal(count(),1);
-const coButton=dom.results.children[0].children.flatMap(x=>x.children).find(x=>x.tagName==='button'&&x.textContent==='查该公司岗位');
-coButton.events.click();assert.equal(count(),1);assert.equal(dom.companyId.value,'b');
+const makeButton=name=>dom.results.children[0].children.flatMap(x=>x.children).find(x=>x.tagName==='button'&&x.textContent===name);
+win.scrollY=580;
+makeButton('查看公司').events.click();assert.equal(count(),1);assert.equal(dom.backBtn.hidden,false);assert.equal(loc.hash,'#companies');
+win.scrollY=420;
+makeButton('查该公司岗位').events.click();assert.equal(count(),1);assert.equal(dom.companyId.value,'b');assert.equal(loc.hash,'#jobs');
+dom.backBtn.events.click();assert.equal(loc.hash,'#companies');assert.equal(dom.query.value,'测试乙');assert.equal(count(),1);assert.equal(win.scrollY,420);
+hist.back();assert.equal(loc.hash,'#jobs');assert.equal(count(),1);assert.equal(dom.query.value,'第三方');assert.equal(win.scrollY,580);assert.equal(dom.backBtn.hidden,true);
+hist.forward();assert.equal(loc.hash,'#companies');assert.equal(dom.query.value,'测试乙');assert.equal(win.scrollY,420);
+hist.forward();assert.equal(loc.hash,'#jobs');assert.equal(dom.companyId.value,'b');assert.equal(count(),1);
 dom.reset.events.click();assert.equal(count(),3);
+// Company directory -> Job list -> Back restores exact filters including scroll.
+tabs[1].events.click();dom.query.value='测试';dom.query.events.input();dom.city.value='南京';dom.city.events.change();dom.category.value='硬件';dom.category.events.change();assert.equal(count(),1);
+win.scrollY=760;makeButton('查该公司岗位').events.click();assert.equal(count(),2);assert.equal(dom.companyId.value,'a');
+dom.backBtn.events.click();assert.equal(loc.hash,'#companies');assert.equal(count(),1);assert.equal(dom.query.value,'测试');assert.equal(dom.city.value,'南京');assert.equal(dom.category.value,'硬件');assert.equal(win.scrollY,760);
 tabs[2].events.click();assert.equal(dom.method.hidden,false);assert.equal(dom.results.hidden,true);
-console.log('Rendering/filters passed: counts, cities, status, salary, reset, search, company drill-down, method tab.');
+hist.back();assert.equal(dom.method.hidden,true);assert.equal(dom.results.hidden,false);assert.equal(dom.city.value,'南京');
+console.log('Rendering/history passed: counts, city/status/salary filters, reset, search, both card drill-down paths, explicit back, native back/forward, exact filters & scroll restoration, method tab.');
