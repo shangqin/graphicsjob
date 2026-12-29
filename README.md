@@ -1,2 +1,14 @@
-# graphicsjob
-上海与南京图形技术社会招聘公开信息索引
+# GraphicsJob · 图形职业地图
+
+上海、南京图形与 GPU 相关社会招聘的公开信息索引。静态网站可通过 GitHub Pages 访问，无后端、无用户数据。数据库只收录公开职业信息，不包含私人申请状态、简历或联系方式。
+
+## 数据
+
+- `data/companies.json` 是公司名录，数组元素字段：
+  - 必填：`id`（稳定唯一）、`name`、`category`、`city`（上海/南京字符串数组）、`tier`、`tierReason`、`checkedAt`（ISO 日期）、`evidence`（[{label,url,date?}]）
+  - 可选：`englishName, website, careerUrl, salary, overtime, benefits, difficulty, status, notes`。状态描述为已核实/待核实/暂无符合岗位等明确文字。未知公司待遇不推断。
+- `data/jobs.json` 是岗位数组：
+  - 必填：`id, companyId, title, city, direction, seniority, salary, status, sourceType, sourceUrl, checkedAt`。city 为上海或南京（可以数组），`status` 为在招/待核实/已下架；`sourceType` 为官方/第三方；`salary` 为原始薪资描述或未披露。
+  - 可选：`salaryType, requirements, benefits, sourceLabel, postedAt, notes, evidence`。不要无依据估算年包或招募状态。
+- 更新规则：岗位以官方链接或明确第三方发布链接为证据，保留稳定 ID 和首次出现历史。短时无法访问不等于下架，只有明确证据才能标记已下架。重复招聘页面按公司职位 ID、城市去重。未经核实的入口仅进公司名录或标为待核实岗位，不计在招。
+- 本地查看：运行 `python3 -m http.server 8000` 后访问 http://localhost:8000/；校验数据运行 `node scripts/validate.mjs`。

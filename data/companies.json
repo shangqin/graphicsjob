@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "lisu",
+    "name": "砺算科技",
+    "category": "芯片/GPU",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "国产全功能GPU，图形驱动、架构、工具和虚拟化研发",
+    "careerUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "status": "官网明确在招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.lisuantech.com/join/social-recruitment",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "arm",
+    "name": "Arm",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球处理器与Mali GPU IP生态，上海有图形技术岗位",
+    "careerUrl": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+    "status": "官网明确在招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "未披露团队加班时长",
+    "benefits": "培训及发展支持；混合办公由团队确定（官网JD）",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "nvidia",
+    "name": "英伟达 NVIDIA",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球GPU及图形开发工具生态，有上海Nsight岗位线索",
+    "careerUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球GPU/CPU供应商，上海GPU计算优化岗位线索",
+    "careerUrl": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "qualcomm",
+    "name": "高通 Qualcomm",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "骁龙及Adreno GPU，移动图形驱动岗位线索",
+    "careerUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "mthreads",
+    "name": "摩尔线程",
+    "category": "芯片/GPU",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "国产全功能GPU，图形驱动与软件栈；具体社招城市待逐条核验",
+    "careerUrl": "https://www.mthreads.com/jobs",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.mthreads.com/jobs",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "metax",
+    "name": "沐曦股份",
+    "category": "芯片/GPU",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "国产GPU、驱动和软件栈；南京图形驱动社招线索",
+    "careerUrl": "https://app.mokahr.com/social-recruitment/metax-tech/58147",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://app.mokahr.com/social-recruitment/metax-tech/58147",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "unisoc",
+    "name": "紫光展锐",
+    "category": "芯片/GPU",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "SoC及移动图形软件；南京Graphics岗位线索",
+    "careerUrl": "https://www.unisoc.com/cn/about/join-us",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.unisoc.com/cn/about/join-us",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "biren",
+    "name": "壁仞科技",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "国产计算GPU，编译器、驱动和性能方向候选",
+    "careerUrl": "https://app.mokahr.com/social-recruitment/biren/44726",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://app.mokahr.com/social-recruitment/biren/44726",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "iluvatar",
+    "name": "天数智芯",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "通用计算GPU，驱动及优化方向候选",
+    "careerUrl": "https://app.mokahr.com/social-recruitment/iluvatar/98705?locale=zh-CN",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://app.mokahr.com/social-recruitment/iluvatar/98705?locale=zh-CN",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "innosilicon",
+    "name": "芯动科技",
+    "category": "芯片/GPU",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "GPU及半导体IP，目标城市岗位需核验",
+    "careerUrl": "https://innosilicon.zhiye.com/jobs",
+    "status": "待核实城市/社招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://innosilicon.zhiye.com/jobs",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "verisilicon",
+    "name": "芯原股份",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "GPU与视觉IP；图形架构岗位线索",
+    "careerUrl": "https://wlbhire.com/jobs/39718-engineer-of-gpu-vision-architecture",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://wlbhire.com/jobs/39718-engineer-of-gpu-vision-architecture",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "img",
+    "name": "Imagination Technologies",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "GPU IP和图形应用支持，上海具体岗位待核实",
+    "careerUrl": "https://www.imaginationtech.com/careers/vacancies/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.imaginationtech.com/careers/vacancies/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "huawei",
+    "name": "华为（含海思相关业务）",
+    "category": "互联网/终端",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T1",
+    "tierReason": "端侧图形、芯片软件和系统优化候选，具体岗位城市待核验",
+    "careerUrl": "https://career.huawei.com/cn/social-recruitment-job-list",
+    "status": "待核实城市/社招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://career.huawei.com/cn/social-recruitment-job-list",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "xiaomi",
+    "name": "小米",
+    "category": "互联网/终端",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T1",
+    "tierReason": "手机、电视、座舱图形系统；南京Android图形岗位线索",
+    "careerUrl": "https://hr.xiaomi.com/website/opportunities.html",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://hr.xiaomi.com/website/opportunities.html",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "xhs",
+    "name": "小红书",
+    "category": "互联网/终端",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "内容创作与客户端渲染结合AI",
+    "careerUrl": "https://job.xiaohongshu.com/social/position/14458",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "JD提及可追加AI工具和模型额度",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://job.xiaohongshu.com/social/position/14458",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "byte",
+    "name": "字节跳动",
+    "category": "互联网/终端",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "移动OS图形、GPU性能及内容创作方向",
+    "careerUrl": "https://agreennest.com/dachang/job/f30adb8e/",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://agreennest.com/dachang/job/f30adb8e/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "alibaba",
+    "name": "阿里巴巴",
+    "category": "互联网/终端",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "千问终端渲染、XR与图形系统方向",
+    "careerUrl": "https://jobs.alibaba.com/",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "官网介绍学习资源、年终奖励及交通/餐补等，实际以offer为准",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://jobs.alibaba.com/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "tencent",
+    "name": "腾讯",
+    "category": "游戏/互联网",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "IEG多工作室及图形、云游戏技术生态",
+    "careerUrl": "https://careers.tencent.com/zh-cn/search.html?pcid=40002",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://careers.tencent.com/zh-cn/search.html?pcid=40002",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "mihoyo",
+    "name": "米哈游",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "大型自研游戏、卡通渲染和云游戏技术",
+    "careerUrl": "https://jobs.mihoyo.com/?channelToken=xz67784330-aa0e4cd49f67-49d1b2364b0e",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://jobs.mihoyo.com/?channelToken=xz67784330-aa0e4cd49f67-49d1b2364b0e",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "lilith",
+    "name": "莉莉丝",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球游戏研发发行，多款自研游戏",
+    "careerUrl": "https://jobs.lilith.com/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "官网介绍员工心理支持及社团",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://jobs.lilith.com/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "paper",
+    "name": "叠纸游戏",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "大型3D游戏开发及UE项目，技术岗位继续查找",
+    "careerUrl": "https://career.papegames.com/social/position",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://career.papegames.com/social/position",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "hyper",
+    "name": "鹰角网络",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "游戏自研，移动端图形及UE引擎岗位线索",
+    "careerUrl": "https://career.hypergryph.com/",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://career.hypergryph.com/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "netease",
+    "name": "网易游戏",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "大型游戏研发及引擎方向；部分镜像显示历史下架",
+    "careerUrl": "https://jobs.ultraai.site/jobs/netease/80415",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://jobs.ultraai.site/jobs/netease/80415",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "riot",
+    "name": "拳头游戏 Riot Games",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球游戏公司上海工作室，图形程序岗位待核实",
+    "careerUrl": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.riotgames.com/en/work-with-us/offices/shanghai",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "ubisoft",
+    "name": "育碧 Ubisoft",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球游戏研发上海工作室，技术岗位待核实",
+    "careerUrl": "https://www.ubisoft.com/en-us/company/careers/locations/shanghai",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.ubisoft.com/en-us/company/careers/locations/shanghai",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "unity",
+    "name": "Unity 中国（团结引擎）",
+    "category": "引擎/工业软件",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "商业实时3D引擎生态，本地岗位待核实",
+    "careerUrl": "https://recruiting.unity.cn/index/position/list",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://recruiting.unity.cn/index/position/list",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "yotta",
+    "name": "友塔游戏",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "游戏研发与发行，需验证技术社招",
+    "careerUrl": "https://www.yottagames.com.cn/zh/social-detail?jobTypes=%5B4%5D",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.yottagames.com.cn/zh/social-detail?jobTypes=%5B4%5D",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "giant",
+    "name": "巨人网络",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "大型游戏研发发行，技术美术线索，图形程序待核实",
+    "careerUrl": "https://www.ztgame.cn/",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.ztgame.cn/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "d5",
+    "name": "D5 渲染器（南京维伍）",
+    "category": "引擎/工业软件",
+    "city": [
+      "南京"
+    ],
+    "tier": "T2",
+    "tierReason": "实时光追渲染与空间设计AI产品，南京研发方向高度相关",
+    "careerUrl": "https://www.d5render.cn/join-us/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "官网称弹性无打卡；实际工时未披露",
+    "benefits": "官网列出补充医疗、年终奖、带薪假、课程报销等",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.d5render.cn/join-us/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "puxu",
+    "name": "普旭科技",
+    "category": "引擎/工业软件",
+    "city": [
+      "南京"
+    ],
+    "tier": "T3",
+    "tierReason": "三维可视化与仿真软件开发，具体OpenGL渲染岗位",
+    "careerUrl": "https://www.puxutek.com/recruit/research/2842.html",
+    "status": "官网明确在招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.puxutek.com/recruit/research/2842.html",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "microfeel",
+    "name": "Microfeel",
+    "category": "创业/3D",
+    "city": [
+      "南京"
+    ],
+    "tier": "T3",
+    "tierReason": "UE、三维重建与WebGL方向候选，社招开放状态待核实",
+    "careerUrl": "https://www.3dmicrofeel.com/open_position/",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.3dmicrofeel.com/open_position/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "sensetime",
+    "name": "商汤科技",
+    "category": "AI/3D",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "AI计算机视觉与图形学，三维相关算法岗位线索",
+    "careerUrl": "https://cn.linkedin.com/jobs/view/%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88-at-sensetime-%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80-4493858706",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://cn.linkedin.com/jobs/view/%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88-at-sensetime-%E5%95%86%E6%B1%A4%E7%A7%91%E6%8A%80-4493858706",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "nio",
+    "name": "蔚来",
+    "category": "汽车/座舱",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "智能座舱与3D交互方向候选，图形工程社招待核实",
+    "careerUrl": "https://nio.jobs.feishu.cn/index/position/7719090863075707199/detail",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://nio.jobs.feishu.cn/index/position/7719090863075707199/detail",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "51world",
+    "name": "51WORLD",
+    "category": "引擎/工业软件",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "数字孪生与实时3D可视化，目标城市岗位待核验",
+    "careerUrl": "https://51world.zhiye.com/social/jobs",
+    "status": "待核实城市/社招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://51world.zhiye.com/social/jobs",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "zwsoft",
+    "name": "中望软件",
+    "category": "引擎/工业软件",
+    "city": [
+      "南京",
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "国产CAD/CAE/三维几何软件，目标城市岗位待核验",
+    "careerUrl": "https://www.zwsoft.cn/job",
+    "status": "待核实城市/社招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.zwsoft.cn/job",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。"
+  },
+  {
+    "id": "bilibili",
+    "name": "哔哩哔哩",
+    "category": "互联网/终端",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "视频、游戏、图形创作工具方向；社招具体岗位待复核",
+    "careerUrl": "https://bilibili.github.io/join-us/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://bilibili.github.io/join-us/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "xd",
+    "name": "心动",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "自研游戏与TapTap平台，研发招聘入口已定位",
+    "careerUrl": "https://api.xd.com/hr/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://api.xd.com/hr/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "yoozoo",
+    "name": "游族网络",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "游戏研发与发行，Cocos社区有开发线索；图形资深职位待核实",
+    "careerUrl": "https://www.yoozoo.com/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.yoozoo.com/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "shengqu",
+    "name": "盛趣游戏",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "成熟游戏研发发行，当前搜索命中校招而非资深社招",
+    "careerUrl": "https://www.shengqugames.com/m/cn/index.html",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.shengqugames.com/m/cn/index.html",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "manjuu",
+    "name": "蛮啾网络",
+    "category": "游戏",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "自研游戏，官方招聘入口已定位",
+    "careerUrl": "https://career.manjuu.com/",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://career.manjuu.com/",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "moye",
+    "name": "莫邪游戏",
+    "category": "游戏",
+    "city": [
+      "南京"
+    ],
+    "tier": "T3",
+    "tierReason": "本地游戏工作室候选；资深图形岗位及所在城市待核验",
+    "careerUrl": "https://www.moyegame.com/client/posts",
+    "status": "待核实城市/社招",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.moyegame.com/client/posts",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "dsee",
+    "name": "南京达斯琪 DSee.Lab",
+    "category": "创业/3D",
+    "city": [
+      "南京"
+    ],
+    "tier": "T3",
+    "tierReason": "三维显示产品，图形与视觉软件方向候选",
+    "careerUrl": "https://www.dseelab.com/join-us",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.dseelab.com/join-us",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "enflame",
+    "name": "燧原科技",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T2",
+    "tierReason": "AI芯片与性能工程，岗位线索偏计算非渲染",
+    "careerUrl": "https://cn.linkedin.com/jobs/view/ai%E8%8A%AF%E7%89%87%E5%BB%BA%E6%A8%A1%E4%B8%8E%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88-at-enflame-4478962187",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://cn.linkedin.com/jobs/view/ai%E8%8A%AF%E7%89%87%E5%BB%BA%E6%A8%A1%E4%B8%8E%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88-at-enflame-4478962187",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "intel",
+    "name": "英特尔 Intel",
+    "category": "芯片/GPU",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球CPU/GPU产品及驱动；上海资深图形历史线索待核验",
+    "careerUrl": "https://www.shanghaircw.cn/job1097864609.shtml",
+    "status": "发现线索待复核",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://www.shanghaircw.cn/job1097864609.shtml",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  },
+  {
+    "id": "jixian",
+    "name": "南京击弦网络",
+    "category": "游戏",
+    "city": [
+      "南京"
+    ],
+    "tier": "T3",
+    "tierReason": "南京游戏研发候选；企业公开招聘页已发现，图形岗位未核实",
+    "careerUrl": "https://m.zhipin.com/companys/cb6ff45557dd67561H1_2Nu8GVU~.html",
+    "status": "暂未核实匹配岗位",
+    "salary": "未披露统一薪资；请查看具体岗位",
+    "overtime": "缺乏团队级可靠公开证据",
+    "benefits": "待核实",
+    "difficulty": "无录取率；以各JD经验与技能门槛为准",
+    "evidence": [
+      {
+        "label": "公开招聘/企业资料（首轮检索）",
+        "url": "https://m.zhipin.com/companys/cb6ff45557dd67561H1_2Nu8GVU~.html",
+        "date": "2026-12-29"
+      }
+    ],
+    "checkedAt": "2026-12-29",
+    "notes": "梯队为编辑按技术/产品地位和规模划分；非官方排名，城市/岗位待核实状态独立。"
+  }
+]
