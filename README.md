@@ -20,3 +20,7 @@
 
 - `data/companies.json` 中 `profile` 为公司介绍：`basic, founders, products, history, business, competition, outlook, compensation, recommendation`（字符串或字符串数组）；`sources` 为 `[{label,url,date?}]`；`updatedAt` 为复核日期；`evidenceNote` 说明证据限制。公司发展、技术方向及是否值得去须明确属于分析判断；薪资应标明具体职位、时效、单位、税前与否（如披露），无证据不估算。
 - 公司详情直接链接 `#company/<companyId>`，独立岗位链接 `#job/<jobId>`。新公司同步补齐九栏；公开信息不足的字段保留待核验，不虚构。保留筛选和返回位置，不将历史职位薪资当当前公司薪资。
+
+### 公开来源链接安全
+
+招聘网站若使用带 App ID、AppSecret、access token 或 API Key 的跳转 URL，请保存官方招聘入口，而非带应用标识、签名或凭证的完整参数链接。公开数据提交前运行 `node scripts/validate.mjs`；校验失败时移除敏感参数并保留可核验的官方入口，不要关闭密钥扫描。

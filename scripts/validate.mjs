@@ -1,6 +1,19 @@
-import {readFileSync} from 'node:fs';
+import {readFileSync,readdirSync} from 'node:fs';
 import assert from 'node:assert/strict';
 const load=file=>JSON.parse(readFileSync(new URL('../data/'+file+'.json',import.meta.url),'utf8'));
+// Do not publish app identifiers or credentials copied from recruiting portal URLs.
+// Link to the employer's public landing page instead.
+const checkPublishedData=dir=>{
+ for(const entry of readdirSync(dir,{withFileTypes:true})){
+  const path=new URL(entry.name+(entry.isDirectory()?'/':''),dir);
+  if(entry.isDirectory()){checkPublishedData(path);continue;}
+  if(!entry.name.endsWith('.json'))continue;
+  const body=readFileSync(path,'utf8');
+  assert(!/\bwx[0-9a-f]{16}\b/i.test(body),entry.name+' contains a WeChat-style app identifier; use an official public landing page');
+  assert(!/[?&](?:app[_-]?secret|client[_-]?secret|access[_-]?token|api[_-]?key|secret[_-]?key)=[^&"'\s]+/i.test(body),entry.name+' contains a credential-like URL parameter');
+ }
+};
+checkPublishedData(new URL('../data/',import.meta.url));
 const c=load('companies'),j=load('jobs');
 const cv=v=>(Array.isArray(v)?v:[v]).flatMap(x=>String(x).split(/[、,，/／;；]/).map(s=>s.trim()).filter(Boolean));
 const url=v=>{try{return ['https:','http:'].includes(new URL(v).protocol);}catch{return false;}};
