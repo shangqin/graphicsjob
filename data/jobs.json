@@ -850,11 +850,11 @@
     "sourceType": "第三方",
     "sourceUrl": "https://www.ruyuejian.com/job/f3985ea3-e9d1-4d85-b69b-9c12943a0c31",
     "sourceLabel": "公开招聘平台或索引",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "firstSeenAt": "2026-12-29",
     "salary": "面议",
     "salaryType": "未明确",
-    "notes": "平台12/12更新，官方跳转仅通用招聘入口未读通",
+    "notes": "平台12/12更新，官方跳转仅通用招聘入口未读通；12月30日沐曦官网两城筛选44个列表未发现此社招职名，同名校招不能作为证据；保留待核实。",
     "jd": {
       "responsibilities": [
         "为下一代GPU研发系统软件",
@@ -2102,43 +2102,51 @@
   {
     "id": "metax-compiler-expert",
     "companyId": "metax",
-    "title": "GPU编译器开发专家",
+    "title": "GPU编译器开发专家-上海",
     "city": "上海",
     "direction": "GPU性能优化",
-    "seniority": "专家",
-    "requirements": "GPU异构工具链、编译器后端优化、软硬协同；非纯图形",
-    "status": "待核实",
-    "sourceType": "第三方",
-    "sourceUrl": "https://agreennest.com/dachang/job/0de48455/",
-    "sourceLabel": "公开招聘平台/索引",
-    "checkedAt": "2026-12-29",
+    "seniority": "5–10年",
+    "requirements": "LLVM/Clang、C/C++、GPU工具链、IPA/LTO/PGO、循环优化",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/99895be5-dc74-4a24-9765-43b9d1ef6ef7",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：99895be5-dc74-4a24-9765-43b9d1ef6ef7）",
+    "checkedAt": "2026-12-30",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像12月收录；官网具体岗位状态待核实",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海（官网职位名明确，列表工作地字段空白）。不是纯3D渲染，城市以官方职位名为依据。",
     "jd": {
       "responsibilities": [
-        "GPU编译器和工具链研发",
-        "参与下一代芯片与编译器的软硬件协同设计",
-        "实施后端性能优化"
+        "研发编译器、优化性能、构建评测",
+        "设计开发工具链，参与下一代芯片的软硬件协同设计"
       ],
       "qualifications": [
-        "完整必备条件待官网核验",
-        "公开镜像指向异构计算编译器开发能力"
+        "C/C++与Python/Shell；责任心、沟通与分析解决问题能力"
       ],
       "preferred": [
-        "GPU工具链、IPA/LTO/PGO、循环优化等后端经验"
+        "LLVM/Clang、异构GPU工具链、CUDA/OpenCL/OpenMP，后端IPA/LTO/PGO及循环优化"
       ],
-      "completeness": "部分原文可见，待进一步复核",
-      "sourceUrl": "https://agreennest.com/dachang/job/0de48455/",
-      "linkLabel": "第三方职位原文/线索",
-      "checkedAt": "2026-12-29"
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/99895be5-dc74-4a24-9765-43b9d1ef6ef7",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/99895be5-dc74-4a24-9765-43b9d1ef6ef7",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
     },
     "workplace": {
-      "location": "上海；招聘信息未明确办公楼或门牌",
-      "precision": "仅核实城市（更详细地址未披露或未核实）",
-      "sourceUrl": "https://agreennest.com/dachang/job/0de48455/"
-    }
+      "location": "上海；门牌未披露（官方岗位城市：上海（官网职位名明确，列表工作地字段空白））",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/99895be5-dc74-4a24-9765-43b9d1ef6ef7"
+    },
+    "postedAt": "2026-12-12",
+    "evidence": [
+      {
+        "label": "历史第三方线索",
+        "url": "https://agreennest.com/dachang/job/0de48455/",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "id": "mthreads-nj-graphics",
@@ -3358,6 +3366,685 @@
       "location": "上海、南京；招聘官网未披露办公楼或门牌（全部可选城市：南京、北京、上海）",
       "precision": "官网确认城市；具体办公地址未披露",
       "sourceUrl": "https://jobs.bytedance.com/experienced/position/7707117037692242229/detail"
+    }
+  },
+  {
+    "id": "metax-2cce969d-9113-4ade-998a-83e7d483baad",
+    "companyId": "metax",
+    "title": "Windows视频驱动开发专家-杭州/上海",
+    "city": "上海",
+    "direction": "GPU驱动开发",
+    "seniority": "专家（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/2cce969d-9113-4ade-998a-83e7d483baad",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：2cce969d-9113-4ade-998a-83e7d483baad）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "C/C++、Windows驱动、DXVA、Media Foundation、H.264/H.265/AV1",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：杭州、上海。偏视频驱动，不是3D渲染管线。",
+    "jd": {
+      "responsibilities": [
+        "研发Windows视频驱动；协助GPU编解码开发、验证、测试与调优",
+        "适配和调试视频编解码应用"
+      ],
+      "qualifications": [
+        "计算机/电子相关本科以上，C/C++调试能力；熟悉DXVA、MF及主流编解码标准、PC与OS体系结构",
+        "自驱、协作能力"
+      ],
+      "preferred": [
+        "DXVA/Windows驱动、FFmpeg、x86/ARM汇编经验"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/2cce969d-9113-4ade-998a-83e7d483baad",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/2cce969d-9113-4ade-998a-83e7d483baad",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：杭州、上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/2cce969d-9113-4ade-998a-83e7d483baad"
+    }
+  },
+  {
+    "id": "metax-e93d6b1f-0cec-4e1d-bd9e-fa466b169098",
+    "companyId": "metax",
+    "title": "GPU多媒体视频驱动开发专家-杭州/上海",
+    "city": "上海",
+    "direction": "GPU驱动开发",
+    "seniority": "专家（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/e93d6b1f-0cec-4e1d-bd9e-fa466b169098",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：e93d6b1f-0cec-4e1d-bd9e-fa466b169098）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "GPU固件/内核/用户态、Vulkan/OpenGL、Windows、C/C++、FFmpeg",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：杭州、上海。技术方向最接近GPU多媒体图形软件栈，需核实3D图形驱动工作占比。",
+    "jd": {
+      "responsibilities": [
+        "开发GPU视频编解码驱动，涉及内核、固件与用户态软件栈",
+        "开发图形与视频相关能力，适配FFmpeg/GStreamer/OpenCV",
+        "支持图像处理、AI推理和多媒体客户集成"
+      ],
+      "qualifications": [
+        "计算机/电子相关本科以上；C/C++编程和调试能力",
+        "自驱与团队协作"
+      ],
+      "preferred": [
+        "GPU用户态、Linux内核或Windows驱动开发经验"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/e93d6b1f-0cec-4e1d-bd9e-fa466b169098",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/e93d6b1f-0cec-4e1d-bd9e-fa466b169098",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：杭州、上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/e93d6b1f-0cec-4e1d-bd9e-fa466b169098"
+    }
+  },
+  {
+    "id": "metax-f24a0f4e-6f3b-4858-ba85-6cc519c61180",
+    "companyId": "metax",
+    "title": "GPU用户驱动开发专家（通信库）-上海",
+    "city": "上海",
+    "direction": "GPU驱动开发",
+    "seniority": "专家（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f24a0f4e-6f3b-4858-ba85-6cc519c61180",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：f24a0f4e-6f3b-4858-ba85-6cc519c61180）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "C/C++、Linux、异构计算、CUDA/OpenCL、RDMA、多机多卡",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海。通用计算通信驱动，非图形API驱动。",
+    "jd": {
+      "responsibilities": [
+        "研发通信库驱动及用户态并行计算驱动",
+        "解决集群环境下大规模GPGPU使用问题；建立面向国产软硬件的通信库方案"
+      ],
+      "qualifications": [
+        "相关本科以上；C/C++编程调试，Linux操作系统基本原理；学习与协作能力"
+      ],
+      "preferred": [
+        "CUDA/OpenCL、通信库、多机多卡、RDMA、x86/ARM汇编、Linux内核设备驱动"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f24a0f4e-6f3b-4858-ba85-6cc519c61180",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f24a0f4e-6f3b-4858-ba85-6cc519c61180",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f24a0f4e-6f3b-4858-ba85-6cc519c61180"
+    }
+  },
+  {
+    "id": "metax-d7bea8be-98b0-4193-9d22-bc532034d84f",
+    "companyId": "metax",
+    "title": "GPU固件研发专家-成都/南京",
+    "city": "南京",
+    "direction": "GPU驱动开发",
+    "seniority": "专家（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/d7bea8be-98b0-4193-9d22-bc532034d84f",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：d7bea8be-98b0-4193-9d22-bc532034d84f）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "GPU固件、BIOS/VBIOS、C/汇编、调度、功耗",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：成都、南京。底层GPU固件而非应用渲染。",
+    "jd": {
+      "responsibilities": [
+        "研发GPGPU BIOS及子系统固件，涵盖调度、功耗管理和安全策略",
+        "推动芯片验证、测试与调优"
+      ],
+      "qualifications": [
+        "计算机/电子相关本科以上，C/汇编编程和调试、自驱协作"
+      ],
+      "preferred": [
+        "PCIe/ACPI/SATA、GPU架构、BIOS/UEFI/VBIOS、FreeRTOS/uCOS、Cortex-M/RISC-V"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/d7bea8be-98b0-4193-9d22-bc532034d84f",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/d7bea8be-98b0-4193-9d22-bc532034d84f",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "南京；门牌未披露（官方岗位城市：成都、南京）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/d7bea8be-98b0-4193-9d22-bc532034d84f"
+    }
+  },
+  {
+    "id": "metax-402e7dd8-3969-4d99-b355-1943ff6d0e3d",
+    "companyId": "metax",
+    "title": "AI算子库性能优化专家（大模型推理MOE layer）-上海/杭州/南京",
+    "city": "上海、南京",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "3年以上C++（专家）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/402e7dd8-3969-4d99-b355-1943ff6d0e3d",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：402e7dd8-3969-4d99-b355-1943ff6d0e3d）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "MoE/GEMM、多精度算子、C++、CUDA/ROCm/OpenCL、vLLM/SGLang",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海、杭州、南京。AI推理方向，非传统图形。",
+    "jd": {
+      "responsibilities": [
+        "优化沐曦GPU上的MoE相关数学库及多种精度算子",
+        "支持主流大模型推理的MoE性能及SGLang/vLLM/DeepGemm调用"
+      ],
+      "qualifications": [
+        "至少3年C++，了解vLLM/SGLang/DeepGemm"
+      ],
+      "preferred": [
+        "CUDA/ROCm/OpenCL/CUTLASS；AI算子开发及优化"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/402e7dd8-3969-4d99-b355-1943ff6d0e3d",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/402e7dd8-3969-4d99-b355-1943ff6d0e3d",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海、南京；门牌未披露（官方岗位城市：上海、杭州、南京）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/402e7dd8-3969-4d99-b355-1943ff6d0e3d"
+    }
+  },
+  {
+    "id": "metax-f813e45f-4b46-45d7-8084-09e89483154d",
+    "companyId": "metax",
+    "title": "GPU架构建模工程师-上海/长沙/成都",
+    "city": "上海",
+    "direction": "GPU架构/图形算法",
+    "seniority": "经验型（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f813e45f-4b46-45d7-8084-09e89483154d",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：f813e45f-4b46-45d7-8084-09e89483154d）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-05",
+    "requirements": "GPU管线、C/C++建模、模拟器、性能分析、Python/Perl",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海、长沙、成都。面向GPU模型和架构验证。",
+    "jd": {
+      "responsibilities": [
+        "开发面向GPU设计与验证的系统模型及配套工具",
+        "校准硅前/硅后模型，协作研究算法与架构性能改进"
+      ],
+      "qualifications": [
+        "相关本科以上；理解GPU应用、管线和规格；C/C++及脚本语言",
+        "熟悉GPU/CPU模拟器、性能瓶颈分析、Linux/Windows构建调试"
+      ],
+      "preferred": [
+        "操作系统内部、编译器、ARM/x86、功能或性能建模经验"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f813e45f-4b46-45d7-8084-09e89483154d",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f813e45f-4b46-45d7-8084-09e89483154d",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海、长沙、成都）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/f813e45f-4b46-45d7-8084-09e89483154d"
+    }
+  },
+  {
+    "id": "metax-12a901b1-bda3-47f5-9440-67782ed817ba",
+    "companyId": "metax",
+    "title": "AI编译器专家-杭州/上海/南京",
+    "city": "上海、南京",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "专家（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/12a901b1-bda3-47f5-9440-67782ed817ba",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：12a901b1-bda3-47f5-9440-67782ed817ba）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "AI编译器、DSL、MLIR、CUDA/OpenCL",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：杭州、上海、南京。AI编译方向。",
+    "jd": {
+      "responsibilities": [
+        "参与DSL、AI编译器研发",
+        "建设集成测试和性能评估体系"
+      ],
+      "qualifications": [
+        "AI编译器研发经验；MLIR等中间表示；熟悉数据结构算法与英语文档"
+      ],
+      "preferred": [
+        "CUDA/OpenCL并行编程"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/12a901b1-bda3-47f5-9440-67782ed817ba",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/12a901b1-bda3-47f5-9440-67782ed817ba",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海、南京；门牌未披露（官方岗位城市：杭州、上海、南京）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/12a901b1-bda3-47f5-9440-67782ed817ba"
+    }
+  },
+  {
+    "id": "metax-cb56bb5b-2840-4bfb-a85c-551cd0839338",
+    "companyId": "metax",
+    "title": "AI框架及编译技术专家（Pytorch&Triton）",
+    "city": "上海、南京",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "3年以上C++（专家）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/cb56bb5b-2840-4bfb-a85c-551cd0839338",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：cb56bb5b-2840-4bfb-a85c-551cd0839338）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "PyTorch/Triton、GPU算子、C++、CUDA/ROCm/OpenCL",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：杭州、上海、南京。AI计算方向。",
+    "jd": {
+      "responsibilities": [
+        "适配并优化PyTorch和Triton在沐曦GPU上的运行",
+        "支持开源与定制训练框架，开发高性能算子"
+      ],
+      "qualifications": [
+        "熟悉PyTorch/Triton，了解vLLM/SGLang/Megatron-LM；3年以上C++"
+      ],
+      "preferred": [
+        "CUDA/ROCm/OpenCL、算子优化或训练推理框架交付"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/cb56bb5b-2840-4bfb-a85c-551cd0839338",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/cb56bb5b-2840-4bfb-a85c-551cd0839338",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海、南京；门牌未披露（官方岗位城市：杭州、上海、南京）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/cb56bb5b-2840-4bfb-a85c-551cd0839338"
+    }
+  },
+  {
+    "id": "metax-44da2424-3326-4ee2-878d-e76f03e03a5b",
+    "companyId": "metax",
+    "title": "BLAS及算子库优化专家",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "3年以上C++（专家）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/44da2424-3326-4ee2-878d-e76f03e03a5b",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：44da2424-3326-4ee2-878d-e76f03e03a5b）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-12",
+    "requirements": "BLAS/GEMM/GEMV、Tensor Core、内存层次、GPU性能分析",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：杭州、上海。GPGPU计算性能，非纯渲染。",
+    "jd": {
+      "responsibilities": [
+        "构建GPU BLAS库并优化GEMM/GEMV、数值精度及架构适配",
+        "开发高性能编程平台，维护测试框架，支持AI与科学计算应用"
+      ],
+      "qualifications": [
+        "并行编程及硬件架构，至少3年C++"
+      ],
+      "preferred": [
+        "CUDA/ROCm/OpenCL、BLAS/LAPACK、性能工具、汇编或intrinsics"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/44da2424-3326-4ee2-878d-e76f03e03a5b",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/44da2424-3326-4ee2-878d-e76f03e03a5b",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：杭州、上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/44da2424-3326-4ee2-878d-e76f03e03a5b"
+    }
+  },
+  {
+    "id": "metax-1837e7c3-fbb8-4833-94b3-263de2fb76ec",
+    "companyId": "metax",
+    "title": "GPU IP验证工程师（Shader）-上海/长沙/成都",
+    "city": "上海",
+    "direction": "GPU架构/图形算法",
+    "seniority": "经验型（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/1837e7c3-fbb8-4833-94b3-263de2fb76ec",
+    "sourceLabel": "沐曦股份官方社会招聘（岗位ID：1837e7c3-fbb8-4833-94b3-263de2fb76ec）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "postedAt": "2026-12-05",
+    "requirements": "CPU/GPU指令集、Shader硬件验证、SystemVerilog/UVM、VCS/Verdi",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海、长沙、成都。Shader硬件验证岗位，非渲染开发。",
+    "jd": {
+      "responsibilities": [
+        "制定CPU/GPU模块和子系统验证计划，建立测试及回归环境",
+        "定位问题、分析性能及验证覆盖率"
+      ],
+      "qualifications": [
+        "精通芯片验证流程、SystemVerilog/UVM；能阅读Verilog、使用VCS/Verdi及脚本语言"
+      ],
+      "preferred": [
+        "浮点/矩阵运算、指令集验证经验"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/1837e7c3-fbb8-4833-94b3-263de2fb76ec",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/1837e7c3-fbb8-4833-94b3-263de2fb76ec",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海、长沙、成都）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/job/1837e7c3-fbb8-4833-94b3-263de2fb76ec"
+    }
+  },
+  {
+    "id": "byte-7426275414614149426",
+    "companyId": "byte",
+    "title": "GPU/异构计算硬件选型与应用工程师",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "5年以上",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7426275414614149426/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A07269）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "GPU/AI平台架构、服务器性能、互连、GPU Direct RDMA、虚拟化",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海。面向硬件平台应用与性能，非3D图形。",
+    "jd": {
+      "responsibilities": [
+        "制定GPU/FPGA/ASIC硬件选型及落地计划",
+        "调优机器学习平台GPU服务器性能、稳定性，监控和诊断故障"
+      ],
+      "qualifications": [
+        "相关硕士及以上，5年以上GPU/AI平台架构或应用性能优化、评测经验",
+        "掌握系统评测与分析调优方法"
+      ],
+      "preferred": [
+        "GPU/AI SoC、互连、内存、GPUDirect RDMA、GPU虚拟化、分布式系统"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7426275414614149426/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7426275414614149426/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7426275414614149426/detail"
+    }
+  },
+  {
+    "id": "byte-7711933638699927813",
+    "companyId": "byte",
+    "title": "资深游戏客户端开发（CCG卡牌） - ZERO36工作室",
+    "city": "上海",
+    "direction": "渲染引擎/游戏开发",
+    "seniority": "5年以上Unity",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7711933638699927813/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A137025）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "Unity、C#、C++、Lua/Python、资源管理、性能优化",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海。游戏客户端方向，非纯底层图形。",
+    "jd": {
+      "responsibilities": [
+        "开发与维护游戏客户端系统和框架",
+        "改进内容生产工具链，持续优化运行效率"
+      ],
+      "qualifications": [
+        "相关本科以上，5年以上Unity；精通C#及Unity，至少一种脚本语言",
+        "熟悉资源管理、性能、热更新和构建流程"
+      ],
+      "preferred": [
+        "完整游戏项目、C++、AI在客户端开发工作流实践"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7711933638699927813/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7711933638699927813/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7711933638699927813/detail"
+    }
+  },
+  {
+    "id": "byte-7649228574625417525",
+    "companyId": "byte",
+    "title": "多媒体软件架构-PICO",
+    "city": "上海",
+    "direction": "音视频渲染/性能优化",
+    "seniority": "5年以上多媒体/3年以上架构",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7649228574625417525/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A23700）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "VR/AR、多媒体驱动、显示、Camera/ISP、编解码、RTOS、Android、ARM SoC",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：上海。XR底层多媒体方向，高技术相关性。",
+    "jd": {
+      "responsibilities": [
+        "设计XR相机、显示和编解码的多媒体系统架构",
+        "开发底层驱动/中间件/上层框架并搭建跨进程、跨硬件单元内存交换",
+        "优化系统功耗、带宽和延迟"
+      ],
+      "qualifications": [
+        "相关硕士以上，5年以上多媒体开发及3年以上架构",
+        "了解ISP/Camera/Display/编码器驱动，能定位同步、丢帧问题",
+        "ARM SoC、总线和缓存一致性、异构资源分配"
+      ],
+      "preferred": [
+        "官网未单列加分项"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7649228574625417525/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7649228574625417525/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7649228574625417525/detail"
+    }
+  },
+  {
+    "id": "byte-7655609707915626757",
+    "companyId": "byte",
+    "title": "推理执行引擎研发工程师 - Data AML",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型（JD未列年限）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7655609707915626757/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A208584B）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "C/C++、CUDA、Nsight、算子融合、GPU访存、Stream调度、多卡并行",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：北京、杭州、上海。GPU通用计算，非渲染。",
+    "jd": {
+      "responsibilities": [
+        "演进大模型推理引擎底层，优化GPU访存、计算流水及异步调度",
+        "适配GPU/NPU架构与分布式并行方案",
+        "研究推理、高性能计算与缓存优化"
+      ],
+      "qualifications": [
+        "C/C++、Python、CUDA和GPU硬件；GPU底层算子开发、计算图优化、显存复用",
+        "熟悉Nsight/Profiler并有软硬件协同能力"
+      ],
+      "preferred": [
+        "TP/PP/序列并行、多卡通信；vLLM/SGLang/TensorRT-LLM二次开发与优化"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7655609707915626757/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7655609707915626757/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：北京、杭州、上海）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7655609707915626757/detail"
+    }
+  },
+  {
+    "id": "byte-7694589927579699461",
+    "companyId": "byte",
+    "title": "AI编译器专家（存算与AI） - 芯片研发",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "3年以上相关经验",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694589927579699461/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A62538B）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "MLIR/LLVM/TVM、NPU、图编译、Tiling、SRAM/DMA、Profiling",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：北京、上海、杭州、西安。存算一体/NPU方向，非GPU图形。",
+    "jd": {
+      "responsibilities": [
+        "开发面向自研NPU与存算一体芯片的图编译器、后端和Runtime对接",
+        "优化并行映射、内存管理及DMA调度，参与软硬协同和测试体系"
+      ],
+      "qualifications": [
+        "相关硕士以上及3年以上AI编译/异构计算等经验；了解IR、数据流和代码生成",
+        "熟悉MLIR/LLVM/TVM/XLA/IREE等之一，理解算子、CPU/GPU/NPU体系、性能分析"
+      ],
+      "preferred": [
+        "官网未单列加分项"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694589927579699461/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7694589927579699461/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：北京、上海、杭州、西安）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694589927579699461/detail"
+    }
+  },
+  {
+    "id": "byte-7694628356377037109",
+    "companyId": "byte",
+    "title": "高性能算子专家（存算与AI） - 芯片研发",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "2年以上C++（专家）",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694628356377037109/detail",
+    "sourceLabel": "字节跳动官方社会招聘（职位编号：A257012）",
+    "checkedAt": "2026-12-30",
+    "firstSeenAt": "2026-12-30",
+    "requirements": "C++、CUDA/OpenCL、Roofline、访存与向量化、异构平台",
+    "notes": "官方社招详情已核实，显示申请/投递入口。全部可选城市：北京、上海、杭州、西安。AI计算，非纯图形。",
+    "jd": {
+      "responsibilities": [
+        "开发CPU/GPU/DSP/NPU多后端算子，优化并行、访存、流水调度",
+        "支持算子接口及代价模型、端到端运行、硬件协同设计与测试工具"
+      ],
+      "qualifications": [
+        "相关本科以上，2年以上C++；理解常见AI算子及Roofline",
+        "CUDA/OpenCL/DSP至少一种开发经验，熟悉Linux/Git/CMake"
+      ],
+      "preferred": [
+        "官网未单列加分项"
+      ],
+      "completeness": "官网详情可见；按原文归纳职责、要求及加分项",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694628356377037109/detail",
+      "linkLabel": "官网具体JD",
+      "officialUrl": "https://jobs.bytedance.com/experienced/position/7694628356377037109/detail",
+      "officialLabel": "官网职位申请入口",
+      "checkedAt": "2026-12-30"
+    },
+    "workplace": {
+      "location": "上海；门牌未披露（官方岗位城市：北京、上海、杭州、西安）",
+      "precision": "仅核实城市，具体工位未披露",
+      "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694628356377037109/detail"
     }
   }
 ]

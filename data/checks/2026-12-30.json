@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "scope": "上海、南京；分批核验，非全量复核",
+  "companiesReviewed": 3,
+  "companiesTotal": 51,
+  "results": [
+    {
+      "companyId": "metax",
+      "officialPortal": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/jobs",
+      "coverage": "官网上海南京筛选44个结果，浏览完整两页，另核验未标工作地字段的上海编译器专家；新增10个及升级历史线索1个，完整JD及申请按钮可见。南京GPU C++图形驱动专家未见于官方两城列表，保持第三方待核实。其余硬件、AI计算等候选待逐项复核。",
+      "newJobs": 10,
+      "upgraded": 1,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "byte",
+      "officialPortal": "https://jobs.bytedance.com/experienced/position",
+      "coverage": "上海南京筛选渲染/图形/GPU/游戏引擎/虚拟化/3D/特效/异构计算八类关键词首屏，渲染62、图形19、GPU132、虚拟化51，含重复和非相关；6个新增逐个核验官方完整JD及投递按钮。未对昨天所有27个逐条重复核查，不能推断未见职位下架。",
+      "newJobs": 6,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "d5",
+      "officialPortal": "https://www.d5render.cn/join-us/",
+      "coverage": "官网招聘页面和链接核实；热招入口显示共0条，地点控件无数据，渲染关键词无结果；不能判断其他渠道是否有职位，未发现新增，保持覆盖缺口。官网福利描述已补充。",
+      "newJobs": 0,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    }
+  ],
+  "totals": {
+    "companies": 51,
+    "jobs": 96,
+    "officialOpen": 71,
+    "pending": 23,
+    "closed": 2,
+    "new": 16,
+    "upgraded": 1,
+    "newClosed": 0
+  },
+  "next": "优先直接查NVIDIA、Arm、AMD、高通；继续轮询GPU厂商、游戏和工业软件公司。"
+}
