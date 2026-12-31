@@ -74,7 +74,7 @@
     "tier": "T1",
     "tierReason": "全球处理器与Mali GPU IP生态，上海有图形技术岗位",
     "careerUrl": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
-    "status": "官网明确在招",
+    "status": "官网仍列5条相关社招；申请暂停预计1月4日恢复",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "未披露团队加班时长",
     "benefits": "培训及发展支持；混合办公由团队确定（官网JD）",
@@ -84,9 +84,14 @@
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官网上海岗位列表及暂停申请公告",
+        "url": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+        "date": "2026-12-31"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "英国处理器IP企业，纳斯达克上市；上海有软件研发职位。",
@@ -128,7 +133,7 @@
     "tier": "T1",
     "tierReason": "全球GPU及图形开发工具生态，有上海Nsight岗位线索",
     "careerUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
-    "status": "发现线索待复核",
+    "status": "官网索引可见，详情接口403，投递状态待核实",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "待核实",
@@ -138,9 +143,14 @@
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Graphics-Tools-Software-Engineer_JR2017973",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官方岗位历史索引",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+        "date": "2026-12-31"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "美国上市GPU及AI计算平台企业，上海设研发相关岗位线索。",
@@ -192,7 +202,7 @@
     "tier": "T1",
     "tierReason": "全球GPU/CPU供应商，上海GPU计算优化岗位线索",
     "careerUrl": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
-    "status": "发现线索待复核",
+    "status": "官网索引可见，动态详情访问异常，待核实",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "待核实",
@@ -202,9 +212,14 @@
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官方上海GPU岗位索引",
+        "url": "https://careers.amd.com/careers-home/jobs/105102",
+        "date": "2026-12-31"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "美国上市CPU、GPU及计算芯片企业。",
@@ -246,7 +261,7 @@
     "tier": "T1",
     "tierReason": "骁龙及Adreno GPU，移动图形驱动岗位线索",
     "careerUrl": "https://careers.qualcomm.com/careers/job/446722743680",
-    "status": "发现线索待复核",
+    "status": "官网明确在招",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
     "benefits": "待核实",
@@ -261,9 +276,14 @@
         "label": "官方职位入口（动态页，状态待复核）",
         "url": "https://careers.qualcomm.com/careers/job/446722743680",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官方GPU软件JD与申请入口",
+        "url": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+        "date": "2026-12-31"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "美国上市移动和边缘计算企业。",
@@ -3140,6 +3160,96 @@
       ],
       "updatedAt": "2026-12-29",
       "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
+    }
+  },
+  {
+    "id": "cadence",
+    "name": "楷登电子 Cadence",
+    "englishName": "Cadence Design Systems",
+    "website": "https://www.cadence.com/",
+    "category": "引擎/工业软件",
+    "city": [
+      "上海"
+    ],
+    "tier": "T1",
+    "tierReason": "全球头部EDA与系统设计/仿真软件公司；梯队依据商业产品及技术地位，非岗位待遇排名",
+    "careerUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+    "status": "官网明确在招",
+    "checkedAt": "2026-12-31",
+    "salary": "上海两条岗位均未披露薪资",
+    "overtime": "缺乏对当前上海MSC Apex团队的可靠证据",
+    "benefits": "全球公司自报雇主荣誉；上海具体福利待核实",
+    "difficulty": "两个岗位均要求10年以上相关经验；无公开录取率",
+    "notes": "工业软件/CAE非游戏引擎但图形基础能力高度相关。",
+    "evidence": [
+      {
+        "label": "官方Principal招聘",
+        "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "官方Lead招聘",
+        "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "MSC产品官网",
+        "url": "https://www.cadence.com/en_US/home/tools/msc-software.html",
+        "date": "2026-12-31"
+      }
+    ],
+    "profile": {
+      "basic": "美国总部、纳斯达克上市（CDNS）的电子设计自动化与计算软件企业，1988年成立；上海有两条实际图形研发岗位。",
+      "founders": "Cadence于1988年由SDA Systems与ECAD合并而成；SDA早期由Jim Solomon、Richard Newton、Alberto Sangiovanni-Vincentelli共同创立，切入集成电路设计工具。",
+      "products": "Virtuoso等芯片设计、验证及相关IP和硬件；MSC Nastran、Adams、MSC Apex等工程仿真/工业可视化产品。",
+      "history": "1988年合并形成Cadence；2010年收购Denali拓展IP，2022年收购Future Facilities；2024年收购BETA CAE，2026年完成Hexagon Design & Engineering（含MSC Software）收购。",
+      "business": "以计算软件、加速硬件和IP服务芯片和系统工程客户，含持续性收入；2026年第三季度公司收入16.33亿美元，同比增长22%，GAAP营业利润率26.2%，期末订单积压82亿美元，非上海团队口径。",
+      "competition": "编辑判断：EDA的软件生态和工具链、工程仿真产品及长期客户工作流构成竞争优势，MSC整合扩大结构、多体动力学及多物理场应用。",
+      "outlook": "编辑判断：关注多物理场仿真、Physical AI及MSC与既有工具链整合；新增团队职责和产品路线可能因收购整合变化。",
+      "compensation": [
+        "两条上海岗位均未公布薪资、年包或具体奖金股权；不按总部或其他岗位推断。",
+        "公司公开自述全球雇主荣誉，不等于该上海团队福利/加班水平；面试应确认年终奖、股权、办公方式、实际工作时段。"
+      ],
+      "recommendation": "适合资深C++图形、Vulkan/渲染性能开发者优先了解，尤其对大型工业模型的交互与GPU性能感兴趣；不是底层GPU内核驱动岗位。建议确认实际渲染框架、技术决策权限、MSC团队在整合后路线、薪酬和团队稳定性。",
+      "sources": [
+        {
+          "label": "公司事实说明",
+          "url": "https://www.cadence.com/en_US/home/resources/factsheets/cadence-design-systems-inc-fs.html",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "公司创立及历史",
+          "url": "https://community.cadence.com/cadence_blogs_8/b/corporate-news/posts/is-cadence-35-or-40-age-is-just-a-number",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "MSC软件产品",
+          "url": "https://www.cadence.com/en_US/home/tools/msc-software.html",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "收购官方公告",
+          "url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr/2026/cadence-completes-acquisition-of-hexagons-design-and-engineering.html",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "第三季度财报",
+          "url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr-ir/2026/cadence-reports-third-quarter-2026-financial-results.html",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "Principal JD",
+          "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+          "date": "2026-12-31"
+        },
+        {
+          "label": "Lead JD",
+          "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1",
+          "date": "2026-12-31"
+        }
+      ],
+      "updatedAt": "2026-12-31",
+      "evidenceNote": "公司业务/历史/财务源自公开官方资料，竞争优势与职业价值为编辑判断；财报为集团合并口径，不能代表上海团队业绩或薪酬。"
     }
   }
 ]

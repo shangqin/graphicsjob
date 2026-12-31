@@ -349,11 +349,11 @@
     "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-machine-learning-gaming-and-graphics/33099/101871525712",
     "sourceLabel": "企业公开招聘",
     "postedAt": "2026-12-10",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读",
+    "notes": "官网列表和Apply按钮可读；12月31日官方上海列表仍列该岗位；站点公告申请暂不可用，预计2027-01-04恢复（不等于下架）。",
     "jd": {
       "responsibilities": [
         "为移动游戏实现实时渲染优化",
@@ -393,11 +393,11 @@
     "sourceUrl": "https://careers.arm.com/job/shanghai/senior-staff-software-engineer-gaming-and-graphics/33099/103106497920",
     "sourceLabel": "企业公开招聘",
     "postedAt": "2026-11-10",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读，独立JD编号",
+    "notes": "官网列表和Apply按钮可读，独立JD编号；12月31日官方上海列表仍列该岗位；站点公告申请暂不可用，预计2027-01-04恢复（不等于下架）。",
     "jd": {
       "responsibilities": [
         "在Arm设备开发神经图形功能与集成工具",
@@ -435,11 +435,11 @@
     "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480",
     "sourceLabel": "企业公开招聘",
     "postedAt": "2026-12-02",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply按钮可读",
+    "notes": "官网列表和Apply按钮可读；12月31日官方上海列表仍列该岗位；站点公告申请暂不可用，预计2027-01-04恢复（不等于下架）。",
     "jd": {
       "responsibilities": [
         "验证新GPU特性在商业游戏引擎中的落地方式",
@@ -478,11 +478,11 @@
     "sourceUrl": "https://careers.arm.com/job/shanghai/staff-principal-software-engineer-game-and-graphics-technology-integration/33099/103853579776",
     "sourceLabel": "企业公开招聘",
     "postedAt": "2026-11-27",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网列表和Apply可读，独立JD编号",
+    "notes": "官网列表和Apply可读，独立JD编号；12月31日官方上海列表仍列该岗位；站点公告申请暂不可用，预计2027-01-04恢复（不等于下架）。",
     "jd": {
       "responsibilities": [
         "主导引擎对新图形及计算特性的集成试验",
@@ -522,11 +522,11 @@
     "sourceUrl": "https://careers.arm.com/job/shanghai/principal-solutions-architect-gaming/33099/103414668848",
     "sourceLabel": "企业公开招聘",
     "postedAt": "2026-11-17",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "偏客户技术架构；官网列表和Apply可读",
+    "notes": "偏客户技术架构；官网列表和Apply可读；12月31日官方上海列表仍列该岗位；站点公告申请暂不可用，预计2027-01-04恢复（不等于下架）。",
     "jd": {
       "responsibilities": [
         "牵头面向游戏工作室的技术架构方案",
@@ -560,15 +560,15 @@
     "direction": "GPU驱动开发",
     "seniority": "专家",
     "requirements": "Android/Linux KMD、GPU驱动架构、跨团队支持",
-    "status": "待核实",
+    "status": "已下架",
     "sourceType": "官方",
     "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-gpu-customer-engineering/33099/101070670048",
     "sourceLabel": "企业公开招聘",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "检索索引可见；详情未读通，当前列表未见该岗位；未确认下架",
+    "notes": "12月31日官网明确显示该职位已不再存在；同日上海列表无该职位。官网全站申请系统另暂停至预计2027年1月4日，历史JD保留，届时可复核。",
     "jd": {
       "responsibilities": [
         "支持Android/Linux内核态图形驱动的设计优化",
@@ -590,7 +590,20 @@
       "location": "上海；招聘信息未明确办公楼或门牌",
       "precision": "仅核实城市（更详细地址未披露或未核实）",
       "sourceUrl": "https://careers.arm.com/job/shanghai/staff-software-engineer-gpu-customer-engineering/33099/101070670048"
-    }
+    },
+    "closedAt": "2026-12-31",
+    "evidence": [
+      {
+        "label": "官网原职位已不再存在",
+        "url": "https://careers.arm.com/job/shanghai/staff-software-engineer-gpu-customer-engineering/33099/101070670048",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "上海软件工程职位列表",
+        "url": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+        "date": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "nvidia-JR2017973",
@@ -798,45 +811,58 @@
     "companyId": "qualcomm",
     "title": "Graphics Software Engineer (Up to Staff Level)",
     "city": "上海",
-    "direction": "GPU驱动开发",
-    "seniority": "最高可至专家",
-    "requirements": "C/C++；图形驱动、Android GPU稳定性、编译器与功耗；学历/经验组合以JD为准",
-    "status": "待核实",
-    "sourceType": "第三方",
-    "sourceUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
-    "sourceLabel": "公开招聘平台或索引",
+    "direction": "GPU驱动开发/GPU性能优化",
+    "seniority": "最高可至Staff（按技能核定）",
+    "requirements": "C/C++、OpenGL ES/Vulkan/D3D11/12、OpenCL、Android GPU hang/page fault、Shader编译器与性能功耗。",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+    "sourceLabel": "官方职位原文",
     "postedAt": "2026-12-17",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像称12/29确认；尚未直接核验官网；官方直达：https://careers.qualcomm.com/careers/job/446722743680（页面标题可核对，JD与有效状态未读通）",
+    "notes": "官方职位编号3101045；12月31日官网完整JD、上海和Apply Now可见；保留原记录ID，非新增。",
     "jd": {
       "responsibilities": [
-        "实现图形驱动和GPU计算相关功能",
-        "改进Android平台稳定性、性能及功耗",
-        "排查驱动/Shader编译问题并支持OEM"
+        "设计GPU驱动新功能，覆盖图形API和GPU机器学习加速；开发单元及集成测试，参与代码评审",
+        "定位Android GPU挂起、超时、页错误、应用及系统崩溃；分析日志、tombstone与dump，改善自动化调试工具",
+        "排查Shader/Kernel编译异常、渲染错误及性能退化，协作编译器团队；支持OpenCL完整性和性能",
+        "分析竞争GPU在游戏与基准中的效能，处理OEM和游戏合作方关键问题及回归预防"
       ],
       "qualifications": [
-        "C/C++",
-        "图形相关学历与经验组合（本科2年/硕士1年/博士等以官网为准）",
-        "图形API和软件开发实践"
+        "团队描述要求相关硕士和扎实C/C++；官网另列统一最低门槛：本科+2年、硕士+1年或博士，另需1年以上图形适用语言经验；两处口径以招聘方确认为准",
+        "具备软件工程、图形渲染、硬件/系统工程或相关经验"
       ],
       "preferred": [
-        "GPU驱动/3D游戏、OpenCL、Mali、LLVM/SPIR-V、Android崩溃分析"
+        "2年以上软件工程及API经验、OpenGL ES/Vulkan/D3D、GPU驱动或3D游戏",
+        "AI技术、SPIR-V/LLVM、GLSL/HLSL、Android native crash/dump、OpenCL、Arm Mali架构或驱动经验"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
-      "sourceUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
-      "linkLabel": "第三方职位原文/线索",
-      "checkedAt": "2026-12-29",
-      "officialUrl": "https://careers.qualcomm.com/careers/job/446722743680",
-      "officialLabel": "官方职位链接（状态待核实）"
+      "completeness": "已读取官网完整JD；按职责和要求归纳，非全文复制",
+      "sourceUrl": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+      "officialLabel": "官网在招详情（含Apply）"
     },
     "workplace": {
-      "location": "上海；招聘信息未明确办公楼或门牌",
-      "precision": "仅核实城市（更详细地址未披露或未核实）",
-      "sourceUrl": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level"
-    }
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com"
+    },
+    "evidence": [
+      {
+        "label": "历史第三方线索（非当前状态依据）",
+        "url": "https://wlbhire.com/jobs/55330-graphics-software-engineer-up-to-staff-level",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "官网实际JD与Apply Now",
+        "url": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+        "date": "2026-12-31"
+      }
+    ]
   },
   {
     "id": "metax-graphics-expert",
@@ -4045,6 +4071,229 @@
       "location": "上海；门牌未披露（官方岗位城市：北京、上海、杭州、西安）",
       "precision": "仅核实城市，具体工位未披露",
       "sourceUrl": "https://jobs.bytedance.com/experienced/position/7694628356377037109/detail"
+    }
+  },
+  {
+    "id": "nvidia-JR2018775",
+    "companyId": "nvidia",
+    "title": "Senior System Software Engineer – GPU Performance Profiling Tools",
+    "city": "上海",
+    "direction": "GPU工具/性能优化",
+    "seniority": "资深",
+    "requirements": "DirectX12/Vulkan/CUDA、CPU/GPU profiling、性能与功耗分析",
+    "status": "待核实",
+    "sourceType": "官方",
+    "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+    "sourceLabel": "官网索引/职位详情待核验",
+    "checkedAt": "2026-12-31",
+    "firstSeenAt": "2026-12-31",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官方索引历史可见（另一URL路径）；现场详情请求403并展示不存在界面，无法区分访问限制/已关闭，不标下架。",
+    "jd": {
+      "responsibilities": [
+        "建设NVIDIA内部GPU性能与功耗分析工具；使用游戏和AI真实工作负载支持硬件和软件优化"
+      ],
+      "qualifications": [
+        "官网索引要求GPU API及CPU/GPU性能分析优化经验；其余门槛未完整复核"
+      ],
+      "preferred": [
+        "完整加分项待核实"
+      ],
+      "completeness": "官网索引部分可见；现场投递状态尚未核实",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+      "linkLabel": "官网搜索索引（历史摘要）",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+      "officialLabel": "官方链接（投递状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775"
+    },
+    "evidence": [
+      {
+        "label": "公开官网索引",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "官网详情尝试",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+        "date": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "amd-105102",
+    "companyId": "amd",
+    "title": "GPU Kernel Development Engineer",
+    "city": "上海",
+    "direction": "GPU性能优化/AI计算",
+    "seniority": "经验型",
+    "requirements": "Linux C++/Python、HIP/CUDA/ASM、GCN/RDNA、GPU kernel调优",
+    "status": "待核实",
+    "sourceType": "官方",
+    "sourceUrl": "https://careers.amd.com/careers-home/jobs/105102",
+    "sourceLabel": "官网索引",
+    "checkedAt": "2026-12-31",
+    "firstSeenAt": "2026-12-31",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网索引显示上海；当前AMD动态详情访问失败，未见实际Apply，不计在招。",
+    "jd": {
+      "responsibilities": [
+        "面向GPU计算工作负载开发高性能kernel并优化调试流程"
+      ],
+      "qualifications": [
+        "官网索引显示Linux C++/Python及性能关键软件工程经验；完整条款待核实"
+      ],
+      "preferred": [
+        "HIP/CUDA、CK/CUTLASS/Triton、GCN/RDNA等为加分方向"
+      ],
+      "completeness": "官网索引部分可见；现场投递状态尚未核实",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/105102",
+      "linkLabel": "官网索引",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://careers.amd.com/careers-home/jobs/105102",
+      "officialLabel": "官方链接（投递状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/105102"
+    }
+  },
+  {
+    "id": "amd-97282",
+    "companyId": "amd",
+    "title": "Senior AI Inference Engineer",
+    "city": "上海",
+    "direction": "GPU性能优化/AI推理（非传统图形）",
+    "seniority": "资深",
+    "requirements": "GEMM、Attention、MoE、Kernel Agent、CUDA/HIP/Triton",
+    "status": "待核实",
+    "sourceType": "官方",
+    "sourceUrl": "https://careers.amd.com/careers-home/jobs/97282",
+    "sourceLabel": "官网索引",
+    "checkedAt": "2026-12-31",
+    "firstSeenAt": "2026-12-31",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网索引显示上海；当前AMD动态详情访问失败，未见实际Apply，不计在招。",
+    "jd": {
+      "responsibilities": [
+        "针对模型推理开发和优化GPU核心算子，包括GEMM、Attention、MoE；参与Kernel自动生成、分析、调优和结果校验"
+      ],
+      "qualifications": [
+        "官网索引显示计算机/软件/AI/高性能计算等相关硕士或博士；完整条款待核实"
+      ],
+      "preferred": [
+        "CUDA、CuteDSL、HIP、Triton或其他GPU编程经验"
+      ],
+      "completeness": "官网索引部分可见；现场投递状态尚未核实",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/97282",
+      "linkLabel": "官网索引",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://careers.amd.com/careers-home/jobs/97282",
+      "officialLabel": "官方链接（投递状态待核实）"
+    },
+    "workplace": {
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://careers.amd.com/careers-home/jobs/97282"
+    }
+  },
+  {
+    "id": "cadence-R56781",
+    "companyId": "cadence",
+    "title": "Principal Software Engineer (Graphics)",
+    "city": "上海",
+    "direction": "工业软件/渲染引擎/GPU性能优化",
+    "seniority": "专家（10年以上）",
+    "requirements": "10年以上；C++、Vulkan/OpenGL/DX、VTK/Ogre、LOD、GPU资源、MSC Apex",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2026-12-31",
+    "firstSeenAt": "2026-12-31",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网编号R56781；全职、上海（另列HOME CHINA）；JD显示发布超过30天且Apply可见。工业大型模型可视化，非GPU驱动/游戏开发。",
+    "jd": {
+      "responsibilities": [
+        "负责MSC Apex等工业CAE桌面软件的图形显示、渲染集成、交互、拾取/选中、视图、注释及色彩映射",
+        "分析渲染缺陷、性能瓶颈、资源与内存问题，针对大型工程模型优化LOD、批处理、裁剪、GPU资源管理及帧率",
+        "与架构/产品/QA协作，推进图形组件测试、代码评审与集成，并指导初级工程师，保持实际编码职责"
+      ],
+      "qualifications": [
+        "计算机、机械工程、计算工程、CAE、应用数学或相关本科/硕士；10年以上商业或企业桌面软件研发经验",
+        "生产级C++、图形/可视化、场景图、渲染管线、网格及几何内核集成；掌握VTK、Ogre、OpenGL、DirectX、Vulkan、HOOPS、OpenSceneGraph之一或同类技术",
+        "Windows桌面图形开发、跨硬件兼容、内存与线程问题诊断；大型模型性能优化、自动回归与图像比较测试",
+        "熟悉调试与GPU profiling工具，例如RenderDoc、Nsight、Radeon GPU Profiler或等价工具"
+      ],
+      "preferred": [
+        "优先CAD/CAE、科学可视化或图形密集型商业软件经验；JD未另列独立加分栏目"
+      ],
+      "completeness": "已读取官网完整JD；按职责和要求归纳，非全文复制",
+      "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+      "officialLabel": "官网在招详情（含Apply）"
+    },
+    "workplace": {
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1"
+    }
+  },
+  {
+    "id": "cadence-R56789",
+    "companyId": "cadence",
+    "title": "Lead Software Engineer (Graphics)",
+    "city": "上海",
+    "direction": "工业软件/渲染引擎/GPU性能优化",
+    "seniority": "资深/技术负责人（10年以上）",
+    "requirements": "10年以上；C++、Vulkan/OpenGL/DX、LOD、GPU资源、AI辅助编码、MSC Apex",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2026-12-31",
+    "firstSeenAt": "2026-12-31",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网编号R56789；全职、上海（另列HOME CHINA）；发布超过30天且Apply可见。独立于R56781，额外明确AI辅助开发要求。",
+    "jd": {
+      "responsibilities": [
+        "负责MSC Apex等工业CAE桌面软件的图形显示、渲染集成、交互、拾取/选中、视图、注释及色彩映射",
+        "分析渲染缺陷、性能瓶颈、资源与内存问题，针对大型工程模型优化LOD、批处理、裁剪、GPU资源管理及帧率",
+        "与架构/产品/QA协作，推进图形组件测试、代码评审与集成，并指导初级工程师，保持实际编码职责"
+      ],
+      "qualifications": [
+        "计算机、机械工程、计算工程、CAE、应用数学或相关本科/硕士；10年以上商业或企业桌面软件研发经验",
+        "生产级C++、图形/可视化、场景图、渲染管线、网格及几何内核集成；掌握VTK、Ogre、OpenGL、DirectX、Vulkan、HOOPS、OpenSceneGraph之一或同类技术",
+        "Windows桌面图形开发、跨硬件兼容、内存与线程问题诊断；大型模型性能优化、自动回归与图像比较测试",
+        "熟悉调试与GPU profiling工具，例如RenderDoc、Nsight、Radeon GPU Profiler或等价工具",
+        "有GitHub Copilot、Cursor或类似AI辅助开发工具的实际使用经验"
+      ],
+      "preferred": [
+        "优先CAD/CAE、科学可视化或图形密集型商业软件经验；JD未另列独立加分栏目"
+      ],
+      "completeness": "已读取官网完整JD；按职责和要求归纳，非全文复制",
+      "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1",
+      "linkLabel": "官方职位原文",
+      "checkedAt": "2026-12-31",
+      "officialUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1",
+      "officialLabel": "官网在招详情（含Apply）"
+    },
+    "workplace": {
+      "location": "上海；具体办公区域、楼栋及门牌未披露",
+      "precision": "仅核实城市，不能用公司总部地址代替",
+      "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1"
     }
   }
 ]

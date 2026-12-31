@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "scope": "上海、南京；五家公司轮换核验，非全量复核",
+  "companiesReviewed": 5,
+  "companiesTotal": 52,
+  "results": [
+    {
+      "companyId": "arm",
+      "officialPortal": "https://careers.arm.com/employment/shanghai-software-engineering-jobs/33099/8081696/1814991-1796231-1796236/4",
+      "coverage": "上海软件工程官方列表12条（含2实习），原5条图形社招仍列；官方公告申请预计2027-01-04恢复。旧GPU Customer Engineering明确显示职位不再存在，标下架。",
+      "newJobs": 0,
+      "upgraded": 0,
+      "confirmedClosed": 1
+    },
+    {
+      "companyId": "qualcomm",
+      "officialPortal": "https://careers.qualcomm.com/careers/job/446722743680?domain=qualcomm.com",
+      "coverage": "GPU图形软件工程师3101045官网上海完整JD、Apply Now可见；旧第三方记录原ID升级。未遍历全公司列表。",
+      "newJobs": 0,
+      "upgraded": 1,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "nvidia",
+      "officialPortal": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer---GPU-Performance-Profiling-Tools_JR2018775",
+      "coverage": "JR2018775官网索引历史JD可见，但当前动态详情接口403/显示不存在，不能确认为下架；新增待核实线索1条，其他3条旧线索未逐一核验。",
+      "newJobs": 0,
+      "newPending": 1,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "amd",
+      "officialPortal": "https://careers.amd.com/careers-home/jobs/96117?lang=en-us",
+      "coverage": "旧GPU性能官方详情访问ERR_HTTP2_PROTOCOL_ERROR；官网索引新增105102、97282两条上海GPU计算岗位，均待核实，不计入在招。",
+      "newJobs": 0,
+      "newPending": 2,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "cadence",
+      "officialPortal": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Principal-Software-Engineer--Graphics-_R56781-1",
+      "coverage": "上海Principal R56781与Lead R56789分别核实完整JD、全职及Apply，新增公司介绍及2条在招。发布30天以上，并非当日新发布。",
+      "newJobs": 2,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    }
+  ],
+  "totals": {
+    "companies": 52,
+    "jobs": 101,
+    "officialOpen": 74,
+    "pending": 24,
+    "closed": 3,
+    "new": 2,
+    "newPending": 3,
+    "upgraded": 1,
+    "newClosed": 1
+  },
+  "next": "继续轮询游戏及图形引擎/工业软件公司，重点复查米哈游、莉莉丝、鹰角、叠纸、Unity中国及砺算；Arm 1月4日复核申请恢复，NVIDIA/AMD仍需确认真实投递状态。"
+}
