@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-01",
+  "scope": "上海、南京；vivo关键词图形与砺算社招轮换核验，非全量复核",
+  "companiesReviewed": 2,
+  "companiesTotal": 53,
+  "results": [
+    {
+      "companyId": "vivo",
+      "officialPortal": "https://hr.vivo.com/jobs?_kw=%E5%9B%BE%E5%BD%A2",
+      "coverage": "实时搜索图形命中4条，全部进入实际详情、读取完整JD及投递按钮；旧索引K5783Z未再出现，具体详情无法确认，不收录/不判断下架。A6397E列表3年以上与JD5年以上不一致，以JD为准。",
+      "newJobs": 4,
+      "newPending": 0,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "lisu",
+      "officialPortal": "https://www.lisuantech.com/join/social-recruitment",
+      "coverage": "实际打开官网社招列表，确认8个新增记录完整展开JD与投递简历入口，复核已有GPU虚拟化、性能调优、资深Graphics C++、AI渲染适配4条；其余已有岗位名称仍在列表，未逐条重新展开。核实官网福利。",
+      "newJobs": 8,
+      "newPending": 0,
+      "upgraded": 0,
+      "confirmedClosed": 0
+    }
+  ],
+  "totals": {
+    "companies": 53,
+    "jobs": 113,
+    "officialOpen": 86,
+    "pending": 24,
+    "closed": 3,
+    "new": 12,
+    "newPending": 0,
+    "upgraded": 0,
+    "newClosed": 0
+  },
+  "next": "轮换复核游戏/引擎官方社招（米哈游、莉莉丝、鹰角、叠纸、Unity中国），砺算其余技术岗位，Arm 1月4日申请恢复；NVIDIA/AMD续查真实投递状态。"
+}

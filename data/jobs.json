@@ -11,11 +11,11 @@
     "sourceType": "官方",
     "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
     "sourceLabel": "企业公开招聘",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口",
+    "notes": "2027-01-01再次核验官网同页实际JD及投递简历入口；上海/南京均列。",
     "jd": {
       "responsibilities": [
         "开发、维护GPU虚拟化驱动并处理性能瓶颈",
@@ -23,18 +23,18 @@
         "与硬件团队协同完善未来虚拟化方案"
       ],
       "qualifications": [
-        "计算机或电子信息相关硕士",
-        "Windows或Linux GPU驱动实践",
-        "熟悉VFIO、IOMMU及至少一种GPU虚拟化技术",
-        "了解Docker和云桌面/云游戏部署"
+        "计算机、电子信息相关硕士及以上",
+        "Windows或Linux GPU驱动开发经验",
+        "熟悉VFIO/IOMMU，以及直通、硬件或软件虚拟化一种或多种方案",
+        "熟悉Docker，有云游戏或云桌面部署及支持经验"
       ],
       "preferred": [
         "JD未单列加分项"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "completeness": "本次展开官网完整JD及投递入口，按职责要求归纳；非全文复制",
       "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
       "linkLabel": "官网招聘列表（页内搜索岗位名）",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     "workplace": {
       "location": "上海、南京；招聘信息未明确办公楼或门牌",
@@ -54,11 +54,11 @@
     "sourceType": "官方",
     "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
     "sourceLabel": "企业公开招聘",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口",
+    "notes": "2027-01-01再次核验官网同页实际JD及投递简历入口；仅收录南京目标城市。",
     "jd": {
       "responsibilities": [
         "研发图形API捕获与调试及GPU分析工具",
@@ -73,10 +73,10 @@
       "preferred": [
         "图形API实践、Python、Qt或Linux C++"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "completeness": "本次展开官网完整JD及投递入口，按职责要求归纳；非全文复制",
       "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
       "linkLabel": "官网招聘列表（页内搜索岗位名）",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     "workplace": {
       "location": "南京；招聘信息未明确办公楼或门牌",
@@ -96,11 +96,11 @@
     "sourceType": "官方",
     "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
     "sourceLabel": "企业公开招聘",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "官网社招列表含投递入口",
+    "notes": "2027-01-01再次核验官网同页实际JD及投递简历入口；上海/南京均列。",
     "jd": {
       "responsibilities": [
         "分析游戏、基准测试和CAD等3D场景性能",
@@ -116,10 +116,10 @@
         "熟悉主流GPU架构及图形API",
         "游戏引擎和游戏性能优化经验"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "completeness": "本次展开官网完整JD及投递入口，按职责要求归纳；非全文复制",
       "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
       "linkLabel": "官网招聘列表（页内搜索岗位名）",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     "workplace": {
       "location": "上海、南京；招聘信息未明确办公楼或门牌",
@@ -1336,11 +1336,11 @@
     "sourceType": "官方",
     "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
     "sourceLabel": "企业公开招聘",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "社会招聘页南京/北京，当前可见投递入口",
+    "notes": "2027-01-01再次核验官网同页实际JD及投递简历入口；仅收录南京目标城市。",
     "jd": {
       "responsibilities": [
         "研究商业引擎与驱动的图形数据获取",
@@ -1355,10 +1355,10 @@
       "preferred": [
         "UE/Unity架构、资源与管线定制经验"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
+      "completeness": "本次展开官网完整JD及投递入口，按职责要求归纳；非全文复制",
       "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
       "linkLabel": "官网招聘列表（页内搜索岗位名）",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-01"
     },
     "workplace": {
       "location": "南京；招聘信息未明确办公楼或门牌",
@@ -4294,6 +4294,531 @@
       "location": "上海；具体办公区域、楼栋及门牌未披露",
       "precision": "仅核实城市，不能用公司总部地址代替",
       "sourceUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/HOME-CHINA/Lead-Software-Engineer--Graphics-_R56789-1"
+    }
+  },
+  {
+    "id": "vivo-A6397E",
+    "companyId": "vivo",
+    "title": "3D引擎开发工程师（XR方向）",
+    "city": "上海、南京",
+    "direction": "渲染引擎/XR/GPU性能优化",
+    "seniority": "资深（完整JD 5年以上）",
+    "requirements": "C++、Unity/Filament/UE、Vulkan/OpenGL ES、Shader、RenderDoc/Perfetto/Snapdragon Profiler",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839917490177&_collect=false",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官方编号A6397E；官方完整JD及投递简历按钮可见；上海/深圳/南京共2人，非每市2人。列表与详情5年要求有差异，按完整JD列。",
+    "jd": {
+      "responsibilities": [
+        "设计开发XR平台轻量C++引擎框架",
+        "开发XR渲染效果，优化硬件端流畅度、稳定性、性能",
+        "与产品、美术、OS和硬件团队合作交付XR应用，探索新技术与提效工具"
+      ],
+      "qualifications": [
+        "全日制本科以上，计算机/软件工程；完整JD要求5年以上，列表标3年以上",
+        "熟练C++，熟悉Unity/Filament/UE中至少一种引擎的架构及管线，能独立解决稳定性及性能问题",
+        "扎实图形学、OpenGL ES/Vulkan、GPU/CPU性能分析（RenderDoc、Perfetto、Snapdragon Profiler）",
+        "跨团队沟通和快速学习能力，能使用AI辅助编程工具"
+      ],
+      "preferred": [
+        "Shader开发、游戏/3D应用性能优化、Quest/Pico XR经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839917490177&_collect=false",
+      "linkLabel": "官方职位原文",
+      "officialUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839917490177&_collect=false",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839917490177&_collect=false"
+    }
+  },
+  {
+    "id": "vivo-D9503A",
+    "companyId": "vivo",
+    "title": "算法专家（游戏图形）",
+    "city": "上海",
+    "direction": "AI渲染/图形算法/GPU性能优化",
+    "seniority": "专家（5年以上）",
+    "requirements": "移动端超分、插帧、光追、CNN/Transformer/GAN/Diffusion、GPU/NPU、量化剪枝蒸馏",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2084173325888331778&_collect=false",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "D9503A；上海/杭州/深圳共2人；南京未列。实际详情及投递入口已核实。偏CV/DL，不是纯GPU驱动。",
+    "jd": {
+      "responsibilities": [
+        "研究移动游戏渲染算法路线（超分、插帧、光追）",
+        "优化画质PSNR/SSIM/VMAF并降低计算成本；探索深度学习超分/插帧",
+        "集成算法到手机产品，优化GPU/NPU加速、内存及功耗"
+      ],
+      "qualifications": [
+        "本科以上，数学和图像处理基础；5年以上计算机视觉或深度学习研发",
+        "移动端MTK/高通平台部署经验",
+        "掌握量化、剪枝、蒸馏等模型压缩技术"
+      ],
+      "preferred": [
+        "超分或插帧项目经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2084173325888331778&_collect=false",
+      "linkLabel": "官方职位原文",
+      "officialUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2084173325888331778&_collect=false",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2084173325888331778&_collect=false"
+    }
+  },
+  {
+    "id": "vivo-X7668R",
+    "companyId": "vivo",
+    "title": "3D应用开发工程师（XR相册方向）",
+    "city": "上海",
+    "direction": "XR应用/图形性能优化",
+    "seniority": "经验型（5年以上）",
+    "requirements": "Android SDK/NDK、Java/Kotlin/C++、MediaStore、Glide/Coil、XR、GPU性能",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2120351150721044482&_collect=false",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "X7668R；列表5-8年，完整JD 5年以上；上海/深圳共2人；原文及投递按钮已核实。与另一相册岗位编号不同，不合并。",
+    "jd": {
+      "responsibilities": [
+        "设计XR交互应用技术框架与功能",
+        "开发空间图片/视频浏览、加载、分类搜索；优化图片、缓存和列表性能",
+        "优化XR渲染帧率、内存、功耗、首帧及卡顿，协同多团队交付"
+      ],
+      "qualifications": [
+        "全日制本科以上，计算机相关；5年以上",
+        "Java/Kotlin/C++，Android SDK/NDK，具备独立模块研发和复杂问题定位能力",
+        "Android图库及MediaStore、Glide/Coil，加载与OOM治理；熟悉音视频开发",
+        "性能、沟通及问题解决能力"
+      ],
+      "preferred": [
+        "ExoPlayer/Media3、FFmpeg、H.264/H.265及流媒体；3D应用/游戏或OpenGL ES/Vulkan/Unity/Unreal；XR经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2120351150721044482&_collect=false",
+      "linkLabel": "官方职位原文",
+      "officialUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2120351150721044482&_collect=false",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2120351150721044482&_collect=false"
+    }
+  },
+  {
+    "id": "vivo-Z1293Z",
+    "companyId": "vivo",
+    "title": "3D应用开发工程师（XR相册方向）",
+    "city": "上海、南京",
+    "direction": "XR应用/图形性能优化",
+    "seniority": "经验型（3年以上）",
+    "requirements": "Android SDK/NDK、Java/Kotlin/C++、MediaStore、Glide/Coil、XR、GPU性能",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839867158530&_collect=false",
+    "sourceLabel": "官方职位原文",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "Z1293Z；完整JD 3年以上；上海/深圳/南京共2人；经验型邻近岗位，优先级低于引擎专家；原文及投递按钮已核实。与另一相册岗位编号不同，不合并。",
+    "jd": {
+      "responsibilities": [
+        "设计XR交互应用技术框架与功能",
+        "开发空间图片/视频浏览、加载、分类搜索；优化图片、缓存和列表性能",
+        "优化XR渲染帧率、内存、功耗、首帧及卡顿，协同多团队交付"
+      ],
+      "qualifications": [
+        "全日制本科以上，计算机相关；3年以上",
+        "Java/Kotlin/C++，Android SDK/NDK，具备独立模块研发和复杂问题定位能力",
+        "Android图库及MediaStore、Glide/Coil，加载与OOM治理；熟悉音视频开发",
+        "性能、沟通及问题解决能力"
+      ],
+      "preferred": [
+        "ExoPlayer/Media3、FFmpeg、H.264/H.265及流媒体；3D应用/游戏或OpenGL ES/Vulkan/Unity/Unreal；XR经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839867158530&_collect=false",
+      "linkLabel": "官方职位原文",
+      "officialUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839867158530&_collect=false",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://hr.vivo.com/job-detail?_irjc=M1718986166464483330&_irjid=M2117788839867158530&_collect=false"
+    }
+  },
+  {
+    "id": "lisu-dx3d-driver",
+    "companyId": "lisu",
+    "title": "DirectX 3D图形驱动工程师",
+    "city": "上海、南京",
+    "direction": "GPU驱动/图形API",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、DX12/11/10/9、WDDM 1.x/2.x、Windows KMD/UMD",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发DirectX 3D图形驱动及Windows GPU KMD/UMD",
+        "协同架构、硬件研发，利用CModel及硬件仿真器验证定位问题",
+        "适配游戏、VR、CAD等3D应用并解决兼容问题"
+      ],
+      "qualifications": [
+        "CS/EE本科以上，熟练C/C++",
+        "熟悉DirectX各代3D API及WDDM 1.x/2.x",
+        "分析解决能力、沟通协作"
+      ],
+      "preferred": [
+        "Windows驱动、嵌入式开发及游戏渲染引擎经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-3d-compiler",
+    "companyId": "lisu",
+    "title": "GPU 3D编译器开发工程师",
+    "city": "上海、南京",
+    "direction": "GPU编译器/Shader",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、编译原理、LLVM/GCC、HLSL/GLSL/SPIR-V",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发GPU 3D编译器前后端",
+        "分析优化编译器性能",
+        "开发相关调试分析工具"
+      ],
+      "qualifications": [
+        "CS/EE本科以上，精通C/C++",
+        "熟悉计算机体系结构、编译基础；问题分析和协作能力"
+      ],
+      "preferred": [
+        "LLVM/GCC、Shader及图形API、GPGPU或AI、游戏引擎经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-linux-driver",
+    "companyId": "lisu",
+    "title": "Linux GPU驱动工程师",
+    "city": "上海、南京",
+    "direction": "GPU驱动/Linux",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、Linux内核、显示驱动框架、窗口系统、OpenGL/Vulkan",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发Linux GPU图形驱动",
+        "适配不同版本内核和国产/Linux操作系统并优化",
+        "支持客户及软硬件供应商适配解决问题"
+      ],
+      "qualifications": [
+        "CS/EE本科以上，精通C/C++",
+        "熟悉Linux显示驱动框架、Linux桌面与窗口系统",
+        "问题解决及团队协作能力"
+      ],
+      "preferred": [
+        "OpenGL/OpenGL ES/OpenCL/Vulkan优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-display-driver",
+    "companyId": "lisu",
+    "title": "Linux/Windows display 驱动工程师",
+    "city": "上海、南京",
+    "direction": "显示驱动/GPU",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、Linux设备驱动、DP/HDMI/HDR/FreeSync、内存/中断、x86/ARM/MIPS",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "维护和开发Linux与Windows显示驱动",
+        "参与芯片流片前验证、流片后bring-up、问题修复及新功能开发"
+      ],
+      "qualifications": [
+        "计算机或电子信息相关硕士",
+        "C/C++、Linux编程、多线程、文件操作、Linux设备驱动",
+        "操作系统内存管理与中断，熟悉至少一种计算机体系结构及团队协作"
+      ],
+      "preferred": [
+        "JD无独立加分项"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-vkglcl-driver",
+    "companyId": "lisu",
+    "title": "OpenCL/OpenGL/Vulkan图形驱动工程师",
+    "city": "上海、南京",
+    "direction": "GPU驱动/图形API",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、OpenGL ES/Vulkan/OpenCL、Windows/Linux、CModel",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发OpenGL、OpenCL、Vulkan图形与通用计算驱动",
+        "开发Windows/Linux GPU驱动，协同GPU架构及硬件解决问题",
+        "通过CModel和仿真器验证功能，支持客户与供应商的应用兼容"
+      ],
+      "qualifications": [
+        "CS/EE本科以上，精通C/C++",
+        "熟悉OpenGL/OpenGL ES/OpenCL/Vulkan等图形API",
+        "具备分析解决问题和团队合作能力"
+      ],
+      "preferred": [
+        "Windows/Linux/Android驱动和游戏渲染引擎经验优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-gpu-algorithm",
+    "companyId": "lisu",
+    "title": "GPU算法工程师",
+    "city": "上海、南京",
+    "direction": "图形算法/GPU架构",
+    "seniority": "经验型/资深（未列年限）",
+    "requirements": "C/C++、DX12/Vulkan/OpenGL/OpenCL、Benchmark、图形算法、光追",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "分析主流Benchmark及游戏引擎图形算法与行为，支持GPU架构分析设计",
+        "研究新图形算法并跟踪技术方向"
+      ],
+      "qualifications": [
+        "熟悉至少一种DX10/11/12、OpenGL/ES、Vulkan、OpenCL API",
+        "熟练C/C++，对图形算法有兴趣"
+      ],
+      "preferred": [
+        "图形算法研发、DX12/Vulkan低层API、游戏/引擎开发、体系结构、Python、光追；符合资深方向者官网称可授高级算法工程师职称"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-3d-app",
+    "companyId": "lisu",
+    "title": "3D应用开发工程师",
+    "city": "上海、南京",
+    "direction": "渲染/图形应用/GPU验证",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C/C++、DX12/11/10/9、OpenGL/Vulkan/OpenCL、Unity/Unreal、Benchmark",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发基于DirectX和OpenGL/Vulkan/OpenCL的3D应用",
+        "研究Unity/Unreal与热门游戏及Benchmark的典型渲染特性，开发演示和特征验证应用"
+      ],
+      "qualifications": [
+        "CS/EE本科以上，精通C/C++、了解图形学及3D渲染管线",
+        "问题解决和团队协作"
+      ],
+      "preferred": [
+        "熟悉图形API、Unity/Unreal或游戏引擎/模块开发优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
+    }
+  },
+  {
+    "id": "lisu-ai-driver",
+    "companyId": "lisu",
+    "title": "AI驱动工程师",
+    "city": "上海、南京",
+    "direction": "GPU计算驱动/AI Runtime",
+    "seniority": "经验型（未列年限）",
+    "requirements": "C++/Python、CUDA/HIP、ROCm、GPU架构、PyTorch/vLLM/SGLang、NCCL/RCCL",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+    "sourceLabel": "官网社招列表（页内查岗位名）",
+    "checkedAt": "2027-01-01",
+    "firstSeenAt": "2027-01-01",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "官网社招同页独立岗位，展开完整JD及投递简历入口；未提供独立详情URL、具体年限/办公地址，非当日新发布。",
+    "jd": {
+      "responsibilities": [
+        "开发调试优化AI Runtime和Driver软件栈",
+        "适配CUDA/HIP生态以及PyTorch/vLLM等框架到自研GPU",
+        "支持客户AI业务部署"
+      ],
+      "qualifications": [
+        "计算机、电子信息、通信或相关本科以上",
+        "精通C++/Python，熟练CUDA或HIP，了解运行时及高性能计算库",
+        "熟悉GPU架构，可针对硬件优化；熟悉主流深度学习流程"
+      ],
+      "preferred": [
+        "PyTorch/TensorFlow/vLLM/SGLang中一种以上，NCCL/RCCL优先"
+      ],
+      "completeness": "已读取官网完整JD；按职责与要求整理，非全文复制",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "linkLabel": "官网社招列表（页内查岗位名）",
+      "officialUrl": "https://www.lisuantech.com/join/social-recruitment",
+      "officialLabel": "官网职位及投递入口",
+      "checkedAt": "2027-01-01"
+    },
+    "workplace": {
+      "location": "上海、南京；JD未明确办公区域及门牌",
+      "precision": "仅核实目标城市，其他城市及总部不计入",
+      "sourceUrl": "https://www.lisuantech.com/join/social-recruitment"
     }
   }
 ]

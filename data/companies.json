@@ -13,16 +13,26 @@
     "status": "官网明确在招",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
-    "benefits": "待核实",
+    "benefits": "官方列全额社保/公积金、补充公积金、年度体检、补充商业医疗保险、延时工作餐；各城市适用条件需确认",
     "difficulty": "无录取率；以各JD经验与技能门槛为准",
     "evidence": [
       {
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://www.lisuantech.com/join/social-recruitment",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官网社招（本轮实际核验）",
+        "url": "https://www.lisuantech.com/join/social-recruitment",
+        "date": "2027-01-01"
+      },
+      {
+        "label": "官网人才福利",
+        "url": "https://www.lisuantech.com/join",
+        "date": "2027-01-01"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-01",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "2021年8月成立的国产全功能GPU设计企业；上海、南京均有研发招聘线索。",
@@ -33,9 +43,8 @@
       "competition": "全链的图形软硬件研发与本土生态适配，是与仅做AI计算的芯片公司的区别。",
       "outlook": "重点看量产、驱动兼容性、游戏及专业软件验证以及现金消耗。",
       "compensation": [
-        "暂未找到可核验的当前资深图形岗位统一薪酬；不以行业传闻估算。具体工资、奖金、股票与期权以岗位JD和书面offer为准。",
-        "福利与实际加班强度尚无足够可核验的团队级数据。",
-        "面试时确认基本月薪、薪数、绩效奖金发放、股票归属/期权兑现，及团队加班补偿。"
+        "岗位均未公开薪资，不使用估算替代。",
+        "官方列全额社保、公积金及补充公积金、年度体检、补充医疗和延时工作餐；实际工时、城市差异、奖金及或有股权仍需核实。"
       ],
       "recommendation": "优先投递。对有GPU虚拟化、Vulkan、驱动经验的资深开发，岗位非常贴近；确认负责驱动核心、芯片代际和交付节奏。",
       "sources": [
@@ -58,9 +67,14 @@
           "url": "https://www.lisuantech.com/join/social-recruitment",
           "label": "公开招聘/企业资料（首轮检索）",
           "date": "2026-12-29"
+        },
+        {
+          "label": "官网人才福利",
+          "url": "https://www.lisuantech.com/join",
+          "date": "2027-01-01"
         }
       ],
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2027-01-01",
       "evidenceNote": "公司事实来自下列公开资料；发展方向、竞争力及是否值得去为基于业务与图形岗位相关性的分析判断，不是录用或待遇保证。财报按披露期与公司主体标注；招聘平台历史信息不代表仍在招；未取得可靠证据的内容保留待核验。"
     }
   },
@@ -3250,6 +3264,90 @@
       ],
       "updatedAt": "2026-12-31",
       "evidenceNote": "公司业务/历史/财务源自公开官方资料，竞争优势与职业价值为编辑判断；财报为集团合并口径，不能代表上海团队业绩或薪酬。"
+    }
+  },
+  {
+    "id": "vivo",
+    "name": "vivo（维沃）",
+    "category": "互联网/终端",
+    "city": [
+      "上海",
+      "南京"
+    ],
+    "tier": "T1",
+    "tierReason": "国内头部智能终端品牌；拥有端侧图形、XR及游戏算法研发，非待遇或录用排名。",
+    "careerUrl": "https://hr.vivo.com/jobs",
+    "status": "官网明确在招",
+    "checkedAt": "2027-01-01",
+    "salary": "所核实岗位均未公开薪资",
+    "overtime": "缺少当前相关团队的可靠工时证据",
+    "benefits": "官方介绍免费体检、基础医疗保障、心理咨询及职业发展；具体当地适用条件需确认",
+    "difficulty": "XR引擎完整JD要求5年以上；算法专家要求5年以上视觉/深度学习；无公开录取率",
+    "notes": "官网搜索图形4条，均取得实际详情及投递按钮。仅展示上海、南京；多人多城市岗位人数不拆分到每市。",
+    "evidence": [
+      {
+        "label": "社招官网图形关键词",
+        "url": "https://hr.vivo.com/jobs?_kw=%E5%9B%BE%E5%BD%A2",
+        "date": "2027-01-01"
+      },
+      {
+        "label": "vivo品牌公司介绍",
+        "url": "https://www.vivo.com.cn/brand/about",
+        "date": "2027-01-01"
+      },
+      {
+        "label": "官方招聘福利",
+        "url": "https://hr.vivo.com/welfare",
+        "date": "2027-01-01"
+      }
+    ],
+    "profile": {
+      "basic": "维沃移动通信有限公司，智能终端及智慧服务公司。公司官网列南京、上海等研发网络；总部东莞。",
+      "founders": "公司2014年品牌分享会称沈炜为创始人、总裁兼CEO；官方企业历程将1995年记为公司起源、2011年发布首款智能手机。品牌、历史前身和具体工商注册年不能混为一谈。",
+      "products": "vivo X/S/Y、X Fold、iQOO手机与平板/智能穿戴、OriginOS及相关服务，具备XR及移动游戏渲染技术研发。",
+      "history": "1995年公司历史起点；2004年进入手机市场；2011年首款智能手机；2016年成立通信研究机构；2019年iQOO及5G手机；2021年推出自研影像芯片V1；2026年发布X Fold6、推进影像+AI。",
+      "business": "消费电子设备销售及终端服务。根据IDC三季度中国市场数据媒体转述，2026Q3 vivo份额15.3%、居第四；全市场出货量同比降15.2%。该公司未提供可核验的统一营收/利润表；不是上海、南京团队经营数据。",
+      "competition": "编辑分析：手机产品、系统软件、图形硬件适配、影像与线下渠道协同是价值所在，iQOO侧重性能与游戏。",
+      "outlook": "编辑分析：移动端能效、GPU/NPU协同、游戏画质增强、XR引擎与终端AI可能提供成长空间；关注XR是否持续商用和手机市场波动。",
+      "compensation": [
+        "本轮4条JD均未披露薪资、奖金、年薪或股票，暂不估算。",
+        "官方招聘福利介绍体检、基础医疗保障、保密心理咨询、员工成长和激励；具体当地兑现及实际工时需与团队核实。"
+      ],
+      "recommendation": "子方向排序：底层渲染优先A6397E；有CV/超分插帧与移动端模型优化背景可关注D9503A；XR相册岗位以Android应用及性能为主，非核心GPU驱动。需确认级别、是否真正负责引擎核心、办公地点与薪酬。",
+      "sources": [
+        {
+          "label": "vivo品牌公司介绍",
+          "url": "https://www.vivo.com.cn/brand/about",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "官方创始人/品牌分享会",
+          "url": "https://www.vivo.com.cn/brand/news/detail?id=87",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "2025可持续发展报告：公司及历史",
+          "url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1786609670398/resource/vivo_Sustainability_Report_2025.pdf#page=8",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "IDC数据转述：2026Q3中国市场",
+          "url": "https://i.ifeng.com/c/8xYrWGGYZM5",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "官方招聘福利",
+          "url": "https://hr.vivo.com/welfare",
+          "date": "2027-01-01"
+        },
+        {
+          "label": "社招官网图形关键词",
+          "url": "https://hr.vivo.com/jobs?_kw=%E5%9B%BE%E5%BD%A2",
+          "date": "2027-01-01"
+        }
+      ],
+      "updatedAt": "2027-01-01",
+      "evidenceNote": "公司事实来自公开官方资料及注明的第三方市场数据；梯队与求职价值为编辑判断，不等于个人录取概率。"
     }
   }
 ]
