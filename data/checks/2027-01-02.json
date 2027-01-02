@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "scope": "上海、南京；本次重点米哈游及莉莉丝官网真实社招，其他三家仅公开索引初筛，非全量复核",
+  "companiesReviewed": 2,
+  "companiesTotal": 53,
+  "results": [
+    {
+      "companyId": "mihoyo",
+      "officialPortal": "https://jobs.mihoyo.com/#/position",
+      "coverage": "官网实查渲染（61条综合命中）、渲染开发（5条，上海3条），并展开关联岗位；8条完整JD及投递按钮，其中7个新收录、1个由待核实升级。8956推荐链接需登录，未确认关停。",
+      "newJobs": 7,
+      "newPending": 0,
+      "upgraded": 1,
+      "confirmedClosed": 0
+    },
+    {
+      "companyId": "lilith",
+      "officialPortal": "https://lilithgames.jobs.feishu.cn/career/position",
+      "coverage": "官网社招技术类别9个，3个引擎/高级客户端岗位完整JD及投递，旧7670465533503179017详情明确已下线。",
+      "newJobs": 3,
+      "newPending": 0,
+      "upgraded": 0,
+      "confirmedClosed": 1
+    }
+  ],
+  "totals": {
+    "companies": 53,
+    "jobs": 123,
+    "officialOpen": 97,
+    "pending": 22,
+    "closed": 4,
+    "new": 10,
+    "newPending": 0,
+    "upgraded": 1,
+    "newClosed": 1
+  },
+  "next": "轮换核验鹰角、叠纸及Unity中国真实社招；继续米哈游引擎/渲染其余结果，Arm 1月4日恢复申请，NVIDIA/AMD与砺算其余岗位。"
+}

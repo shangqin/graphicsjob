@@ -1235,20 +1235,25 @@
     ],
     "tier": "T1",
     "tierReason": "大型自研游戏、卡通渲染和云游戏技术",
-    "careerUrl": "https://jobs.mihoyo.com/?channelToken=xz67784330-aa0e4cd49f67-49d1b2364b0e",
-    "status": "发现线索待复核",
+    "careerUrl": "https://jobs.mihoyo.com/#/position",
+    "status": "官网已核验在招",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
-    "benefits": "待核实",
+    "benefits": "官网列免费餐、零食咖啡、每年两次薪酬回顾、补充公积金、年假10天起、家庭体检、心理咨询、商业保险",
     "difficulty": "无录取率；以各JD经验与技能门槛为准",
     "evidence": [
       {
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://jobs.mihoyo.com/?channelToken=xz67784330-aa0e4cd49f67-49d1b2364b0e",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官网社招与福利",
+        "url": "https://jobs.mihoyo.com/",
+        "date": "2027-01-02"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-02",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "2011年起步的上海原创游戏研发企业。",
@@ -1294,20 +1299,25 @@
     ],
     "tier": "T1",
     "tierReason": "全球游戏研发发行，多款自研游戏",
-    "careerUrl": "https://jobs.lilith.com/",
-    "status": "发现线索待复核",
+    "careerUrl": "https://lilithgames.jobs.feishu.cn/career/position",
+    "status": "官网已核验在招",
     "salary": "未披露统一薪资；请查看具体岗位",
     "overtime": "缺乏团队级可靠公开证据",
-    "benefits": "官网介绍员工心理支持及社团",
+    "benefits": "官网列年休假、30天全薪病假、专业心理支持、健身等休闲设施、社团、符合条件课程费用支持",
     "difficulty": "无录取率；以各JD经验与技能门槛为准",
     "evidence": [
       {
         "label": "公开招聘/企业资料（首轮检索）",
         "url": "https://jobs.lilith.com/",
         "date": "2026-12-29"
+      },
+      {
+        "label": "官网社招与福利",
+        "url": "https://jobs.lilith.com/",
+        "date": "2027-01-02"
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-02",
     "notes": "梯队为编辑按技术/产品地位和规模划分，非官方排名；岗位状态见逐条核验。",
     "profile": {
       "basic": "2013年上海成立的游戏研发发行商。",

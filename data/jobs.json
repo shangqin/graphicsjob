@@ -1,5 +1,441 @@
 [
   {
+    "id": "mihoyo-6282",
+    "companyId": "mihoyo",
+    "title": "资深渲染开发-星布谷地",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "资深（未列年限）",
+    "requirements": "C++、移动GPU架构、DX12/Metal/Vulkan、Shader、Unity源码",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/6282",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。",
+    "jd": {
+      "responsibilities": [
+        "开发维护跨平台渲染管线",
+        "移动设备兼容性与硬件特性专项优化",
+        "集成新图形能力"
+      ],
+      "qualifications": [
+        "计算机、图形学、数学、C++基础",
+        "至少一种移动图形硬件架构及现代图形API和Shader语言",
+        "熟悉至少一款3D引擎；良好协作和问题分析"
+      ],
+      "preferred": [
+        "移动GPU深度优化/兼容性修复",
+        "Unity源码研发"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/6282",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/6282"
+    }
+  },
+  {
+    "id": "mihoyo-7735",
+    "companyId": "mihoyo",
+    "title": "资深渲染开发-UE5写实射击预研",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "资深（未列年限）",
+    "requirements": "UE5、GPU架构、全局光照、图形模拟、渲染管线重构",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/7735",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。目标是消费级硬件高画质与120fps级别，不代表已实现。",
+    "jd": {
+      "responsibilities": [
+        "实现全局光照及交互图形/模拟特性",
+        "与美术策划优化运行时与制作标准",
+        "性能监控、资产性能控制及系统级优化"
+      ],
+      "qualifications": [
+        "数学与图形学基础、熟悉前沿图形技术",
+        "优秀系统设计和工程能力；GPU架构及性能分析优化经验",
+        "对游戏视觉品质有判断"
+      ],
+      "preferred": [
+        "UE渲染管线改造或自研渲染器",
+        "高品质写实项目完整周期"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/7735",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/7735"
+    }
+  },
+  {
+    "id": "mihoyo-5640",
+    "companyId": "mihoyo",
+    "title": "资深引擎开发-原神",
+    "city": "上海",
+    "direction": "渲染引擎/游戏开发",
+    "seniority": "游戏3年以上或同等独立开发；Unity 3年以上；C++ 5年以上",
+    "requirements": "Unity源码、C++、GPU-Driven、Bindless、DX12/Vulkan/Metal/GLES、资源系统",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/5640",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。官网自述使用深度改造的Unity引擎：Hybrid Deferred、Tiled/Cluster、实时GI、Bindless、GPU-Driven、HiZ、DXC/变体缓存、Job System。",
+    "jd": {
+      "responsibilities": [
+        "参与渲染、系统、物理、动画等核心引擎功能的版本研发",
+        "扩展资源、内存、文件系统并调优CPU、IO、多线程",
+        "跨平台适配Windows、iOS、Android、主机等；研究引擎算法架构"
+      ],
+      "qualifications": [
+        "游戏3年或同等独立开发经历、Unity开发3年、C++使用5年",
+        "至少擅长渲染/系统/物理动画之一，深入理解内存/文件/资源系统之一",
+        "至少一种平台引擎开发、商业或AAA自研引擎源码经验",
+        "数学、编程、工程设计、协作"
+      ],
+      "preferred": [
+        "跨PC及移动端崩溃修复",
+        "上线渲染管线设计实现及Shader优化",
+        "多年游戏经验"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/5640",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/5640"
+    }
+  },
+  {
+    "id": "mihoyo-9666",
+    "companyId": "mihoyo",
+    "title": "引擎开发（基建/优化方向）-3D风格化MOBA预研",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "经验型（未列年限）",
+    "requirements": "UE Renderer/RHI/RDG、PSO、Shader、资源驻留、显存、GPU Crash、Perf工具",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/9666",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。",
+    "jd": {
+      "responsibilities": [
+        "定位RT/RHI线程热点、同步阻塞与帧尖峰，修复性能回退",
+        "治理Shader变体、编译与PSO预缓存，改善运行时卡顿",
+        "优化纹理/网格流送、RT复用、RHI显存分配驻留",
+        "改进线程调度/Fence等待、GPU Crash与资源泄漏"
+      ],
+      "qualifications": [
+        "本科或同等引擎开发能力",
+        "现代C++、数据布局、并发与资源生命周期",
+        "UE源码和DX12/Vulkan/Metal至少一种；熟悉Renderer/RHI/RDG等",
+        "实际帧时显存优化、抓帧对比及回归；至少两类Unreal Insights、RenderDoc、PIX、Nsight、RGP等工具"
+      ],
+      "preferred": [
+        "未单列加分项"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9666",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9666"
+    }
+  },
+  {
+    "id": "mihoyo-9981",
+    "companyId": "mihoyo",
+    "title": "云端虚拟化开发工程师",
+    "city": "上海",
+    "direction": "GPU驱动/虚拟化",
+    "seniority": "3年以上",
+    "requirements": "KVM/QEMU/Hyper-V、GPU虚拟化、云桌面、远程图形、Go/Python/C++",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/9981",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。云研发基础设施岗位，不等同于纯GPU驱动开发。",
+    "jd": {
+      "responsibilities": [
+        "搭建研发虚拟机及调度、镜像和生命周期管理",
+        "优化计算、存储、网络资源及虚拟化性能稳定性",
+        "图形工具云端部署与运行优化；数据分发、缓存复用",
+        "构建日志、监控、故障诊断可观测性"
+      ],
+      "qualifications": [
+        "本科及以上、3年以上云平台/虚拟化/云桌面/系统基础设施开发",
+        "虚拟机、KVM/QEMU/Hyper-V、GPU虚拟化、云游戏或镜像调度至少一方面",
+        "操作系统、网络、存储或权限进程；Go/Python/C++等工程能力",
+        "资源隔离、调优、排障及协作"
+      ],
+      "preferred": [
+        "云桌面、云游戏、GPU集群、远程图形工作站",
+        "图形显示协议、虚拟化及驱动经验",
+        "镜像/分布式存储/弹性调度、游戏工具链"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9981",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9981"
+    }
+  },
+  {
+    "id": "mihoyo-7479",
+    "companyId": "mihoyo",
+    "title": "资深Unreal游戏客户端开发（性能优化）-雨之城",
+    "city": "上海",
+    "direction": "游戏开发/性能优化",
+    "seniority": "资深（未列年限）",
+    "requirements": "C++、UE、CPU/内存/IO/功耗分析、自动化性能测试",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/7479",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。偏客户端整机性能，不是专门渲染API。",
+    "jd": {
+      "responsibilities": [
+        "分析CPU、内存、功耗和IO等瓶颈，制定性能标准",
+        "从框架层面改进Gameplay相关模块性能",
+        "开发性能统计量化工具和自动化测试"
+      ],
+      "qualifications": [
+        "扎实C++、数据结构、算法",
+        "性能优化专项经验、深入理解Gameplay实现",
+        "协作与问题解决"
+      ],
+      "preferred": [
+        "UE性能优化与源码经验",
+        "跨平台或开放世界性能优化"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/7479",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/7479"
+    }
+  },
+  {
+    "id": "mihoyo-6373",
+    "companyId": "mihoyo",
+    "title": "Unreal游戏客户端开发（AI）-雨之城",
+    "city": "上海",
+    "direction": "游戏开发/AI",
+    "seniority": "经验型（未列年限）",
+    "requirements": "UE5、C++、MassEntity、StateTree、Behavior Tree、EQS",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/6373",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。相邻Gameplay AI岗位，非AI渲染或GPU驱动，低于图形底层优先级。",
+    "jd": {
+      "responsibilities": [
+        "开发UE5游戏AI系统和行为逻辑",
+        "Mass Entity大规模NPC群体行为优化",
+        "完善AI架构、调试工具和跨团队落地"
+      ],
+      "qualifications": [
+        "UE5及C++",
+        "熟悉EQS、感知、行为树、StateTree及MassEntity框架",
+        "有实际游戏AI系统开发与优化经验"
+      ],
+      "preferred": [
+        "Mass+StateTree联合部署",
+        "跨平台发布、大规模NPC或AI研究"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/6373",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/6373"
+    }
+  },
+  {
+    "id": "lilith-7706473719406283035",
+    "companyId": "lilith",
+    "title": "高级引擎开发工程师（都市生活模拟）",
+    "city": "上海",
+    "direction": "渲染引擎/GPU性能优化",
+    "seniority": "高级（未列年限）",
+    "requirements": "Unity源码、C#/C++、渲染管线、Shader、实机分析、神经渲染",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7706473719406283035/detail",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。官网标记急招；兼顾技术专项和培养，不是纯管理岗。",
+    "jd": {
+      "responsibilities": [
+        "深度改造Unity引擎模块，提高性能画质及开发效率",
+        "解决CPU/GPU、内存、加载性能问题，量化实机收益",
+        "渲染管线与Shader开发、工具链资源流程、PC/移动端适配",
+        "独立负责关键模块和技术专项"
+      ],
+      "qualifications": [
+        "本科及以上；C#、C++开发调试",
+        "Unity运行机制，渲染/资源/内存/运行时源码定位改造",
+        "有实际项目性能优化和实时渲染Shader实践；协调交付能力"
+      ],
+      "preferred": [
+        "商业项目上线、Unity深度改造、多平台",
+        "光追/超分/降噪/神经渲染",
+        "带队或带教"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7706473719406283035/detail",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7706473719406283035/detail"
+    }
+  },
+  {
+    "id": "lilith-7613679207743064339",
+    "companyId": "lilith",
+    "title": "高级U3D客户端开发工程师（都市生活模拟）",
+    "city": "上海",
+    "direction": "游戏开发/性能优化",
+    "seniority": "3年以上Unity游戏开发",
+    "requirements": "C#、Unity、Gameplay、渲染/内存/逻辑调优、多端适配",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7613679207743064339/detail",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。官网标记急招，核心偏客户端而非底层渲染。",
+    "jd": {
+      "responsibilities": [
+        "实现复杂玩法与客户端系统架构",
+        "客户端性能、稳定性、设备适配",
+        "协作推动产品交付和技术风险处理"
+      ],
+      "qualifications": [
+        "本科及以上，Unity开发3年以上、完整研发或线上迭代",
+        "C#、Unity客户端架构、复杂Gameplay或系统开发",
+        "独立定位内存/渲染/逻辑相关性能问题"
+      ],
+      "preferred": [
+        "未单列加分项"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7613679207743064339/detail",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7613679207743064339/detail"
+    }
+  },
+  {
+    "id": "lilith-7525014692915218729",
+    "companyId": "lilith",
+    "title": "Unity高级客户端开发工程师（Warline）",
+    "city": "上海",
+    "direction": "游戏开发",
+    "seniority": "5年以上游戏开发",
+    "requirements": "Unity、Gameplay、Lua/TS、数据结构、复杂系统设计、UI组件",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7525014692915218729/detail",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
+    "firstSeenAt": "2027-01-02",
+    "salary": "未披露",
+    "salaryType": "未披露",
+    "notes": "2027-01-02实际打开官网JD及投递入口。偏Gameplay和UI，非专门渲染岗位；无可靠加班时长。",
+    "jd": {
+      "responsibilities": [
+        "设计实现Gameplay功能模块",
+        "配合策划美术落实游戏功能",
+        "研发维护UI基础组件"
+      ],
+      "qualifications": [
+        "本科及以上，5年以上游戏开发",
+        "数据结构算法、复杂系统设计、Unity及Lua/TS等脚本",
+        "独立解决问题和协作能力"
+      ],
+      "preferred": [
+        "未单列加分项"
+      ],
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7525014692915218729/detail",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
+    },
+    "workplace": {
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7525014692915218729/detail"
+    }
+  },
+  {
     "id": "lisu-vgpu",
     "companyId": "lisu",
     "title": "GPU虚拟化研发工程师",
@@ -1927,11 +2363,11 @@
     "sourceUrl": "https://www.codefather.cn/post/2132311941845094402",
     "sourceLabel": "公开招聘平台/索引",
     "postedAt": "2026-12-14",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-02",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "12/14公开招聘帖，直达官网 https://jobs.mihoyo.com/#/recommendation/position/8956?hireType=0 ；未复核有效状态",
+    "notes": "12/14公开招聘帖，直达官网 https://jobs.mihoyo.com/#/recommendation/position/8956?hireType=0 ；未复核有效状态；2027-01-02官方推荐链接跳转登录，官网渲染开发关键词未出现该岗位，不能确认下架，继续待核实。",
     "jd": {
       "responsibilities": [
         "开发UE特效相关模块及工具链",
@@ -1964,39 +2400,39 @@
     "title": "渲染开发-星布谷地",
     "city": "上海",
     "direction": "渲染引擎/GPU性能优化",
-    "seniority": "高级经验",
-    "requirements": "C++、DX12/Vulkan、多线程，PC及主机引擎底层与性能；主机经验优先",
-    "status": "待核实",
-    "sourceType": "第三方",
-    "sourceUrl": "https://watchjobs.net/zh/explore/job/c274-5effeebbca4cc585/%E6%B8%B2%E6%9F%93%E5%BC%80%E5%8F%91-%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0-%E7%B1%B3%E5%93%88%E6%B8%B8",
-    "sourceLabel": "公开招聘平台/索引",
-    "checkedAt": "2026-12-29",
+    "seniority": "丰富引擎底层优化经验（未列年限）",
+    "requirements": "C++、DX12/Vulkan/AGC、多线程、跨平台底层引擎优化",
+    "status": "在招",
+    "sourceType": "官方",
+    "sourceUrl": "https://jobs.mihoyo.com/#/position/9526",
+    "sourceLabel": "企业官方社招JD",
+    "checkedAt": "2027-01-02",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "镜像称长期在招；忽略AI估算薪资与评分",
+    "notes": "2027-01-02实际打开官网JD及投递入口。原第三方线索已升级为官网确认在招。",
     "jd": {
       "responsibilities": [
-        "开发并适配PC和主机引擎底层功能",
-        "定位CPU/GPU、IO、内存及线程瓶颈",
-        "开发图形API层并调优"
+        "适配PC与主机引擎底层，提高稳定性及兼容性",
+        "优化CPU、内存、IO和多线程调度",
+        "开发图形API层功能并进行性能调优"
       ],
       "qualifications": [
-        "C++、至少一种现代图形API（DX12/Vulkan等）、多线程、丰富底层引擎优化实践"
+        "熟悉现代图形API至少一种",
+        "熟练C++和多线程；丰富引擎底层优化经验"
       ],
       "preferred": [
-        "主机引擎开发经验",
-        "第三方估算薪资未采用"
+        "主机引擎开发"
       ],
-      "completeness": "依据已获取招聘信息整理（非全文复制）",
-      "sourceUrl": "https://watchjobs.net/zh/explore/job/c274-5effeebbca4cc585/%E6%B8%B2%E6%9F%93%E5%BC%80%E5%8F%91-%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0-%E7%B1%B3%E5%93%88%E6%B8%B8",
-      "linkLabel": "第三方职位原文/线索",
-      "checkedAt": "2026-12-29"
+      "completeness": "官方完整JD已核验，按职责要求归纳（非全文复制）",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9526",
+      "linkLabel": "官网完整JD与投递",
+      "checkedAt": "2027-01-02"
     },
     "workplace": {
-      "location": "上海；招聘信息未明确办公楼或门牌",
-      "precision": "仅核实城市（更详细地址未披露或未核实）",
-      "sourceUrl": "https://watchjobs.net/zh/explore/job/c274-5effeebbca4cc585/%E6%B8%B2%E6%9F%93%E5%BC%80%E5%8F%91-%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0-%E7%B1%B3%E5%93%88%E6%B8%B8"
+      "location": "上海；具体办公楼或门牌未披露",
+      "precision": "仅核实城市",
+      "sourceUrl": "https://jobs.mihoyo.com/#/position/9526"
     }
   },
   {
@@ -2225,15 +2661,15 @@
     "direction": "渲染引擎/游戏开发",
     "seniority": "3–5年",
     "requirements": "Unity3D、C#/Lua、图形渲染、物理及性能分析；偏客户端",
-    "status": "待核实",
-    "sourceType": "第三方",
-    "sourceUrl": "https://www.mianshima.com/job/63/7670465533503179017",
-    "sourceLabel": "公开招聘平台/索引",
-    "checkedAt": "2026-12-29",
+    "status": "已下架",
+    "sourceType": "官方",
+    "sourceUrl": "https://lilithgames.jobs.feishu.cn/career/position/7670465533503179017/detail",
+    "sourceLabel": "官网明确职位已下线",
+    "checkedAt": "2027-01-02",
     "firstSeenAt": "2026-12-29",
     "salary": "未披露",
     "salaryType": "未披露",
-    "notes": "公开镜像显示招聘；官网状态待复核；中台同名历史职位标停招，未混入。",
+    "notes": "2027-01-02官方详情明确显示该职位已下线；保留先前第三方历史JD摘要供参考。",
     "jd": {
       "responsibilities": [
         "公开摘要仅显示Unity客户端开发，涉及图形渲染、物理系统、插件和性能相关模块",
@@ -2249,7 +2685,9 @@
       "completeness": "部分原文可见，待进一步复核",
       "sourceUrl": "https://www.mianshima.com/job/63/7670465533503179017",
       "linkLabel": "第三方职位原文/线索",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2027-01-02",
+      "officialUrl": "https://lilithgames.jobs.feishu.cn/career/position/7670465533503179017/detail",
+      "officialLabel": "官网已下线（历史岗位）"
     },
     "workplace": {
       "location": "上海；招聘信息未明确办公楼或门牌",
